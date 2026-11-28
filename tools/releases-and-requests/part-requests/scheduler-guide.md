@@ -21,7 +21,7 @@ When an engineer declines the existing parts, you get the request in the Parts R
 
 The engineer has replied `@parts-bot DECLINE` under their post in **Parts Requests**.
 
-1. The thread shows a worksheet: part number, description, class, search word, type `P`, product code `RAW`, units, and the dimensions that class uses. A 🔩 after a value means it came from the McMaster-Carr record.
+1. The thread shows a worksheet: part number, description, class, search word, type `P`, product code `RAW`, units, and the dimensions that class uses. A 🔩 after a value means it came from the McMaster-Carr record. The channel post also lists any Related Job Numbers the engineer entered.
 2. A Planner task, **Create Part — {class} — {requester email}**, is due in three days.
 3. A Planner task, **Sync sites via push-pull — {class}**, is due the next day.
 4. The part number on the worksheet is the next free number in that naming series. `CREATE` reads the catalog again, so the saved number is the one named in the reply.
@@ -40,7 +40,7 @@ The engineer has replied `@parts-bot DECLINE` under their post in **Parts Reques
 
 `@parts-bot NEXT MT` reads the next number from any message. `NEXT IM` is the same series as `NEXT MT`. Metal is numbered `GM.IM`, fabric `GM.FU`, and lighting `GM.LE`. Class on the part stays the class code (`MT`, not `IM`).
 
-A decline that never mentioned the bot can still reach you. The number on that worksheet can lag the catalog, especially for metal, fabric, and lighting. Send `NEXT` and the class, then `@parts-bot CREATE` on the request, so the saved number is the live one.
+A plain `DECLINE` without the bot no longer reaches you: the thread gets a reminder to send `@parts-bot DECLINE`, and nothing changes. The number on a worksheet can lag the catalog, especially for metal, fabric, and lighting. Send `NEXT` and the class, then `@parts-bot CREATE` on the request, so the saved number is the live one.
 
 ## Create the part
 
@@ -69,7 +69,7 @@ If the reply says the command is still working, wait and send `STATUS`. Sending 
 
 The number has to already exist in company 157539. The request closes, the part number is stored, and the create-part task is closed. The push-pull reminder stays open until the part is active on the NY site.
 
-`USE` by itself asks for the number. A part number sent without `USE` asks for the command and leaves the request open.
+`USE` by itself asks for the number. A part number typed without the bot is not recorded: the thread gets a reminder to send `@parts-bot CREATE`, or `@parts-bot USE` and the number, and the request stays open.
 
 ## Sync the NY site
 

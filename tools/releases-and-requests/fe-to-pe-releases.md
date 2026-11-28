@@ -25,7 +25,7 @@ When a job is ready to leave fabrication engineering, submit the [FE to PE Relea
 | **Submittal PDF** | A Box link to the drawing, or blank. Blank takes a For Record PDF in `01_Outgoing`, then the newest PDF in `02_Returned`. For a job in a grouped submittal, always paste the link: the form does not look in the group's folder |
 | **Notes** | Copied onto the channel post. Handoff-meeting requests and late-start coordination go here |
 
-There is no site field. The release post mentions the project's PM and one site tag. CWK Associates is `@CO`. Digifabshop is `@NY`. A CMG release is posted with `@CMG`. The PM and the site tag stay off that post.
+There is no site field. The release post mentions the project's PM, one site tag, and you, named after "requested by" in the headline. CWK Associates is `@CO`. Digifabshop is `@NY`. A CMG release is posted with `@CMG` and the requester. The PM and the site tag stay off that post.
 
 A linked `.3dm` whose name contains `PE` is the file that is checked and filed. A working `_FE` file, a name without `PE`, a blank link, or a link that will not open sends the release to the newest PE-named `.3dm` in the job's `01_FE_Models` folder. A link that opens the PE file does not have to be moved into that folder first.
 
@@ -37,7 +37,7 @@ A dot release such as `1148.032.1` often has no folder of its own. Its PE file c
 
 ## What comes back
 
-You get two Teams messages. The same filing result is posted in **FE to PE Releases**, replied on the job's log thread (the thread the check opened), and posted in the project's **General** channel.
+You get two Teams messages. The same filing result is posted in **FE to PE Releases**, replied on the job's log thread in **Engineering Bot - Firehose** (the thread the check opened; a silent record channel that only a few people are members of), and posted in the project's **General** channel.
 
 1. **The check.** The verdict, the job, and one link to the findings workbook with the totals. The workbook is also saved next to the model. A check that finds errors still files the handoff. When there are errors, the message groups them by who can act:
    - **To fix in the model**: up to five actions, root causes first, with the rest in the workbook. When later fixes depend on earlier ones, it says to start at the top.
@@ -45,7 +45,7 @@ You get two Teams messages. The same filing result is posted in **FE to PE Relea
    - **Waiting on others**: job milestones someone else sets, such as Field Dimensions Received, PA Approval, or Client Approval. These are not model fixes.
 
    The message also compares with the job's earlier checks, for example "Down from 12 errors on the last check", "Same count as the last check", or "First check of this job." Fix the errors before the next release. **Could not run** means nothing was checked and nothing was filed. Fix the link or the file and submit again.
-2. **The filing.** What was copied into `Fabrication_Handoff`. Submitting the same release again, the same partial number or another complete release, replaces that handoff file. The earlier file stays in the folder, with superseded and the time in its name. The reply is one line and mentions only the site tag. A shipping-components workbook already in the folder is left alone. When `@release-bot` sets or clears Released, that change is its own line on the job log. A command that leaves Epicor alone adds no line.
+2. **The filing.** What was copied into `Fabrication_Handoff`. Submitting the same release again, the same partial number or another complete release, replaces that handoff file. The earlier file stays in the folder, with superseded and the time in its name. The reply is one line and mentions only the site tag. The Releases post ends with a BOM line: how many of the job's items to buy are marked Ready to Purchase in Epicor. If Epicor cannot be read, the line says so. The BOM line never holds the release. A shipping-components workbook already in the folder is left alone. When `@release-bot` sets or clears Released, that change is its own line on the job log. A command that leaves Epicor alone adds no line.
 
 The handoff folder is:
 
@@ -71,29 +71,33 @@ Released is set only when every one of these is true:
 6. The job's company is CWK Associates or Digifabshop. The write goes to that company. Any other company is left unchanged.
 7. The release record exists, and its release type can be read.
 
-In practice, any QC error holds Released, including a job milestone that is not set yet: BOM Complete, Field Dimensions Received, PA Approval, Client Approval, or a material not marked Engineering Complete. Set the milestones, or use `@release-bot` to set Released.
+In practice, any QC error holds Released, including a job milestone that is not set yet: BOM Complete, Field Dimensions Received, PA Approval, Client Approval, or a material not marked Engineering Complete. Set the milestones, or use `@release-bot` to set Released. When QC errors held Released, the Releases post ends with a Next line that names you: fix the model, then reply under that post with `@release-bot RELEASE FULL` (or `@release-bot RELEASE PARTIAL n` for a partial).
 
 Any other case leaves the job as it is, and the post names the reason. The flow never clears Released. The files can still be in the handoff. `@release-bot`, below, can set or clear Released without these gates. That change is a line on the job's log thread.
+
+**Release changes in the thread.** When a job's Released flag turns on, off, or on again, a reply under the job's post in FE to PE Releases says what changed and who changed it, from Epicor's change log. That includes a change made by hand in Epicor, and a first release made in Epicor outside the form and the bot. A change the form or the bot made is not posted twice. A job with no thread yet gets no reply.
 
 ## Later partials
 
 The first release of a job is the form. That opens the thread. You do not open the form again for the next partial.
 
 1. Add this partial's files to the same `Fabrication_Handoff`. Put `_PARTIAL-NN` in the file name, using the partial's number (`_PARTIAL-02` for partial 2). Leave the earlier files in place.
-2. Reply under that job's release post: `@release-bot PARTIAL RELEASE 2`, plus a short note of what this partial contains. In that same reply, @ the project PM and `@NY` or `@CO`. The bot's answer does not ping them. A CMG partial mentions `@CMG`.
-3. Use `PARTIAL RELEASE` for every partial, including the last one. The number is the one you type, from 1 to 99. The job comes from the post.
+2. Reply under that job's release post: `@release-bot RELEASE PARTIAL 2`, plus a short note of what this partial contains. In that same reply, @ the project PM and `@NY` or `@CO`. The bot's answer does not ping them. A CMG partial mentions `@CMG`.
+3. Use `RELEASE PARTIAL` for every partial, including the last one. The number is the one you type, from 1 to 99. The job comes from the post.
 
-`FULL RELEASE` records a complete release. The form does not write the record the bot counts, so `FULL RELEASE` on a thread that only has a form filing is stored as a complete release.
+The command is verb first: `RELEASE FULL`, `RELEASE PARTIAL n`. The older order, `FULL RELEASE` and `PARTIAL RELEASE n`, is not accepted and gets the command list back.
 
-`@release-bot STATUS` reads whether the job is Released, whether it is approved, and how many releases the bot has recorded. It can show none recorded just after the form filing. The Epicor line is the live flag. `@release-bot UNRELEASE` clears Released and leaves the date Epicor stamped. `@release-bot HELP` lists the commands.
+`RELEASE FULL` records a complete release. The form does not write the record the bot counts, so `RELEASE FULL` on a thread that only has a form filing is stored as a complete release.
 
-Recording a partial runs only when your Teams display name matches a name on the People list. `STATUS` and `HELP` answer for anyone who can post in the thread. If the reply says the command is still working, wait and send `STATUS`. Sending `PARTIAL RELEASE` again records another row.
+`@release-bot STATUS` shows the job, whether it is Released, who set the flag as it stands (from Epicor's change log), and where it was set: the release form, the release bot, or by hand in Epicor. `@release-bot UNRELEASE` clears Released and leaves the date Epicor stamped. `@release-bot HELP` lists the commands.
+
+Recording a partial runs only when your Teams display name matches a name on the People list. `STATUS` and `HELP` answer for anyone who can post in the thread. If the reply says the command is still working, wait and send `STATUS`. Sending `RELEASE PARTIAL` again records another row.
 
 A reply that does not mention `@release-bot` is conversation. It leaves the folder and Epicor as they are. The bot does not check a model and does not copy files. Use the form again when a new PE model needs the check, or when you want the form to copy the files.
 
 ## For project managers
 
-You do not submit this form. Read the reply in **FE to PE Releases**. You are @mentioned there, with the site tag, on the form's post. General carries the same result without those mentions. A CMG release mentions `@CMG` and does not get the General post. A later submission of the same release is one line, and it mentions only the site tag.
+You do not submit this form. Read the reply in **FE to PE Releases**. You are @mentioned there, with the site tag and the engineer who requested the release, on the form's post. General carries the same result without those mentions. A CMG release mentions `@CMG` and does not get the General post. A later submission of the same release is one line, and it mentions only the site tag.
 
 | Line | Meaning |
 |---|---|
@@ -106,6 +110,9 @@ You do not submit this form. Read the reply in **FE to PE Releases**. You are @m
 | QC check: issues found | The model had errors. The files were still handed off |
 | Released in Epicor | The job was set Released |
 | Epicor: … | The job was not set Released. The rest of the line is the reason |
+| BOM: all n items to buy are marked Ready to Purchase | Every BOM line bought for the job is marked in Epicor |
+| BOM: n of N items to buy are NOT marked Ready to Purchase | Those lines are not marked in Epicor yet. The release was not held up |
+| BOM: could not be read from Epicor | Ready to Purchase was not checked. The release was not held up |
 
 A later partial pings you only when FE types the mention in that reply. `@release-bot STATUS` under the job's post reads the live flag. General does not accept the bot.
 

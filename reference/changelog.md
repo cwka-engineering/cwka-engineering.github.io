@@ -12,6 +12,13 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ---
 
+## 2026-11-23 – 2026-11-29
+
+- **[FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html) / [FE to PE Release](/workflows/fe-to-pe-release.html)** — The release bot now takes `RELEASE FULL` and `RELEASE PARTIAL n` (verb first); the older `FULL RELEASE` and `PARTIAL RELEASE n` are refused. The release post also mentions the engineer who requested it and ends with a BOM Ready to Purchase line (which never holds the release). A release held by QC errors ends with a Next line naming the bot command. Released turning on, off, or on again, including by hand in Epicor, is replied on the job's thread with who changed it. `STATUS` now says who set the flag and where. Named the job's log thread as Engineering Bot - Firehose.
+- **[Part Requests — Engineer Guide](/tools/releases-and-requests/part-requests/engineer-guide.html) / [Scheduler Guide](/tools/releases-and-requests/part-requests/scheduler-guide.html)** — A plain `DECLINE` or `ACCEPT` without a real `@parts-bot` mention no longer does anything (the bot replies with a reminder), and a part number the scheduler types without the bot is not recorded. Added the optional Related Job Numbers field, the Product link line, and that units and non-McMaster brands are kept as typed.
+
+---
+
 ## 2026-11-16 – 2026-11-22
 
 - **[Submittal Approval](/tools/approvals-process.html) / [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html)** — Corrected the approval chain to match the live flow: other approvers named on the request sign first, one at a time, the project's PM always signs last, and the PM's approval files the package. "First answer decides" now applies only when no PM is on record. Also added the Internal Review Epicor step when the request goes out, what moves to `ARCHIVE` when a submittal is filed again (only that scope's earlier review files; a same-day re-run is a new version of the same file), and the requirement to print submittals as vector PDFs with a text layer. The same wording was aligned in [Adjacent Roles](/reference/adjacent-roles/), [Project Delivery](/onboarding/project-delivery.html), and [Releases & Requests](/tools/releases-and-requests.html).

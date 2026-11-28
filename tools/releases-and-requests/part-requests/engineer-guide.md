@@ -24,9 +24,10 @@ Open the **New Part Request** form in the Airtable base **Releases & Requests**.
 1. **Requester.** Select your name. You have to be on the People list, with an email. Your Teams display name has to match that People name, on the full name.
 2. **Category.** Hardware, sheet goods, solid lumber, inventory metal, solid surface, fabric, glass, lighting, or stone.
 3. **Subcategory.** The Epicor search word. Choose **Other** and type one of 8 characters or less. Glass, lighting, and stone have no subcategory.
-4. **Description.** Measurements and units. Include a McMaster-Carr SKU, or the product link, when you have one.
-5. **Unknown** has no class. That submission stops, and nothing is posted. Pick the category that fits.
-6. One submission is one part.
+4. **Description.** Measurements and units, for example 32 mm thick or 12 ft long. Include a McMaster-Carr SKU, or the product link, when you have one. A web link you paste is moved to its own **Product link** line in the channel post; your request keeps the original text. Your units are kept as typed, and a brand and model you name stay in the description. Only the McMaster-Carr vendor and SKU are taken out of it.
+5. **Related Job Numbers.** Optional. The project or job numbers that need the part, for example `1154` or `1154.020`, separated by commas. They are printed in the channel post, so the request can be found by searching the channel for a job number.
+6. **Unknown** has no class. That submission stops, and nothing is posted. Pick the category that fits.
+7. One submission is one part.
 
 | Category | Part numbers |
 |---|---|
@@ -73,7 +74,7 @@ Mention the bot. `HELP` and `NEXT` work in any message. The other commands are r
 
 Only the person selected as Requester can accept or decline. Ask Fernando Saucedo or Caleb Marhoover to be added or renamed if the bot says the requester has to answer.
 
-A reply that does not mention `@parts-bot` is conversation, except a plain `DECLINE`, which an older path still picks up. Use the mention so the suggested number is the live one.
+The mention has to be a real one: type `@` and pick **parts-bot** from the list. Typing the words "@parts-bot" does nothing, and the bot answers with a reminder when it sees that. A reply that does not mention `@parts-bot` is conversation. A plain `DECLINE` or `ACCEPT` changes nothing and gets a reminder to use `@parts-bot DECLINE`, or `@parts-bot ACCEPT` and the part number.
 
 ## Step 4: After you decline
 
