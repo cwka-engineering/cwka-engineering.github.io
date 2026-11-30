@@ -135,3 +135,24 @@ Task-oriented index for workflow procedures. Each link goes directly to the rele
 | L100 | Create a Lay-Up Summary | [PE Deliverables](/workflows/production-engineer/deliverables.html#how-to-create-layup-summary) |
 | L101 | Run accuracy checks before marking Programming Complete | [PE Processing](/workflows/production-engineer/processing.html#how-to-run-accuracy-checks) |
 | L102 | Mark a job Programming Complete in Epicor | [PE Deliverables](/workflows/production-engineer/deliverables.html#how-to-mark-programming-complete) |
+
+## External Engineering
+
+| # | Task | Page |
+|---|------|------|
+| M103 | Scope an External Engineering job | [Package Prep](/workflows/external-engineering/package-prep.html#how-to-scope) |
+| M104 | Raise an issue for the PM | [Package Prep](/workflows/external-engineering/package-prep.html#how-to-raise-an-issue) |
+| M105 | Prepare the material schedule and tags | [Package Prep](/workflows/external-engineering/package-prep.html#how-to-material-schedule) |
+| M106 | Complete the material specs before handoff | [Material Specs for Vendors](/workflows/external-engineering/material-specs.html#how-to-complete-specs) |
+| M107 | Build the package for the Vendor | [Package Prep](/workflows/external-engineering/package-prep.html#how-to-build-package) |
+| M108 | Send the package to the PM | [Package Prep](/workflows/external-engineering/package-prep.html#how-to-send-to-pm) |
+| M109 | Send the package to the Vendor | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html#how-to-send-to-vendor) |
+| M110 | Review the Vendor's return | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html#how-to-review) |
+| M111 | Send the Vendor's drawings to the PM | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html#how-to-send-to-pm) |
+| M112 | Send the first submittal to the client | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#first-submittal) |
+| M113 | Record the client's return | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#client-return) |
+| M114 | Send revisions to the Vendor | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#send-to-vendor) |
+| M115 | Release the job to Post Processing | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#release) |
+| M116 | Take a job through Post Processing | [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html#steps) |
+| M117 | Find out why a send was refused | [Troubleshooting](/workflows/external-engineering/troubleshooting.html#send-refused) |
+| M118 | Find out why a Vendor upload was not filed | [Troubleshooting](/workflows/external-engineering/troubleshooting.html#upload-not-filed) |

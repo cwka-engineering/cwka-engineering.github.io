@@ -12,6 +12,14 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ---
 
+## 2026-11-30 – 2026-12-06
+
+- **[External Engineering](/workflows/external-engineering/)** — New section for jobs drawn by a Vendor, with nine pages: [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html), [Package Prep](/workflows/external-engineering/package-prep.html), [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html), [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html), [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html), [Box Folders and File Names](/workflows/external-engineering/box-folders.html), [Notifications and Where to Look](/workflows/external-engineering/notifications.html), [Material Specs for Vendors](/workflows/external-engineering/material-specs.html), and [Troubleshooting](/workflows/external-engineering/troubleshooting.html). It documents the live process: what each station owner does, what the PM sees, how a client return opens a round, and what to check when a message does not arrive.
+- **[Glossary](/reference/glossary.html) / [Workflows Quick Reference](/workflows/quick-reference.html)** — Added an External Engineering section to the Glossary (Vendor, EXT codes, stations, rounds, AAN, needs triage) and tasks M103 to M118 to the Quick Reference.
+- **[FE to PE Release](/workflows/fe-to-pe-release.html) / [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html) / [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html) / [Adjacent Roles & Interfaces](/reference/adjacent-roles/)** — Linked to the External Engineering section. The FE to PE Release page now says PA Approved is set when the Package Prep owner sends the package to the PM on these jobs.
+
+---
+
 ## 2026-11-23 – 2026-11-29
 
 - **[FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html) / [FE to PE Release](/workflows/fe-to-pe-release.html)** — The release bot now takes `RELEASE FULL` and `RELEASE PARTIAL n` (verb first); the older `FULL RELEASE` and `PARTIAL RELEASE n` are refused. The release post also mentions the engineer who requested it and ends with a BOM Ready to Purchase line (which never holds the release). A release held by QC errors ends with a Next line naming the bot command. Released turning on, off, or on again, including by hand in Epicor, is replied on the job's thread with who changed it. `STATUS` now says who set the flag and where. Named the job's log thread as Engineering Bot - Firehose.

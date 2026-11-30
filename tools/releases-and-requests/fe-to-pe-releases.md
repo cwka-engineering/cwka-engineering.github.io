@@ -10,7 +10,7 @@ corpus_tags: [fe-release]
 
 # FE to PE Releases
 
-> This page is the form and the channel thread. The checklist, the model prep, and the Epicor boxes you still tick are in [FE to PE Release](/workflows/fe-to-pe-release.html).
+> This page is the form and the channel thread. The checklist, the model prep, and the Epicor boxes you still tick are in [FE to PE Release](/workflows/fe-to-pe-release.html). For a job drawn by a Vendor, see [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) for how it reaches this form.
 
 When a job is ready to leave fabrication engineering, submit the [FE to PE Release form](https://airtable.com/app2X7JU998GzDUWj/pagcyNfJ6zPtbXXbv/form) in the Airtable base **Releases & Requests**. One submission is one job. The job stays on the form until Prod Eng is complete, so a released job can still be submitted. The form checks the model, copies the handoff, and posts the result in this channel.
 

@@ -36,6 +36,7 @@ For the Master Scheduler's own Epicor procedures (job creation and scheduling me
 - **INV jobs**: The PM ultimately owns the INV job — decides who populates it (self or Lead Engineer) and when to purchase, in partnership with the Lead Engineer. See [Inventory Jobs](/tools/epicor/inventory-jobs.html).
 - **Truck / ship dates**: The PM creates truck entries in Epicor to establish ship dates. See [Scheduling Chain](/onboarding/scheduling-chain.html).
 - **Change orders**: The PM evaluates scope-expansion signals and initiates a PCO; Engineering proceeds with changed scope only after explicit PM direction.
+- **External Engineering jobs**: On a Vendor-drawn job the PM answers the issues the External Engineering team raises, approves the package before it goes to the Vendor, approves the Vendor's drawings before they go to the client, and records the client's answer in Epicor, as on any job. The PM does not need the tracker. See [External Engineering](/workflows/external-engineering/) and [What the PM sees](/workflows/external-engineering/#what-the-pm-sees).
 
 ## Production Manager / Job Captain
 {: #production-manager-job-captain}

@@ -20,6 +20,17 @@ corpus_tags: [fe-release, fe-submittal]
 - **PA (Project Advisor)**: Senior designated role with final authority on build strategy. PAs drive detail development and material selection (where not client-dictated), often beginning engagement during preconstruction/bid phase. The review is the working session at assignment, before substantive modeling, and continues with the lead as the approach is set. The sign-off is the manual **PA Approved** checkbox, checked before [FE to PE release](/workflows/fe-to-pe-release.html#approval-prerequisites). PA duties are non-billable and logged to indirect code **017 ENG Administration**. PA and Lead Engineer are always separate people on a project. See [Lead Engineer Responsibilities](/onboarding/lead-engineer.html) for the division of responsibility.
 - **Lead Engineer**: Ad hoc project-level designation assigned to the engineer with the most relevant expertise for a given scope. Functions as the technical and administrative anchor for that project — not a permanent title. Time is logged to the **Lead Coordination** operation on the project bucket job. See [Lead Engineer Responsibilities](/onboarding/lead-engineer.html).
 
+## External Engineering
+
+- **External Engineering**: Work on a job drawn by an outside firm instead of by core FE. The External Engineering team prepares the package, sends it to the Vendor, reviews the return, and carries the drawings through the client submittal. Core FE takes over in Post Processing. See [External Engineering](/workflows/external-engineering/).
+- **Vendor**: The outside firm that draws an External Engineering job. Each Vendor belongs to one EXT team code. Vendors work only from the package and the material schedule. They have no Epicor or toolkit access.
+- **EXT1, EXT2, EXT3**: The team codes in Epicor that mark a parent job as External Engineering. Each code belongs to one Vendor. See [External Engineering](/workflows/external-engineering/#when-a-job-is-external-engineering).
+- **External Engineering Tracker**: The Airtable base where the team tracks every External Engineering job: one row per job and one row per station.
+- **Station**: One of the four stages of an External Engineering job, in order: Package Prep, Initial Vendor Draw, Client Submittal, Post Processing. Each station has an owner. See [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html).
+- **Sent round / Return round**: A dated folder of what the Vendor was sent, or of what the Vendor returned that day. Named `<job>_R<n>_<yyyyMMdd>_r<k>`. See [Box Folders and File Names](/workflows/external-engineering/box-folders.html#round-names).
+- **AAN (approved as noted)**: A client return that approves the drawings with notes that go back to the Vendor. It opens a Sent round named with `AAN` instead of an R. See [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#how-a-client-return-branches).
+- **Needs triage**: The tracker's reading when Epicor shows a client **Approved** status (*approval received - needs triage*). The Client Submittal owner classifies it before the next send to the Vendor. See [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#triage).
+
 ## Job Types
 
 - **Engineering Jobs**: Jobs that start with "E" and match 1:1 with production jobs (e.g., E1095.015)
