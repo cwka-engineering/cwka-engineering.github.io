@@ -64,7 +64,7 @@
       "id": "/reference/adjacent-roles/",
       "title": "Adjacent Roles & Interfaces",
       "section": "Home",
-      "degree": 20
+      "degree": 22
     },
     {
       "id": "/reference/adjacent-roles/master-scheduler.html",
@@ -88,7 +88,7 @@
       "id": "/reference/common-mistakes.html",
       "title": "Common Mistakes",
       "section": "Home",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "/reference/construction-standards/casework/base-cabinets.html",
@@ -172,7 +172,7 @@
       "id": "/reference/glossary.html",
       "title": "Glossary",
       "section": "Home",
-      "degree": 25
+      "degree": 29
     },
     {
       "id": "/reference/",
@@ -190,7 +190,7 @@
       "id": "/reference/reference-tables/actual-material-thicknesses.html",
       "title": "Actual Material Thicknesses",
       "section": "Home",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "/reference/reference-tables/cnc-drill-sizes.html",
@@ -202,7 +202,7 @@
       "id": "/reference/reference-tables/file-naming-conventions.html",
       "title": "File Naming Conventions",
       "section": "Home",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "/reference/reference-tables/",
@@ -214,13 +214,13 @@
       "id": "/reference/reference-tables/lay-up-formulas.html",
       "title": "Lay-Up Formulas",
       "section": "Home",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "/reference/reference-tables/material-tag-vocabulary.html",
       "title": "Material Tag Vocabulary",
       "section": "Home",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "/reference/reference-tables/model-cleanup-commands.html",
@@ -250,7 +250,7 @@
       "id": "/standards/layer-organization/",
       "title": "Layer Organization",
       "section": "Standards",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "/standards/layer-organization/manufactured-parts.html",
@@ -292,7 +292,7 @@
       "id": "/standards/rhino-drafting/cover-sheet-common-pages.html",
       "title": "Cover Sheet & Common Pages",
       "section": "Standards",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "/standards/rhino-drafting/details.html",
@@ -316,7 +316,7 @@
       "id": "/standards/rhino-drafting/",
       "title": "Rhino Drafting",
       "section": "Standards",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "/standards/rhino-drafting/layout-structure.html",
@@ -334,7 +334,7 @@
       "id": "/standards/rhino-drafting/revision-history.html",
       "title": "Revision History",
       "section": "Standards",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "/standards/rhino-drafting/sections-clipping.html",
@@ -352,7 +352,7 @@
       "id": "/tools/approvals-process.html",
       "title": "Submittal Approval",
       "section": "Tools",
-      "degree": 15
+      "degree": 19
     },
     {
       "id": "/tools/diagnostic.html",
@@ -400,7 +400,7 @@
       "id": "/tools/epicor/part-management.html",
       "title": "Part Management",
       "section": "Tools",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "/tools/epicor/production-quantity.html",
@@ -424,7 +424,7 @@
       "id": "/tools/releases-and-requests/fe-to-pe-releases.html",
       "title": "FE to PE Releases",
       "section": "Tools",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "/tools/releases-and-requests/job-requests.html",
@@ -436,7 +436,7 @@
       "id": "/tools/releases-and-requests/part-requests/engineer-guide.html",
       "title": "Engineer Guide",
       "section": "Home",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "/tools/releases-and-requests/part-requests/scheduler-guide.html",
@@ -487,6 +487,66 @@
       "degree": 6
     },
     {
+      "id": "/workflows/external-engineering/box-folders.html",
+      "title": "Box Folders and File Names",
+      "section": "Workflows",
+      "degree": 9
+    },
+    {
+      "id": "/workflows/external-engineering/client-submittal.html",
+      "title": "Client Submittal and Revisions",
+      "section": "Workflows",
+      "degree": 13
+    },
+    {
+      "id": "/workflows/external-engineering/",
+      "title": "External Engineering",
+      "section": "Workflows",
+      "degree": 14
+    },
+    {
+      "id": "/workflows/external-engineering/initial-vendor-draw.html",
+      "title": "Initial Vendor Draw",
+      "section": "Workflows",
+      "degree": 9
+    },
+    {
+      "id": "/workflows/external-engineering/material-specs.html",
+      "title": "Material Specs for Vendors",
+      "section": "Workflows",
+      "degree": 15
+    },
+    {
+      "id": "/workflows/external-engineering/notifications.html",
+      "title": "Notifications and Where to Look",
+      "section": "Workflows",
+      "degree": 9
+    },
+    {
+      "id": "/workflows/external-engineering/package-prep.html",
+      "title": "Package Prep",
+      "section": "Workflows",
+      "degree": 10
+    },
+    {
+      "id": "/workflows/external-engineering/post-processing.html",
+      "title": "Post Processing and Handoff to PE",
+      "section": "Workflows",
+      "degree": 12
+    },
+    {
+      "id": "/workflows/external-engineering/station-owners.html",
+      "title": "Station Owners and Who Does What",
+      "section": "Workflows",
+      "degree": 10
+    },
+    {
+      "id": "/workflows/external-engineering/troubleshooting.html",
+      "title": "Troubleshooting",
+      "section": "Workflows",
+      "degree": 10
+    },
+    {
       "id": "/workflows/fabrication-engineer/bim-coordination.html",
       "title": "BIM Coordination",
       "section": "Workflows",
@@ -496,7 +556,7 @@
       "id": "/workflows/fabrication-engineer/bom-procedures.html",
       "title": "BOM Procedures & Validation",
       "section": "Workflows",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "/workflows/fabrication-engineer/design-engineering.html",
@@ -532,7 +592,7 @@
       "id": "/workflows/fabrication-engineer/material-transmittal.html",
       "title": "Material Transmittal Log (TRA)",
       "section": "Workflows",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "/workflows/fabrication-engineer/overage-and-extras.html",
@@ -544,7 +604,7 @@
       "id": "/workflows/fabrication-engineer/part-naming.html",
       "title": "Part Naming",
       "section": "Workflows",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "/workflows/fabrication-engineer/shipping-components.html",
@@ -562,7 +622,7 @@
       "id": "/workflows/fabrication-engineer/submittal-review.html",
       "title": "Submittal Review Cycle",
       "section": "Workflows",
-      "degree": 11
+      "degree": 14
     },
     {
       "id": "/workflows/fabrication-engineer/takeoffs.html",
@@ -598,7 +658,7 @@
       "id": "/workflows/fe-to-pe-release.html",
       "title": "FE to PE Release Procedure",
       "section": "Workflows",
-      "degree": 32
+      "degree": 37
     },
     {
       "id": "/workflows/production-engineer/deliverables.html",
@@ -634,7 +694,7 @@
       "id": "/workflows/",
       "title": "Workflows",
       "section": "Workflows",
-      "degree": 6
+      "degree": 7
     }
   ],
   "edges": [
@@ -960,6 +1020,14 @@
     },
     {
       "source": "/reference/adjacent-roles/",
+      "target": "/workflows/external-engineering/"
+    },
+    {
+      "source": "/reference/adjacent-roles/",
+      "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/reference/adjacent-roles/",
       "target": "/workflows/fabrication-engineer/getting-started.html"
     },
     {
@@ -1045,6 +1113,10 @@
     {
       "source": "/reference/common-mistakes.html",
       "target": "/tools/epicor/troubleshooting.html"
+    },
+    {
+      "source": "/reference/common-mistakes.html",
+      "target": "/workflows/external-engineering/troubleshooting.html"
     },
     {
       "source": "/reference/common-mistakes.html",
@@ -1300,6 +1372,22 @@
     },
     {
       "source": "/reference/glossary.html",
+      "target": "/workflows/external-engineering/"
+    },
+    {
+      "source": "/reference/glossary.html",
+      "target": "/workflows/external-engineering/box-folders.html"
+    },
+    {
+      "source": "/reference/glossary.html",
+      "target": "/workflows/external-engineering/client-submittal.html"
+    },
+    {
+      "source": "/reference/glossary.html",
+      "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/reference/glossary.html",
       "target": "/workflows/fabrication-engineer/design-engineering.html"
     },
     {
@@ -1376,6 +1464,10 @@
     },
     {
       "source": "/reference/reference-tables/actual-material-thicknesses.html",
+      "target": "/workflows/external-engineering/material-specs.html"
+    },
+    {
+      "source": "/reference/reference-tables/actual-material-thicknesses.html",
       "target": "/workflows/fe-to-pe-release.html"
     },
     {
@@ -1389,6 +1481,10 @@
     {
       "source": "/reference/reference-tables/file-naming-conventions.html",
       "target": "/tools/time-entry.html"
+    },
+    {
+      "source": "/reference/reference-tables/file-naming-conventions.html",
+      "target": "/workflows/external-engineering/box-folders.html"
     },
     {
       "source": "/reference/reference-tables/file-naming-conventions.html",
@@ -1416,6 +1512,10 @@
     },
     {
       "source": "/reference/reference-tables/lay-up-formulas.html",
+      "target": "/workflows/external-engineering/material-specs.html"
+    },
+    {
+      "source": "/reference/reference-tables/lay-up-formulas.html",
       "target": "/workflows/fabrication-engineer/toolkit/modeling.html"
     },
     {
@@ -1429,6 +1529,10 @@
     {
       "source": "/reference/reference-tables/material-tag-vocabulary.html",
       "target": "/standards/layer-organization/material-modeling.html"
+    },
+    {
+      "source": "/reference/reference-tables/material-tag-vocabulary.html",
+      "target": "/workflows/external-engineering/material-specs.html"
     },
     {
       "source": "/reference/reference-tables/material-tag-vocabulary.html",
@@ -1485,6 +1589,10 @@
     {
       "source": "/standards/layer-organization/",
       "target": "/standards/rhino-drafting/"
+    },
+    {
+      "source": "/standards/layer-organization/",
+      "target": "/workflows/external-engineering/post-processing.html"
     },
     {
       "source": "/standards/layer-organization/",
@@ -1592,6 +1700,10 @@
     },
     {
       "source": "/standards/rhino-drafting/",
+      "target": "/workflows/external-engineering/post-processing.html"
+    },
+    {
+      "source": "/standards/rhino-drafting/",
       "target": "/workflows/fabrication-engineer/"
     },
     {
@@ -1629,6 +1741,10 @@
     {
       "source": "/standards/rhino-drafting/cover-sheet-common-pages.html",
       "target": "/standards/rhino-drafting/revision-history.html"
+    },
+    {
+      "source": "/standards/rhino-drafting/cover-sheet-common-pages.html",
+      "target": "/workflows/external-engineering/material-specs.html"
     },
     {
       "source": "/standards/rhino-drafting/cover-sheet-common-pages.html",
@@ -1688,6 +1804,10 @@
     },
     {
       "source": "/standards/rhino-drafting/revision-history.html",
+      "target": "/workflows/external-engineering/client-submittal.html"
+    },
+    {
+      "source": "/standards/rhino-drafting/revision-history.html",
       "target": "/workflows/fabrication-engineer/submittal-review.html"
     },
     {
@@ -1737,6 +1857,22 @@
     {
       "source": "/tools/approvals-process.html",
       "target": "/tools/releases-and-requests/"
+    },
+    {
+      "source": "/tools/approvals-process.html",
+      "target": "/workflows/external-engineering/client-submittal.html"
+    },
+    {
+      "source": "/tools/approvals-process.html",
+      "target": "/workflows/external-engineering/initial-vendor-draw.html"
+    },
+    {
+      "source": "/tools/approvals-process.html",
+      "target": "/workflows/external-engineering/notifications.html"
+    },
+    {
+      "source": "/tools/approvals-process.html",
+      "target": "/workflows/external-engineering/troubleshooting.html"
     },
     {
       "source": "/tools/approvals-process.html",
@@ -1964,6 +2100,10 @@
     },
     {
       "source": "/tools/epicor/part-management.html",
+      "target": "/workflows/external-engineering/material-specs.html"
+    },
+    {
+      "source": "/tools/epicor/part-management.html",
       "target": "/workflows/fabrication-engineer/solid-wood-components.html"
     },
     {
@@ -2016,6 +2156,14 @@
     },
     {
       "source": "/tools/releases-and-requests/fe-to-pe-releases.html",
+      "target": "/workflows/external-engineering/notifications.html"
+    },
+    {
+      "source": "/tools/releases-and-requests/fe-to-pe-releases.html",
+      "target": "/workflows/external-engineering/post-processing.html"
+    },
+    {
+      "source": "/tools/releases-and-requests/fe-to-pe-releases.html",
       "target": "/workflows/fe-to-pe-release.html"
     },
     {
@@ -2037,6 +2185,10 @@
     {
       "source": "/tools/releases-and-requests/part-requests/engineer-guide.html",
       "target": "/tools/releases-and-requests/part-requests/scheduler-guide.html"
+    },
+    {
+      "source": "/tools/releases-and-requests/part-requests/engineer-guide.html",
+      "target": "/workflows/external-engineering/material-specs.html"
     },
     {
       "source": "/tools/releases-and-requests/part-requests/engineer-guide.html",
@@ -2064,6 +2216,10 @@
     },
     {
       "source": "/workflows/",
+      "target": "/workflows/external-engineering/"
+    },
+    {
+      "source": "/workflows/",
       "target": "/workflows/fabrication-engineer/"
     },
     {
@@ -2077,6 +2233,202 @@
     {
       "source": "/workflows/",
       "target": "/workflows/production-engineer/"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/external-engineering/box-folders.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/external-engineering/client-submittal.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/external-engineering/initial-vendor-draw.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/external-engineering/material-specs.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/external-engineering/notifications.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/external-engineering/package-prep.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/external-engineering/post-processing.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/external-engineering/troubleshooting.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/fabrication-engineer/submittal-review.html"
+    },
+    {
+      "source": "/workflows/external-engineering/",
+      "target": "/workflows/fe-to-pe-release.html"
+    },
+    {
+      "source": "/workflows/external-engineering/box-folders.html",
+      "target": "/workflows/external-engineering/client-submittal.html"
+    },
+    {
+      "source": "/workflows/external-engineering/box-folders.html",
+      "target": "/workflows/external-engineering/initial-vendor-draw.html"
+    },
+    {
+      "source": "/workflows/external-engineering/box-folders.html",
+      "target": "/workflows/external-engineering/notifications.html"
+    },
+    {
+      "source": "/workflows/external-engineering/box-folders.html",
+      "target": "/workflows/external-engineering/package-prep.html"
+    },
+    {
+      "source": "/workflows/external-engineering/box-folders.html",
+      "target": "/workflows/external-engineering/post-processing.html"
+    },
+    {
+      "source": "/workflows/external-engineering/box-folders.html",
+      "target": "/workflows/external-engineering/troubleshooting.html"
+    },
+    {
+      "source": "/workflows/external-engineering/client-submittal.html",
+      "target": "/workflows/external-engineering/initial-vendor-draw.html"
+    },
+    {
+      "source": "/workflows/external-engineering/client-submittal.html",
+      "target": "/workflows/external-engineering/material-specs.html"
+    },
+    {
+      "source": "/workflows/external-engineering/client-submittal.html",
+      "target": "/workflows/external-engineering/notifications.html"
+    },
+    {
+      "source": "/workflows/external-engineering/client-submittal.html",
+      "target": "/workflows/external-engineering/package-prep.html"
+    },
+    {
+      "source": "/workflows/external-engineering/client-submittal.html",
+      "target": "/workflows/external-engineering/post-processing.html"
+    },
+    {
+      "source": "/workflows/external-engineering/client-submittal.html",
+      "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/workflows/external-engineering/client-submittal.html",
+      "target": "/workflows/external-engineering/troubleshooting.html"
+    },
+    {
+      "source": "/workflows/external-engineering/client-submittal.html",
+      "target": "/workflows/fabrication-engineer/submittal-review.html"
+    },
+    {
+      "source": "/workflows/external-engineering/initial-vendor-draw.html",
+      "target": "/workflows/external-engineering/material-specs.html"
+    },
+    {
+      "source": "/workflows/external-engineering/initial-vendor-draw.html",
+      "target": "/workflows/external-engineering/notifications.html"
+    },
+    {
+      "source": "/workflows/external-engineering/initial-vendor-draw.html",
+      "target": "/workflows/external-engineering/package-prep.html"
+    },
+    {
+      "source": "/workflows/external-engineering/initial-vendor-draw.html",
+      "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/workflows/external-engineering/initial-vendor-draw.html",
+      "target": "/workflows/external-engineering/troubleshooting.html"
+    },
+    {
+      "source": "/workflows/external-engineering/material-specs.html",
+      "target": "/workflows/external-engineering/package-prep.html"
+    },
+    {
+      "source": "/workflows/external-engineering/material-specs.html",
+      "target": "/workflows/external-engineering/post-processing.html"
+    },
+    {
+      "source": "/workflows/external-engineering/material-specs.html",
+      "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/workflows/external-engineering/material-specs.html",
+      "target": "/workflows/fabrication-engineer/bom-procedures.html"
+    },
+    {
+      "source": "/workflows/external-engineering/material-specs.html",
+      "target": "/workflows/fabrication-engineer/material-transmittal.html"
+    },
+    {
+      "source": "/workflows/external-engineering/material-specs.html",
+      "target": "/workflows/fabrication-engineer/submittal-review.html"
+    },
+    {
+      "source": "/workflows/external-engineering/notifications.html",
+      "target": "/workflows/external-engineering/package-prep.html"
+    },
+    {
+      "source": "/workflows/external-engineering/notifications.html",
+      "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/workflows/external-engineering/notifications.html",
+      "target": "/workflows/external-engineering/troubleshooting.html"
+    },
+    {
+      "source": "/workflows/external-engineering/package-prep.html",
+      "target": "/workflows/external-engineering/post-processing.html"
+    },
+    {
+      "source": "/workflows/external-engineering/package-prep.html",
+      "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/workflows/external-engineering/package-prep.html",
+      "target": "/workflows/external-engineering/troubleshooting.html"
+    },
+    {
+      "source": "/workflows/external-engineering/package-prep.html",
+      "target": "/workflows/fe-to-pe-release.html"
+    },
+    {
+      "source": "/workflows/external-engineering/post-processing.html",
+      "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/workflows/external-engineering/post-processing.html",
+      "target": "/workflows/external-engineering/troubleshooting.html"
+    },
+    {
+      "source": "/workflows/external-engineering/post-processing.html",
+      "target": "/workflows/fabrication-engineer/part-naming.html"
+    },
+    {
+      "source": "/workflows/external-engineering/post-processing.html",
+      "target": "/workflows/fe-to-pe-release.html"
+    },
+    {
+      "source": "/workflows/external-engineering/station-owners.html",
+      "target": "/workflows/fe-to-pe-release.html"
+    },
+    {
+      "source": "/workflows/external-engineering/troubleshooting.html",
+      "target": "/workflows/fe-to-pe-release.html"
     },
     {
       "source": "/workflows/fabrication-engineer/",
