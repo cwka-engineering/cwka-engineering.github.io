@@ -29,7 +29,7 @@ Start with the record comments. Every send, refusal, and upload leaves a comment
 
 **What to do:**
 
-1. Check the job's team code in Epicor. If it is not EXT1, EXT2, or EXT3, ask the PM or Fernando Saucedo to set it.
+1. Check the job's team code in Epicor. If it is not EXT1, EXT2, or EXT3, ask the PM, or the Epicor contact under [Getting Help](#getting-help), to set it.
 2. Wait for the next hourly run.
 3. If it still does not appear, type the job number into a new Job Summary row. The tracker makes its station rows, and the feed takes the job over on its next run.
 
@@ -50,7 +50,7 @@ See [How a job arrives](/workflows/external-engineering/package-prep.html#how-a-
 |---|---|---|
 | The job is closed in Epicor. The job is marked Completed | The job was closed in Epicor | If it should be open, ask the PM. A job closed at one site and re-created at the other goes back to Active by itself |
 | A manufacturing job is not tracked. The job is marked Completed | The job number is `####.M.` or `####.W.` | Nothing. Manufacturing jobs are not External Engineering jobs |
-| The Cancelled vendor cleared the FE team in Epicor. The job is marked Completed | **Cancelled** was linked as the Vendor on Job Summary | If that was a mistake, link the right Vendor, and ask Fernando Saucedo to restore the team in Epicor and Caleb Marhoover to set the job back to Active |
+| The Cancelled vendor cleared the FE team in Epicor. The job is marked Completed | **Cancelled** was linked as the Vendor on Job Summary | If that was a mistake, link the right Vendor, and ask the Epicor contact under [Getting Help](#getting-help) to restore the team in Epicor and Caleb Marhoover to set the job back to Active |
 | No longer an EXT job in Epicor. The job is marked Needs review | The job left EXT1 to EXT3 in Epicor and was not released | Check the job's team code in Epicor. If the job is still External Engineering, have the code set back. If not, mark the job Completed |
 | Epicor has this job open again with no EXT team or FE assignee | The EXT copy was closed, and the open copy at the other site has no EXT team | Set EXT1, EXT2, or EXT3 on the open job in Epicor if it is still External Engineering, or mark the job Completed |
 
@@ -235,7 +235,7 @@ See [How do I raise an issue for the PM?](/workflows/external-engineering/packag
 
 | What the row shows | Why | What to do |
 |---|---|---|
-| A comment: "PA Approved was not set in Epicor", with a reason | Epicor did not take the write, or the job was found on both sites or neither | Tick PA Approved on the job in Epicor by hand. If you cannot, ask Fernando Saucedo |
+| A comment: "PA Approved was not set in Epicor", with a reason | Epicor did not take the write, or the job was found on both sites or neither | Tick PA Approved on the job in Epicor by hand. If you cannot, ask the Epicor contact under [Getting Help](#getting-help) |
 | No PA Approved comment, and **PM Submittal Last Sent** was typed by hand | A typed date sets nothing in Epicor | Tick **Send to PM** next time, or tick PA Approved in Epicor by hand |
 | No PA Approved comment, and the send was ticked | The job was already approved in Epicor, so nothing was changed | Nothing |
 
