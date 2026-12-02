@@ -13,7 +13,7 @@ mermaid: true
 
 > **Related**: [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html) | [FE to PE Release](/workflows/fe-to-pe-release.html) | [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html) | [Adjacent Roles & Interfaces](/reference/adjacent-roles/) | [Glossary](/reference/glossary.html)
 
-*Current as of 2026-11-28.*
+*Current as of 2026-12-02.*
 
 Some jobs are drawn by outside firms instead of by core FE. These firms are **Vendors**. The **External Engineering team** prepares each job's package, sends it to the Vendor, reviews what comes back, and carries the drawings through the client submittal. Then a core FE engineer turns the Vendor's files into a Rhino model and releases the job to PE the normal way.
 
@@ -63,7 +63,7 @@ The PM still sends the set to the client, records the client's answer in Epicor,
 
 ## Where the work reaches core FE
 
-Vendors do not work in Rhino. They return Autodesk Inventor files and flattened PDFs. When the client submittal is complete, the job goes to **Post Processing**:
+Vendors do not work in Rhino. They return Autodesk Inventor files and flattened PDFs. When the client submittal is complete, and the Vendor has delivered the 3D model and field dimensions it still owed after approval, the job goes to **Post Processing**:
 
 1. The Managing FE assigns the job's post-submittal work on the engineering schedule, by capacity, so the engineer varies from job to job.
 2. That engineer does the usual post-submittal work, plus the Vendor-specific step: translating the Vendor's returned files into a conformant Rhino model in the job's `01_FE_Models` folder.

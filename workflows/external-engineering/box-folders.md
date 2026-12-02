@@ -12,7 +12,7 @@ corpus_tags: [general]
 
 > **Related**: [External Engineering](/workflows/external-engineering/) | [Package Prep](/workflows/external-engineering/package-prep.html) | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-11-28.*
+*Current as of 2026-12-02.*
 
 Every External Engineering job has one job folder in Box, under the project's `03 Engineering\02_WORKING_Drawings_Models\04_EXT_Packages`. The tracker's flows make the folder, copy the package into a new Sent round for each send, and file each Vendor upload into a Return round. The flows find every folder by its name, so keep the names as they are.
 
@@ -110,11 +110,11 @@ Case does not matter to the flows. A folder named any other way is not matched t
 |---|---|---|
 | The first **Send to Vendor** on the job | A copy of `01_Initial` | `<job>_R0_<date>_r0` |
 | The station owner rejects a Vendor return card | A copy of that return | `R<n>`, next `r` |
-| **Approved - Waiting on Field Dimensions** is ticked | A copy of the Vendor's latest return | `R<n>`, next `r` |
+| The first **Send to Vendor** tick on an approved job where the Vendor still owes the 3D model or the field dimensions, with no round open | A copy of the Vendor's latest return. Nothing goes to the Vendor yet | `R<n>`, next `r` |
 | **Last Returned By Client As** is set to *approved as noted* | A copy of the Vendor's latest return, and the client's newest PDF from `02_Returned` | `AAN`, next `r` |
 | The Client Submittal row reads *revise and resubmit* and **Back from client** | A copy of the Vendor's latest return, and the client's newest PDF from `02_Returned` | `R<n>`, next `r` |
 
-Only the first send shares the round with the Vendor as it opens. Every other round opens unshared: mark it up, then tick **Send to Vendor**, which shares it. A *revise and resubmit* return opens nothing while a Sent round is still waiting on the Vendor.
+`R<n>` is the client round number the tracker row reports, and the next `r` is one higher than the highest `r` already in `02_Sent`. Only the first send shares the round with the Vendor as it opens. Every other round opens unshared: mark it up, then tick **Send to Vendor**, which shares it. A *revise and resubmit* return opens nothing while a Sent round is still waiting on the Vendor. On an approved job that owes vendor work, the first **Send to Vendor** tick opens the round and the second tick shares it. The job's Latest Round and Round State on the tracker say which one the next tick will do (see [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#job-round)).
 
 **Ticking Send to Vendor again before the Vendor returns anything** shares the same round again. Nothing new is copied from `01_Initial`. A file already in the round with the same content is skipped. A changed file with the same name is copied in with the time in front of its name (`<HHmmss>_<name>`).
 

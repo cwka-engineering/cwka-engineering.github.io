@@ -156,3 +156,6 @@ Task-oriented index for workflow procedures. Each link goes directly to the rele
 | M116 | Take a job through Post Processing | [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html#steps) |
 | M117 | Find out why a send was refused | [Troubleshooting](/workflows/external-engineering/troubleshooting.html#send-refused) |
 | M118 | Find out why a Vendor upload was not filed | [Troubleshooting](/workflows/external-engineering/troubleshooting.html#upload-not-filed) |
+| M119 | Track the 3D model and field dimensions the Vendor owes after approval | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#approved) |
+| M120 | Tell whether Send to Vendor opens or shares a round | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#job-round) |
+| M121 | Find out why the release box unticked itself | [Troubleshooting](/workflows/external-engineering/troubleshooting.html#release-unticked) |

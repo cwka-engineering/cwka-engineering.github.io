@@ -12,9 +12,9 @@ corpus_tags: [general, fe-submittal]
 
 > **Related**: [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) | [Box Folders and File Names](/workflows/external-engineering/box-folders.html) | [Submittal Approval](/tools/approvals-process.html) | [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html) | [Revision History](/standards/rhino-drafting/revision-history.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-11-28.*
+*Current as of 2026-12-02.*
 
-The Client Submittal station is the client round on an External Engineering job: out to the client, back from the client, the Vendor's revisions, and the PM's review of each resubmittal. It starts when the PM approves the Vendor's drawings on [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html). It ends when the Client Submittal owner ticks **File Complete Released To Post Processing** and the job moves to [Post Processing](/workflows/external-engineering/post-processing.html).
+The Client Submittal station is the client round on an External Engineering job: out to the client, back from the client, the Vendor's revisions, and the PM's review of each resubmittal. It starts when the PM approves the Vendor's drawings on [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html). It ends when the Vendor's post-approval work (the 3D model and the field dimensions) is in, the Client Submittal owner ticks **File Complete Released To Post Processing**, and the job moves to [Post Processing](/workflows/external-engineering/post-processing.html).
 
 You work from the job's Client Submittal row in the External Engineering Tracker. Set the inputs (dates, boxes, choices), never the status. The tracker works out the status within about a minute, and a status changed by hand is changed back.
 
@@ -37,14 +37,18 @@ Once a job has left Package Prep, the Client Submittal owner takes over the Pack
 | Waiting for initial vendor draw | Waiting | The PM has not approved the Vendor's first drawings yet |
 | Out to client | Client | The submittal is with the client |
 | Back from client | Client Submittal owner | The client's return is newer than the send |
-| Approved, needs FDs | Client Submittal owner | Back from the client, with **Approved - Waiting on Field Dimensions** ticked |
+| Approved, needs 3D model | Client Submittal owner | Approved by the client, nothing sent to the Vendor since, and the Vendor still owes the 3D model |
+| Approved, needs 3D + FDs | Client Submittal owner | The same, and the Vendor owes the field dimensions too |
+| Approved, needs FDs | Client Submittal owner | The same, and the Vendor owes only the field dimensions |
 | Vendor working revisions | Vendor | Sent to the Vendor after the client's return |
 | Vendor working - Open inquiry | Client Submittal owner | The same, with **Open Vendor Inquiry** ticked |
 | Returned from vendor | Client Submittal owner | The Vendor's revision is newer than the send to the Vendor |
 | Submitted to PM | PM | A resubmittal is waiting on the approval chain |
 | PM revisions - Back for review | Client Submittal owner | The PM or another approver rejected the resubmittal |
 | Held for Issue | PM | An open issue with **Hold Job** ticked |
-| Released to post processing | Done | **File Complete Released To Post Processing** is ticked |
+| Released to post processing | Done | **File Complete Released To Post Processing** is ticked, and the Vendor owes nothing more |
+
+A Vendor send, a Vendor return, or a PM round always shows ahead of the three *Approved, needs* statuses. The row's **Out of Sequence Warning** says what the Vendor still owes.
 
 ## How do I send the first submittal to the client?
 {: #first-submittal}
@@ -89,10 +93,10 @@ flowchart TD
     B -- "No" --> D["Owner enters the return by hand<br/>(revise and resubmit is filled by the feed)"]
     C --> E{"Owner sets Last Returned By Client As"}
     D --> E
-    E -- "approved" --> F{"Waiting on field dimensions?"}
+    E -- "approved" --> F{"Vendor owes the 3D model<br/>or field dimensions?"}
     E -- "approved as noted" --> G["Next Sent folder opens (AAN)<br/>with the Vendor's latest return<br/>and the client's newest PDF"]
     E -- "revise and resubmit" --> H["Next Sent folder opens<br/>with the Vendor's latest return<br/>and the client's newest PDF"]
-    F -- "Yes: tick Approved - Waiting<br/>on Field Dimensions" --> K["Next Sent folder opens<br/>with the Vendor's latest return"]
+    F -- "Yes (blank means both)" --> K["First Send to Vendor tick opens the<br/>next Sent folder with the Vendor's latest return"]
     F -- "No" --> L["Tick File Complete Released<br/>To Post Processing"]
     G --> I["Owner marks up the open Sent folder,<br/>then ticks Send to Vendor"]
     H --> I
@@ -103,10 +107,20 @@ flowchart TD
 ### Approved
 {: #approved}
 
-1. **Client Submittal owner:** if the approval is waiting on field dimensions, tick **Approved - Waiting on Field Dimensions**.
-   - The next Sent folder opens under `02_Sent`, with the Vendor's latest return copied into it. A comment on the row gives the link. The status becomes **Approved, needs FDs**, and the tick stays on.
-   - Mark the files up in that folder, then [send it to the Vendor](#send-to-vendor). That send clears the box.
-2. **Client Submittal owner:** when no field dimensions are pending, [release the job to Post Processing](#release).
+When the client approves the 2D drawings, the Vendor may still owe a fabrication-ready 3D model and the field dimensions. **Post-Approval Vendor Work** on the Client Submittal row says which. It has three choices: *3D model*, *Field dimensions*, and *Neither*. Blank counts as both, so every job needs both from the Vendor until you clear one.
+
+1. **Client Submittal owner:** check **Post-Approval Vendor Work**.
+   - Remove *Field dimensions* if the team will take them in post-submittal.
+   - Remove *3D model* if the 3D is already in hand.
+   - Choose *Neither* if the Vendor owes nothing more.
+   - The status becomes **Approved, needs 3D model**, **Approved, needs 3D + FDs**, or **Approved, needs FDs**.
+2. **Client Submittal owner:** tick **Send to Vendor**. The first tick opens the next round: the Vendor's latest return is copied into the next Sent folder under `02_Sent`, and a comment on the row gives the link and names the Assignee. The Vendor is not invited and is not told.
+3. **Client Submittal owner:** mark the files up in that folder, asking for the 3D model, the field dimensions, or both. Then tick **Send to Vendor** again. The second tick shares the round with the Vendor. See [Send to Vendor](#send-to-vendor).
+4. **Client Submittal owner:** when the Vendor's files come back, review the [return](#vendor-revision). When the Vendor owes nothing more, [release the job to Post Processing](#release).
+
+Field dimensions stop being owed when the round is sent to the Vendor, or when you remove *Field dimensions* from **Post-Approval Vendor Work**.
+
+**Approved - Waiting on Field Dimensions** is still on the row and still works, but it is being retired. Do not use it on new jobs.
 
 ### Approved as noted
 {: #approved-as-noted}
@@ -142,7 +156,7 @@ The tracker has no Revise for Record choice. Because Epicor shows Approved, the 
 ## How do I send revisions to the Vendor?
 {: #send-to-vendor}
 
-**Send to Vendor** never picks a path for you. It shares the round that is already open, or it stops and says what to do first.
+**Send to Vendor** reads the job's state, so the same tick does different things. Read **Job Round State** on the row before you tick (see [the job's latest round](#job-round)). It shares the round that is already open. On an approved job where the Vendor still owes the 3D model or field dimensions and no round is open, the first tick opens the next round and stops, and the second tick shares it. Otherwise it stops and says what to do first.
 
 1. **Client Submittal owner:** mark the files up in the open Sent folder under `02_Sent`. There is no "confirmed" box.
 2. **Client Submittal owner:** tick **Send to Vendor** on the Client Submittal row. The box unticks itself.
@@ -151,7 +165,7 @@ The tracker has no Revise for Record choice. Because Epicor shows Approved, the 
    - The Vendor's contacts are invited to view that Sent folder only.
    - The Vendor's Teams thread gets a post with the folder link, the due date when the station has one, and how to return the drawings through the Box File Request.
    - **Vendor Revisions Last Released** is stamped, never earlier than the client's return, and a comment on the row says what was sent.
-   - The status becomes **Vendor working revisions**, and **Approved - Waiting on Field Dimensions** clears.
+   - The status becomes **Vendor working revisions**. Field dimensions stop being owed, and an old **Approved - Waiting on Field Dimensions** tick clears.
 4. **Client Submittal owner:** read the comment on the row before you tick again. A comment that says the send was blocked means nothing was sent.
 
 If the Vendor asks a question while they have the file, tick **Open Vendor Inquiry** and answer in their thread, as on [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html). Untick it when it is answered.
@@ -164,9 +178,31 @@ A refusal is a comment on the Client Submittal row, and the comment names the ro
 | The comment says | Why | What to do |
 |---|---|---|
 | Choose how the client returned it first | **Last Returned By Client As** is still *approval received - needs triage* | [Classify the approval](#triage), then tick again |
-| The client has already returned this job and no Sent round is open | The client has returned the job, and `02_Sent` has no Sent round named the current way (an older job). The initial package is not what the Vendor needs next, so it is not copied | For *approved as noted* or field dimensions, the round opens when you set the choice or tick the box. For *revise and resubmit*, the round opens when the row reads *revise and resubmit* and **Back from client**. Then tick again |
-| The latest return is already in | Every Sent round already has its return from the Vendor | Before a client return: reject that return on its card to open the next round, or tick **Send to PM** if the drawings are ready. After a client return, the round opens by itself; see [how a client return branches](#how-a-client-return-branches) |
+| The client has already returned this job and no Sent round is open | The client has returned the job, and `02_Sent` has no Sent round named the current way (an older job), and the Vendor owes no 3D model or field dimensions. The initial package is not what the Vendor needs next, so it is not copied | For *approved as noted*, the round opens when you set the choice. For *revise and resubmit*, it opens when the row reads *revise and resubmit* and **Back from client**. If the Vendor does owe post-approval work, check **Post-Approval Vendor Work**. Then tick again |
+| The latest return is already in | Every Sent round already has its return from the Vendor, and the Vendor owes no 3D model or field dimensions | Before a client return: reject that return on its card to open the next round, or tick **Send to PM** if the drawings are ready. After a client return, the round opens by itself; see [how a client return branches](#how-a-client-return-branches) |
 | Blocked — nothing was sent to the vendor (another reason) | A check failed (the Vendor's setup or the package link). The comment gives the reason | Fix what it names and tick again |
+
+## What is the job's latest round?
+{: #job-round}
+
+The job's round is recorded once, on the Job Summary row, and is never cleared. The flows fill these fields. Do not edit them.
+
+| Field | What it says |
+|---|---|
+| **Latest Round** | The newest Sent round, for example *R1 r3* or *AAN r3* |
+| **Latest Round Link** | The Box folder |
+| **Latest Round Opened** | When it opened |
+| **Latest Round Station** | Initial Vendor Draw or Client Submittal |
+| **Round State** | *Staging*, *Sent*, *Returned*, or *Closed* |
+
+The Initial Vendor Draw and Client Submittal rows show the same facts as **Job Latest Round**, **Job Round State**, and **Job Round Folder**. Read **Job Round State** before you tick **Send to Vendor**:
+
+- **Staging:** the round is open and not shared. The tick shares it.
+- **Sent:** the Vendor has it. Do not tick again.
+- **Returned:** the Vendor's return is in. Review it, then **Send to PM**. If the Vendor still owes the 3D model or field dimensions, a tick opens the next round from that return instead.
+- **Closed:** the round has gone on to the PM or the client. A tick opens a new round when the Vendor owes work, and otherwise stops and says so.
+
+Jobs whose earlier rounds were folders made by hand show no round until their next one.
 
 ## How do I review the Vendor's revision?
 {: #vendor-revision}
@@ -174,9 +210,11 @@ A refusal is a comment on the Client Submittal row, and the comment names the ro
 1. **Vendor:** returns the revision through the Box File Request.
    - The files are filed in a dated folder under `03_Return`, **Vendor Revisions Last Return** is stamped, and the status becomes **Returned from vendor**.
    - The Client Submittal owner gets a comment on the row and one approval card that links the returned folder.
+   - While the job is at Client Submittal, the tracker also reads the return for 3D. It looks at the loose files and inside each zip, and sets **Return Deliverables** to *3D included*, *2D only*, or *can't tell*. *Can't tell* means a file could not be read, such as a damaged or nested zip. Look at the files yourself. To correct a reading, set **Deliverables Override**, which wins.
+   - A return that reads *3D included* clears the 3D need by itself. If the model reached you another way, remove *3D model* from **Post-Approval Vendor Work**.
 2. **Client Submittal owner:** review the drawings and answer the card.
    - **Reject:** the return is copied into `02_Sent` as the next round, and a comment gives the link. Mark it up, then [send it to the Vendor](#send-to-vendor). Any answer other than Approve does the same.
-   - **Approve:** the drawings are ready for the PM. No new Sent folder opens. Go to [Send to PM](#send-to-pm).
+   - **Approve:** the drawings are ready for the PM. No new Sent folder opens. Go to [Send to PM](#send-to-pm). If the Vendor still owes the 3D model or field dimensions, a **Send to Vendor** tick opens the next round from this return instead.
 
 ## How do I send a resubmittal to the PM?
 {: #send-to-pm}
@@ -233,9 +271,12 @@ A job already further along is left as it is. A rejection does not change Epicor
 ## How do I release the job to Post Processing?
 {: #release}
 
-1. **Client Submittal owner:** when the client has approved and no field dimensions are pending, tick **File Complete Released To Post Processing**.
+1. **Client Submittal owner:** when the client has approved and the Vendor's 3D model and field dimensions are in and reviewed, tick **File Complete Released To Post Processing**.
+   - While the Vendor still owes either, the tick does nothing and the tracker unticks it, so it cannot release the job unreviewed later. The row's **Out of Sequence Warning** says what is still owed. Tick again once the work is in.
    - The client revision becomes *complete*, the status becomes **Released to post processing**, and the Post Processing row becomes **Queue for post processing**.
 2. **Client Submittal owner:** tell the Post Processing row's Assignee that the job is ready. The Managing FE sets that Assignee when scheduling the post-submittal task. See [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html).
+
+In the engineering schedule, an approved job whose Client Submittal is not yet released shows a **Vendor Work Hold** on its post-submittal. It is not scheduled for about 10 business days out, rolling, and counts as waiting on the Vendor. It lifts when the job is released to Post Processing. You do nothing for it.
 
 The job's thread in the project Team's **EXT Engineering** channel carries the outward events of this station: the submittal sent and answered, the client's return, and the handoff to core FE.
 

@@ -12,7 +12,7 @@ corpus_tags: [general]
 
 > **Related**: [External Engineering](/workflows/external-engineering/) | [Package Prep](/workflows/external-engineering/package-prep.html) | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [Box Folders and File Names](/workflows/external-engineering/box-folders.html) | [Notifications and Where to Look](/workflows/external-engineering/notifications.html)
 
-*Current as of 2026-11-28.*
+*Current as of 2026-12-02.*
 
 Tool and process failures on External Engineering jobs, by what you see. Each entry says why it happens and what to do. For everyday gotchas, see [Common Mistakes](/reference/common-mistakes.html).
 
@@ -80,8 +80,8 @@ The comment begins **Blocked — nothing was sent to the vendor**. The reasons i
 | *(Vendor)* has no Vendor Team ID | Fill in the Vendor's **Vendor Team ID** in the Vendors table |
 | *(Vendor)* has no Box Contact Emails, so nobody there could open the package | Fill in the Vendor's **Box Contact Emails** in the Vendors table |
 | Epicor shows the client approved, but nobody has said how the client returned it yet | Set **Last Returned By Client As** to *approved*, *approved as noted*, or *revise and resubmit*. See [Classify an approval](/workflows/external-engineering/client-submittal.html#triage) |
-| The client has already returned this job and no Sent round is open | Open the next round first: set *approved as noted*, tick **Approved - Waiting on Field Dimensions**, or reject the Vendor's return. For *revise and resubmit*, see [No Sent round opened](#no-round-after-client-return) |
-| The latest return is already in. Reject it to open the next round in Sent, or tick Send to PM if the drawings are ready | Answer the Vendor's return card. Reject opens the next round; approve, then tick **Send to PM** |
+| The client has already returned this job and no Sent round is open | Open the next round first: set *approved as noted*, reject the Vendor's return, or, on an approved job that owes the 3D model or field dimensions, tick **Send to Vendor** once to open the round (a second tick shares it). For *revise and resubmit*, see [No Sent round opened](#no-round-after-client-return) |
+| The latest return is already in. Reject it to open the next round in Sent, or tick Send to PM if the drawings are ready | Nothing is owed by the Vendor and no round is open, so there is nothing to send. Answer the Vendor's return card. Reject opens the next round; approve, then tick **Send to PM** |
 | The round could not be named from the job and its revision | The Client Submittal revision is *complete* or not set. Check the Client Submittal row. If it looks right, contact Caleb Marhoover |
 
 Other Send to Vendor comments:
@@ -228,6 +228,32 @@ See [How do I raise an issue for the PM?](/workflows/external-engineering/packag
 
 ---
 
+## Why did the release box untick itself?
+{: #release-unticked}
+
+**What you see:** you ticked **File Complete Released To Post Processing** and it cleared, and the job did not move to Post Processing.
+
+The Vendor still owes the 3D model or the field dimensions after the client's approval. A job cannot be released while that is true, and the tracker unticks the box so it cannot release the job later by surprise. The row's Out of Sequence Warning says what is still owed.
+
+| Cause | What to do |
+|---|---|
+| The Vendor has not returned the 3D model or the field dimensions | Send the round to the Vendor, review what comes back, then tick the release box again |
+| The Vendor's work is not needed on this job | Change **Post-Approval Vendor Work** (remove *3D model*, *Field dimensions*, or set *Neither*), then tick again |
+
+## Why does Return Deliverables say can't tell?
+{: #return-deliverables-cant-tell}
+
+**What you see:** **Return Deliverables** on the Client Submittal row reads *can't tell* after a Vendor return.
+
+The tracker looks at each return's files, and inside its zips, to see whether the 3D model came back. A zip it cannot read (damaged, nested, or a 7z or rar file) reads *can't tell*. Open the files yourself. If the 3D model is there, set **Deliverables Override** to *3D included*. If it is not, set it to *2D only*. The override wins.
+
+## Why does the schedule show a Vendor Work Hold?
+{: #vendor-work-hold}
+
+**What you see:** an External Engineering job's post-submittal shows **Vendor Work Hold** in the engineering schedule, and is not scheduled before about ten business days out.
+
+Epicor shows Approved as soon as the client approves the 2D drawings. If the tracker still has the job at Client Submittal, the Vendor may still owe the 3D model or field dimensions, so the schedule does not treat the post-submittal as ready. The hold is counted as waiting on the Vendor. It lifts when the Client Submittal owner releases the job to Post Processing. A job with no tracker row is not held.
+
 ## Why wasn't PA Approved set in Epicor?
 {: #pa-approved}
 
@@ -251,7 +277,7 @@ The send to the PM goes ahead either way. PA Approved is one of the milestones t
 | How the client returned it | Why no round opened | What to do |
 |---|---|---|
 | *approval received - needs triage* | Nothing opens until you say how the client returned it | [Classify the approval](/workflows/external-engineering/client-submittal.html#triage) |
-| *approved* | A plain approval opens no round | If field dimensions are pending, tick **Approved - Waiting on Field Dimensions**. Otherwise [release to Post Processing](/workflows/external-engineering/client-submittal.html#release) |
+| *approved* | A plain approval opens no round until you tick **Send to Vendor** | If the Vendor still owes the 3D model or the field dimensions, tick **Send to Vendor** once to open the round. Otherwise [release to Post Processing](/workflows/external-engineering/client-submittal.html#release) |
 | *revise and resubmit* | A round opens only when the row reads *revise and resubmit* and **Back from client**. A return recorded before 30 November 2026 did not open one | Check both fields. If the round is still missing, make it by hand in `02_Sent` with the next name (see [Round names](/workflows/external-engineering/box-folders.html#round-names)), copy in the Vendor's latest return and the client's markup, then tick **Send to Vendor** |
 | Any, with a comment that a Sent round is already open | A round is still waiting on the Vendor, so no new round was opened | Mark up that open round and tick **Send to Vendor** |
 | Any, with a comment "There is no returned folder to copy into the next round yet" | The Vendor has never returned anything for this job, so there is nothing to copy | Contact Caleb Marhoover |

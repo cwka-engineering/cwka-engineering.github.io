@@ -12,7 +12,7 @@ corpus_tags: [general]
 
 > **Related**: [External Engineering](/workflows/external-engineering/) | [Package Prep](/workflows/external-engineering/package-prep.html) | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) | [Adjacent Roles & Interfaces](/reference/adjacent-roles/)
 
-*Current as of 2026-11-28.*
+*Current as of 2026-12-02.*
 
 Each of the four stations has an owner. The procedure pages name owners, not people. Who holds each role today is on the one line at the bottom of this page.
 
@@ -24,7 +24,7 @@ There is generally no Lead Engineer on an External Engineering job. That work fa
 |---|---|---|
 | **Package Prep owner** | The job's Package Prep row in the tracker. Scopes the job and links the Vendor on the job. Raises questions for the PM. Completes the material specs and puts the material schedule in the package. Builds the package in the job's package folder. Sends the package to the PM, which sets **PA Approved** in Epicor. Hands the approved package to the Initial Vendor Draw owner | From the moment the job appears in the tracker until the PM approves the package |
 | **Initial Vendor Draw owner** | The job's Initial Vendor Draw row. Sends the package to the Vendor. Answers the Vendor's questions in the Vendor's Teams thread. Reviews each Vendor return. Sends the drawings to the PM for approval | From the PM's approval of the package until the PM approves the Vendor's drawings |
-| **Client Submittal owner** | The job's Client Submittal row. Records how the client returned the drawings. Marks up the client's comments for the Vendor and sends them. Reviews the Vendor's revisions and sends each resubmittal to the PM. Releases the finished file to Post Processing | From the first client submittal until the file is released to Post Processing |
+| **Client Submittal owner** | The job's Client Submittal row. Records how the client returned the drawings. Marks up the client's comments for the Vendor and sends them. Reviews the Vendor's revisions and sends each resubmittal to the PM. After approval, tracks the 3D model and field dimensions the Vendor still owes and releases the finished file to Post Processing | From the first client submittal until the file is released to Post Processing |
 | **Post Processing owner** | The job's Post Processing row, the engineering schedule, and the job's `01_FE_Models` folder. Does the post-submittal work, translates the Vendor's returned files into a conformant Rhino model, and releases the job to PE | From release to Post Processing until the job is released to PE |
 | **Project Manager (PM)** | Approvals cards in Teams, the job's thread in the project Team's **EXT Engineering** channel, Epicor, and the job's `02_Returned` folder. Approves or rejects the package. Answers questions that can hold the job. Approves or rejects the Vendor's drawings and each resubmittal. Sends the set to the client, records the client's answer in Epicor, and files the client's markups. Owns RFIs and scope changes | When the team asks: the package, a question, the drawings. Then at each client round |
 | **Core FE and PE** | The normal [FE to PE Release](/workflows/fe-to-pe-release.html). The Post Processing owner is a core FE engineer and submits the release. PE receives it like any other release | After Post Processing |

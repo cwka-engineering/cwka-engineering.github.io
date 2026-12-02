@@ -12,7 +12,7 @@ corpus_tags: [general, fe-release]
 
 > **Related**: [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [FE to PE Release](/workflows/fe-to-pe-release.html) | [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html) | [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html) | [Box Folders and File Names](/workflows/external-engineering/box-folders.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-11-28.*
+*Current as of 2026-12-02.*
 
 Post Processing is the last station on an External Engineering job. It turns the Vendor's approved deliverables into a job core PE can take: a conformant Rhino model, a complete BOM, and a normal FE to PE release. It starts when the Client Submittal owner ticks **File Complete Released To Post Processing**, and it ends when **Released To PE** is ticked on the job's Post Processing row.
 
@@ -39,7 +39,7 @@ Extract the Vendor's zip files outside Box Drive, on a short local root such as 
 ## How do I take a job through Post Processing?
 {: #steps}
 
-1. **Client Submittal owner:** ticks **File Complete Released To Post Processing** on the Client Submittal row. The Post Processing row becomes **Queue for post processing**. See [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#release).
+1. **Client Submittal owner:** ticks **File Complete Released To Post Processing** on the Client Submittal row. The Post Processing row becomes **Queue for post processing**. A job is not released while the Vendor still owes the 3D model or the field dimensions; see [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#release).
 2. **Managing FE:** sets the **Assignee** on the job's Post Processing row to the engineer scheduled for the post-submittal task, if it is not already set.
 3. **Client Submittal owner:** tells the Assignee in chat that the job is ready. The tracker does not tell them.
 4. **Post Processing owner:** sets the status to **File Working** when you start. There is no "file started" box, so this one status is set by hand.
@@ -66,6 +66,11 @@ If you need the PM to answer something, raise an issue from the Post Processing 
 | Held For Issue | PM | An open issue with **Hold Job** ticked |
 | File Working | Post Processing owner | Set by hand when the work starts |
 | Released to PE | Done | **Released To PE** is ticked |
+
+## Why a job may wait before Post Processing
+{: #vendor-work-wait}
+
+Epicor's Approved only means the client approved the 2D drawings. The Vendor may still owe a fabrication-ready 3D model and the field dimensions. Until the Client Submittal owner has them and releases the job, the Post Processing row stays at **Waiting for submittal release**, and in the engineering schedule the job's post-submittal shows **Vendor Work Hold**. See [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#approved).
 
 ## Release gate milestones
 {: #release-gate}

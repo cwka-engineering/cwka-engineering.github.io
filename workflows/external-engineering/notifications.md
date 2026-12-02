@@ -12,7 +12,7 @@ corpus_tags: [general]
 
 > **Related**: [External Engineering](/workflows/external-engineering/) | [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html) | [Package Prep](/workflows/external-engineering/package-prep.html) | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [Submittal Approval](/tools/approvals-process.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-11-28.*
+*Current as of 2026-12-02.*
 
 An External Engineering job produces messages in six places. Each place has its own readers. The team's working updates stay on the tracker and in the Vendor's thread. The PM sees only what the team asks of them and the outward events of the job.
 
@@ -67,7 +67,7 @@ These events work the same on the Initial Vendor Draw row and on the Client Subm
 |---|---|---|---|---|
 | **Send to Vendor** sends a round | A post in the Vendor's Teams thread with the folder link, the due date when the station has one, and how to upload. A Box invitation to the Vendor's Box contacts for that one folder. Record comment on the station row saying what was sent and where, with any open issues | The Vendor (thread, Box); the team (comment) | No one | Yes |
 | **Send to Vendor** is blocked | Record comment on the station row: "Blocked — nothing was sent to the vendor", with the reason | The team | The row's **Assignee** | No |
-| A round opens (a rejected return, *approved as noted*, **Approved - Waiting on Field Dimensions**, or a *revise and resubmit* return) | Record comment on the station row with the folder link. The Vendor is not told until **Send to Vendor** | The team | No one | No |
+| A round opens (a rejected return, *approved as noted*, the first **Send to Vendor** tick on an approved job that owes vendor work, or a *revise and resubmit* return) | Record comment on the station row with the folder link, naming the row's Assignee. The Vendor is not told until **Send to Vendor** shares the round | The team | No one | No |
 | The Vendor's upload is filed | Record comment on the station row (one PDF, several PDFs, files but no PDF, or a file type it does not recognize). One receipt in the Vendor's thread. One review card in Teams Approvals for the batch | The team (comment, card); the Vendor (receipt) | No one. The card goes straight to the station owner | Yes, for a single-PDF upload only |
 | The station owner answers the review card | Record comment on the station row: ready for the PM, or the next round's folder link | The team | No one | No |
 | The Vendor asks a question | The Vendor's Teams thread. Nothing is posted by the tracker; tick **Open Vendor Inquiry** | The team | As the Vendor writes it | No |
