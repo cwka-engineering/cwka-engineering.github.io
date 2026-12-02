@@ -107,9 +107,9 @@ flowchart TD
 ### Approved
 {: #approved}
 
-When the client approves the 2D drawings, the Vendor may still owe a fabrication-ready 3D model and the field dimensions. **Post-Approval Vendor Work** on the Client Submittal row says which. It has three choices: *3D model*, *Field dimensions*, and *Neither*. Blank counts as both, so every job needs both from the Vendor until you clear one.
+When the client approves the 2D drawings, the Vendor may still owe a fabrication-ready 3D model and the field dimensions. **Remaining Post-Approval Vendor Work** on the Client Submittal row says which. It has three choices: *3D model*, *Field dimensions*, and *Neither*. Blank counts as both, so every job needs both from the Vendor until you clear one.
 
-1. **Client Submittal owner:** check **Post-Approval Vendor Work**.
+1. **Client Submittal owner:** check **Remaining Post-Approval Vendor Work**.
    - Remove *Field dimensions* if the team will take them in post-submittal.
    - Remove *3D model* if the 3D is already in hand.
    - Choose *Neither* if the Vendor owes nothing more.
@@ -118,7 +118,7 @@ When the client approves the 2D drawings, the Vendor may still owe a fabrication
 3. **Client Submittal owner:** mark the files up in that folder, asking for the 3D model, the field dimensions, or both. Then tick **Send to Vendor** again. The second tick shares the round with the Vendor. See [Send to Vendor](#send-to-vendor).
 4. **Client Submittal owner:** when the Vendor's files come back, review the [return](#vendor-revision). When the Vendor owes nothing more, [release the job to Post Processing](#release).
 
-Field dimensions stop being owed when the round is sent to the Vendor, or when you remove *Field dimensions* from **Post-Approval Vendor Work**.
+Field dimensions stop being owed when the round is sent to the Vendor, or when you remove *Field dimensions* from **Remaining Post-Approval Vendor Work**.
 
 **Approved - Waiting on Field Dimensions** is still on the row and still works, but it is being retired. Do not use it on new jobs.
 
@@ -178,7 +178,7 @@ A refusal is a comment on the Client Submittal row, and the comment names the ro
 | The comment says | Why | What to do |
 |---|---|---|
 | Choose how the client returned it first | **Last Returned By Client As** is still *approval received - needs triage* | [Classify the approval](#triage), then tick again |
-| The client has already returned this job and no Sent round is open | The client has returned the job, and `02_Sent` has no Sent round named the current way (an older job), and the Vendor owes no 3D model or field dimensions. The initial package is not what the Vendor needs next, so it is not copied | For *approved as noted*, the round opens when you set the choice. For *revise and resubmit*, it opens when the row reads *revise and resubmit* and **Back from client**. If the Vendor does owe post-approval work, check **Post-Approval Vendor Work**. Then tick again |
+| The client has already returned this job and no Sent round is open | The client has returned the job, and `02_Sent` has no Sent round named the current way (an older job), and the Vendor owes no 3D model or field dimensions. The initial package is not what the Vendor needs next, so it is not copied | For *approved as noted*, the round opens when you set the choice. For *revise and resubmit*, it opens when the row reads *revise and resubmit* and **Back from client**. If the Vendor does owe post-approval work, check **Remaining Post-Approval Vendor Work**. Then tick again |
 | The latest return is already in | Every Sent round already has its return from the Vendor, and the Vendor owes no 3D model or field dimensions | Before a client return: reject that return on its card to open the next round, or tick **Send to PM** if the drawings are ready. After a client return, the round opens by itself; see [how a client return branches](#how-a-client-return-branches) |
 | Blocked — nothing was sent to the vendor (another reason) | A check failed (the Vendor's setup or the package link). The comment gives the reason | Fix what it names and tick again |
 
@@ -211,7 +211,7 @@ Jobs whose earlier rounds were folders made by hand show no round until their ne
    - The files are filed in a dated folder under `03_Return`, **Vendor Revisions Last Return** is stamped, and the status becomes **Returned from vendor**.
    - The Client Submittal owner gets a comment on the row and one approval card that links the returned folder.
    - While the job is at Client Submittal, the tracker also reads the return for 3D. It looks at the loose files and inside each zip, and sets **Return Deliverables** to *3D included*, *2D only*, or *can't tell*. *Can't tell* means a file could not be read, such as a damaged or nested zip. Look at the files yourself. To correct a reading, set **Deliverables Override**, which wins.
-   - A return that reads *3D included* clears the 3D need by itself. If the model reached you another way, remove *3D model* from **Post-Approval Vendor Work**.
+   - A return that reads *3D included* clears the 3D need by itself. If the model reached you another way, remove *3D model* from **Remaining Post-Approval Vendor Work**.
 2. **Client Submittal owner:** review the drawings and answer the card.
    - **Reject:** the return is copied into `02_Sent` as the next round, and a comment gives the link. Mark it up, then [send it to the Vendor](#send-to-vendor). Any answer other than Approve does the same.
    - **Approve:** the drawings are ready for the PM. No new Sent folder opens. Go to [Send to PM](#send-to-pm). If the Vendor still owes the 3D model or field dimensions, a **Send to Vendor** tick opens the next round from this return instead.

@@ -238,7 +238,7 @@ The Vendor still owes the 3D model or the field dimensions after the client's ap
 | Cause | What to do |
 |---|---|
 | The Vendor has not returned the 3D model or the field dimensions | Send the round to the Vendor, review what comes back, then tick the release box again |
-| The Vendor's work is not needed on this job | Change **Post-Approval Vendor Work** (remove *3D model*, *Field dimensions*, or set *Neither*), then tick again |
+| The Vendor's work is not needed on this job | Change **Remaining Post-Approval Vendor Work** (remove *3D model*, *Field dimensions*, or set *Neither*), then tick again |
 
 ## Why does Return Deliverables say can't tell?
 {: #return-deliverables-cant-tell}
