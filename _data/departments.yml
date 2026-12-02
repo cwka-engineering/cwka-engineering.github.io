@@ -336,7 +336,7 @@ departments:
       - code: "SDBO"
         name: "Senior Director of Business Operations"
         type: "leadership"
-        note: "Concerned with labor budgets and schedules. Managing FE, Managing PE, and the Master Scheduler report to this role. Supports the managing engineers on hiring, reviews, and promotions."
+        note: "Concerned with labor budgets and schedules. The Purchasing, Engineering, and Project Management departments report to this role, including the Managing FE, Managing PE, and Master Scheduler. Supports the managing engineers on hiring, reviews, and promotions."
       - code: "DIR"
         name: "Director of Technology & Computational Design"
         type: "leadership"

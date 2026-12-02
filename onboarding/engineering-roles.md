@@ -29,7 +29,7 @@ Above the FE and PE levels, the Managing FE and Managing PE manage people day-to
 
 Reports to the CEO.
 
-- The Managing FE and Managing PE report to this role, as does the Master Scheduler.
+- The Purchasing, Engineering, and Project Management departments report to this role. The Managing FE and Managing PE report to it directly, as does the Master Scheduler.
 - Primarily concerned with labor budgets and schedules across the department.
 - Supports the managing engineers on hiring, annual reviews, and promotions (see [Hiring, reviews, and promotions](#hiring-reviews-promotions)).
 
