@@ -35,19 +35,15 @@ Reports to the CEO.
 
 ### Director of Technology & Computational Design
 
-Reports to the CEO. Has no direct reports.
+Reports to the CEO. Has no direct reports. A technical leadership role: it leads through the systems, standards, and tools the department works in. People, schedule, and delivery belong to engineering management.
 
-A technical leadership role. It leads through the systems, standards, and tools the department works in, not through managing the department's people, schedule, or delivery, which belong to engineering management.
-
-- **Engineering software stack.** Owns the Engineering Toolkit, the FE release diagnostic tool, this wiki and its assistant, the scheduling and labor-reporting platform, and the translation and integration tools that connect them. Has final authority over the systems and software Engineering works in. These responsibilities do not transfer to the managing engineers.
-- **Integration, automation, and AI.** Leads this work across all departments, not only Engineering, and extends proven tools to other departments as they need them.
-- **ERP and integrations.** Leads the integration roadmap with the IT/ERP Administrator, who owns the ERP and office software stack. This role owns the engineering tools and the automations built on them.
-- **Scheduling, capacity, and reporting.** Owns the scheduling platform and the reporting built on it, including weekly labor and throughput figures and forward capacity views.
-- **Workflow partnership.** Works closely with engineering management on how and where engineering does its work, including standards, release processes, and the split of work between internal staff and outside vendors.
-- **Computational design.** The department's seniormost computational expert. Leads the computational scope on the most demanding projects, builds depth in the computational design team, and engages directly with engineering work as a teaching and capability-building activity.
-- **Standard products and configurators.** Captures construction knowledge in standard libraries and configurators, starting with casework.
-- **Bid-stage review and representation.** Supports Preconstruction with technical review of computation-heavy proposals, and represents the company's computational fabrication work externally.
-- Maintains a direct relationship with a small number of senior engineers who take on **012 ENG Dept Improvement** work (toolkit development, standards authorship, SOP writing, R&D) as departmental technical contributors — an informal, individually-assigned relationship, not a formal designation — assigning and overseeing that work in coordination with the relevant managing engineer.
+- **Engineering software stack.** Owns the Engineering Toolkit, the FE release diagnostic tool, this wiki and its assistant, the scheduling and labor-reporting platform, and the integration tools between them. Has final authority over the systems and software Engineering works in; none of this transfers to the managing engineers.
+- **Integration, automation, and AI.** Leads this work across all departments. Owns the engineering tools and the automations built on them; the IT/ERP Administrator owns the ERP and office software stack, and the two lead the integration roadmap together.
+- **Scheduling and reporting.** Owns the scheduling platform and the reporting built on it: weekly labor and throughput figures and forward capacity views.
+- **Workflow partnership.** Works with engineering management on how and where engineering does its work: standards, release processes, and the split between internal staff and outside vendors.
+- **Computational design.** The seniormost computational expert. Leads the computational scope of the most demanding projects, builds depth in the computational design team, and teaches through direct engineering work.
+- **Products and bids.** Builds standard libraries and configurators, starting with casework, and supports Preconstruction with technical review of computation-heavy proposals.
+- Maintains a direct, informal relationship with a few senior engineers on **012 ENG Dept Improvement** work (toolkit development, standards, SOPs, R&D), assigning and overseeing it in coordination with the relevant managing engineer.
 
 ### Hiring, reviews, and promotions
 {: #hiring-reviews-promotions}
