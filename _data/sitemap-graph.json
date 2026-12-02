@@ -172,7 +172,7 @@
       "id": "/reference/glossary.html",
       "title": "Glossary",
       "section": "Home",
-      "degree": 29
+      "degree": 30
     },
     {
       "id": "/reference/",
@@ -544,7 +544,7 @@
       "id": "/workflows/external-engineering/troubleshooting.html",
       "title": "Troubleshooting",
       "section": "Workflows",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "/workflows/fabrication-engineer/bim-coordination.html",
@@ -1385,6 +1385,10 @@
     {
       "source": "/reference/glossary.html",
       "target": "/workflows/external-engineering/station-owners.html"
+    },
+    {
+      "source": "/reference/glossary.html",
+      "target": "/workflows/external-engineering/troubleshooting.html"
     },
     {
       "source": "/reference/glossary.html",
