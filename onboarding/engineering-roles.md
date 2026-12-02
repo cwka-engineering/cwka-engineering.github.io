@@ -37,11 +37,17 @@ Reports to the CEO.
 
 Reports to the CEO. Has no direct reports.
 
-- Owns the Engineering Toolkit, all custom engineering software, ERP integrations, and cross-platform automation, and has final authority over the systems and software stack Engineering works in. These systems responsibilities do not transfer to the managing engineers. The same authority now extends to how other departments do their work.
-- Sets the technical direction of the department. The Managing FE and Managing PE continue in their roles as they were defined; they take their staffing and schedule direction from the Senior Director of Business Operations.
-- Department's seniormost computational expert; leads early scaffolding on complex procedural/generative work beyond current team capability. Engages directly with engineering work only as a teaching/capability-building activity, not as a deliverable.
+A technical leadership role. It leads through the systems, standards, and tools the department works in, not through managing the department's people, schedule, or delivery, which belong to engineering management.
+
+- **Engineering software stack.** Owns the Engineering Toolkit, the FE release diagnostic tool, this wiki and its assistant, the scheduling and labor-reporting platform, and the translation and integration tools that connect them. Has final authority over the systems and software Engineering works in. These responsibilities do not transfer to the managing engineers.
+- **Integration, automation, and AI.** Leads this work across all departments, not only Engineering, and extends proven tools to other departments as they need them.
+- **ERP and integrations.** Leads the integration roadmap with the IT/ERP Administrator, who owns the ERP and office software stack. This role owns the engineering tools and the automations built on them.
+- **Scheduling, capacity, and reporting.** Owns the scheduling platform and the reporting built on it, including weekly labor and throughput figures and forward capacity views.
+- **Workflow partnership.** Works closely with engineering management on how and where engineering does its work, including standards, release processes, and the split of work between internal staff and outside vendors.
+- **Computational design.** The department's seniormost computational expert. Leads the computational scope on the most demanding projects, builds depth in the computational design team, and engages directly with engineering work as a teaching and capability-building activity.
+- **Standard products and configurators.** Captures construction knowledge in standard libraries and configurators, starting with casework.
+- **Bid-stage review and representation.** Supports Preconstruction with technical review of computation-heavy proposals, and represents the company's computational fabrication work externally.
 - Maintains a direct relationship with a small number of senior engineers who take on **012 ENG Dept Improvement** work (toolkit development, standards authorship, SOP writing, R&D) as departmental technical contributors — an informal, individually-assigned relationship, not a formal designation — assigning and overseeing that work in coordination with the relevant managing engineer.
-- Defines the department's technical roadmap and R&D priorities; collaborates with Sales, PM, and Operations on complex scope and business development; represents engineering at the executive level.
 
 ### Hiring, reviews, and promotions
 {: #hiring-reviews-promotions}
