@@ -21,33 +21,47 @@ For definitions of acronyms and terms used in this document, see the [Glossary](
 
 ## Engineering Leadership
 
-Above the FE and PE levels, three roles set technical direction and manage people day-to-day. Full job descriptions are held by HR; this is a summary. The Director, Managing FE, and Managing PE hold a standing **weekly three-way strategy call** to coordinate across FE/PE pipeline handoffs, systems priorities, and cross-site alignment.
+Above the FE and PE levels, the Managing FE and Managing PE manage people day-to-day. Two other roles shape how engineering runs: the Senior Director of Business Operations, who is concerned with labor budgets and schedules, and the Director of Technology & Computational Design, who owns the systems and software engineering works in. Full job descriptions are held by HR; this is a summary. The Director of Technology, Managing FE, and Managing PE hold a standing **weekly three-way strategy call** to coordinate across FE/PE pipeline handoffs, systems priorities, and cross-site alignment.
 
-### Director of Engineering & Computational Design
+*Current as of 2026-12-01. There is no longer a Director of Engineering role; its responsibilities are divided among the roles below.*
 
-Reports to the General Manager. Primary financial accountability is project engineering budget performance across the portfolio.
+### Senior Director of Business Operations
 
-- Owns the Engineering Toolkit, all custom engineering software, ERP integrations, and cross-platform automation — these systems responsibilities do not transfer to the managing engineers.
+Reports to the CEO.
+
+- The Managing FE and Managing PE report to this role, as does the Master Scheduler.
+- Primarily concerned with labor budgets and schedules across the department.
+- Supports the managing engineers on hiring, annual reviews, and promotions (see [Hiring, reviews, and promotions](#hiring-reviews-promotions)).
+
+### Director of Technology & Computational Design
+
+Reports to the CEO. Has no direct reports.
+
+- Owns the Engineering Toolkit, all custom engineering software, ERP integrations, and cross-platform automation, and has final authority over the systems and software stack Engineering works in. These systems responsibilities do not transfer to the managing engineers. The same authority now extends to how other departments do their work.
+- Sets the technical direction of the department. The Managing FE and Managing PE continue in their roles as they were defined; they take their staffing and schedule direction from the Senior Director of Business Operations.
 - Department's seniormost computational expert; leads early scaffolding on complex procedural/generative work beyond current team capability. Engages directly with engineering work only as a teaching/capability-building activity, not as a deliverable.
-- Provides strategic direction to the Managing FE and Managing PE, who report to the Director.
-- Makes final hiring decisions for all engineering roles (managing engineers participate in interviews and advise); conducts department-wide annual reviews in partnership with the managing engineers.
 - Maintains a direct relationship with a small number of senior engineers who take on **012 ENG Dept Improvement** work (toolkit development, standards authorship, SOP writing, R&D) as departmental technical contributors — an informal, individually-assigned relationship, not a formal designation — assigning and overseeing that work in coordination with the relevant managing engineer.
 - Defines the department's technical roadmap and R&D priorities; collaborates with Sales, PM, and Operations on complex scope and business development; represents engineering at the executive level.
 
+### Hiring, reviews, and promotions
+{: #hiring-reviews-promotions}
+
+The managing engineers make hiring, annual review, and promotion decisions for their teams, with the support of the Senior Director of Business Operations. The CEO must approve every hire, firing, and promotion.
+
 ### Managing Fabrication Engineer
 
-Reports to the Director.
+Reports to the Senior Director of Business Operations.
 
 - Primary people manager and day-to-day technical authority for the FE team; first escalation point for technical and workflow questions.
 - Owns the FE schedule (weekly scheduling meetings, staff rebalancing) and tracks FE labor budget performance; coaches and develops FE staff.
 - First-line technical resource on **established** build strategies — novel build-strategy questions still escalate to the PA.
 - Does **not** pre-approve individual FE releases (that stays engineer-driven via the diagnostic tool and checklist); focuses instead on process consistency, recurring-failure pattern recognition, and escalation on genuinely ambiguous release situations. The diagnostic tool automates most checklist items, and the Lead Engineer's informal pre-review (see [Lead Engineer Responsibilities](/onboarding/lead-engineer.html)) covers much of the judgment-dependent remainder.
 - Pushes PMs, PAs, Production, and Sales for information engineers need to keep working, reassigning staff rather than letting them stall; establishes clear specifications with Leads/PMs at project launch and enforces the PA working session requirement.
-- Flags design changes during rework that warrant a Change Order rather than absorbing scope into the engineering budget; surfaces gaps or conflicts in existing standards observed in daily work for the Director to synthesize into wiki/toolkit updates.
+- Flags design changes during rework that warrant a Change Order rather than absorbing scope into the engineering budget; surfaces gaps or conflicts in existing standards observed in daily work for the Director of Technology to synthesize into wiki/toolkit updates.
 
 ### Managing Production Engineer
 
-Reports to the Director.
+Reports to the Senior Director of Business Operations.
 
 - Primary people manager and day-to-day technical authority for the PE team across both manufacturing sites.
 - Primary measure for this role is throughput and schedule performance — labor budget is secondary (the reverse emphasis from the Managing FE role).

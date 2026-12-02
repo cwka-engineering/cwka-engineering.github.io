@@ -40,7 +40,7 @@ Internal feedback — from any source, at any stage — does not constitute a re
 
 - PM comments on the submittal card, before the set goes to the client
 - Project Advisor comments on the build strategy, from the working session or later strategy review
-- Engineering Director or lead engineer feedback
+- Engineering management or lead engineer feedback
 - Any internal back-and-forth prior to the drawing leaving the building
 
 Revisions are a record of the client review history, not the internal development history.

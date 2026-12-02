@@ -189,7 +189,7 @@ Job scheduling is handled via the Scheduling Dashboards in Epicor. See [Epicor U
 ### Key Responsibilities
 
 - Develop, control, and maintain integrated manufacturing and engineering schedules for all awarded projects; update job scheduling due to ship date changes using scheduling workbenches in Epicor
-- Import Epicor data into engineering scheduling software and coordinate with the Director of Engineering to allocate engineering resources across projects
+- Import Epicor data into engineering scheduling software and coordinate with the Senior Director of Business Operations, to whom the Master Scheduler reports, to allocate engineering resources across projects
 - Regularly report production and engineering schedule status to management and project teams, proactively identifying constraints, conflicts, and risks; deliver standardized weekly capacity reports
 - Organize and facilitate recurring meetings to review jobs that are over or under budget across all departments
 - Monitor data health and troubleshoot scheduling issues; coordinate with PMs and Engineers on scheduling conflicts

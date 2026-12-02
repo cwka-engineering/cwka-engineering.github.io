@@ -67,7 +67,7 @@ The check counts approved PTO and holiday time from Paylocity toward the week. I
 | **PTO_WASTED** | PTO taken in a week where you already worked 40 hours | PTO beyond 40 hours does not carry over. Confirm with your manager whether it was intended. See [Weekly Time Approval](/tools/time-entry/weekly-approval.html) |
 | **No labor rows** | No entries at all for the period | If you worked, submit your time immediately |
 
-The Director of Engineering and Engineering Consultants are not checked for Miss, OT, Break!, Lunch?, or no labor rows. The other checks apply to everyone.
+The Director of Technology & Computational Design and Engineering Consultants are not checked for Miss, OT, Break!, Lunch?, or no labor rows. The other checks apply to everyone.
 
 ## How do I clock into a job using Office MES?
 {: #how-to-clock-in-mes}
@@ -249,7 +249,7 @@ Department-wide or company-wide meetings with no project-specific agenda: all-ha
 Any activity where the primary purpose is skill transfer, for both trainer and trainee: onboarding, software walkthroughs, Rhino/Epicor training, and standards reviews.
 
 **ENG Dept Improvement (012)**
-Assigned development of department assets: Engineering Toolkit work, plugin and script development, PE checklists, SOP writing, hardware library updates, and new machine setup and qualification. Work should be manager-sanctioned before logging here — in practice, this work is assigned to a small number of senior engineers and overseen by the Director of Engineering & Computational Design, in coordination with the relevant Managing FE/PE. See [Engineering Leadership](/onboarding/engineering-roles.html#engineering-leadership).
+Assigned development of department assets: Engineering Toolkit work, plugin and script development, PE checklists, SOP writing, hardware library updates, and new machine setup and qualification. Work should be manager-sanctioned before logging here — in practice, this work is assigned to a small number of senior engineers and overseen by the Director of Technology & Computational Design, in coordination with the relevant Managing FE/PE. See [Engineering Leadership](/onboarding/engineering-roles.html#engineering-leadership).
 
 **Machine Maintenance (015)**
 Computer and software issues that interrupt work, threshold > 15 minutes: software installation for a new workstation, VPN troubleshooting, Rhino/GH plugin installs, and virus protection issues. Routine updates and brief restarts under 15 minutes do not qualify.

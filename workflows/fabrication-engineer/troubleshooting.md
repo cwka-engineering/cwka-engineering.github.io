@@ -42,7 +42,7 @@ corpus_tags: [fe-release]
 
 ## Getting Help
 
-- **Toolkit Issues**: Check with senior FE or Engineering Director
+- **Toolkit Issues**: Check with senior FE or the Director of Technology & Computational Design
 - **Epicor Issues**: Contact IT or the Master Scheduler
 - **Process Questions**: See [FE Workflow Overview](/workflows/fabrication-engineer/) or ask your Managing Fabrication Engineer — the first escalation point for technical and workflow questions
 

@@ -57,6 +57,6 @@ The examples under each area are **illustrative** (common pathways), not an exha
 
 1. **Self-assessment and discussion** — You and your Managing FE or Managing PE use this framework in 1:1s to set goals and track progress.
 2. **Evidence gathering** — You collect concrete evidence of senior-level contributions over the required timeframe.
-3. **Formal proposal** — You organize evidence into a short written proposal for the Director.
-4. **Peer review** — The Director solicits **confidential feedback** from **two to three** relevant peers.
-5. **Final decision** — The Director reviews the proposal and peer input and decides.
+3. **Formal proposal** — You organize evidence into a short written proposal for your Managing FE or Managing PE.
+4. **Peer review** — Your Managing FE or Managing PE solicits **confidential feedback** from **two to three** relevant peers.
+5. **Final decision** — Your Managing FE or Managing PE reviews the proposal and peer input and decides, with the support of the Senior Director of Business Operations. The CEO must approve every promotion.
