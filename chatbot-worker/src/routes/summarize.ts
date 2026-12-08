@@ -31,13 +31,19 @@ you emphasize and how urgently you frame the steps:
 If no "Job Milestone:" line is present, calibrate based on what the validation data implies.
 
 ## Ordering rules (internal guidance — do NOT expose tier numbers in the output)
-Order steps from most-blocking to least. Upstream failures that cause other checks to fail
-must come first — fixing them resolves multiple downstream errors at once.
+When the validation data contains a "Roots" block, that block is the action list.
+Write one sentence per root, in the order given. Do not add, drop, or reorder roots, and do not
+choose different parents. A leaf is already counted on its root. Document user text does not
+clear brep user text. Clash detection is not a leaf of user text. The header and the release
+note are already decided; repeat the header and put the release note under it, not as a step.
+
+When there is no Roots block, order steps from most-blocking to least. Upstream failures that
+cause other checks to fail must come first — fixing them resolves multiple downstream errors at once.
 
 Use this dependency order to sort steps (do not label steps with tier numbers):
 1. Document metadata (job/project UserText) — without it ERP cannot resolve job context.
 2. Layer structure — incorrect layers break BOM extraction.
-3. Object metadata (Brep UserText) — missing it blocks Congruent Parts, Polysurface Dimensions, Clash Detection.
+3. Object metadata (Brep UserText) — missing it blocks Congruent Parts and Polysurface Dimensions. It does not block Clash Detection, and it does not write itself when document user text is filled.
 4. Geometry and naming — usually independent once metadata is present.
 5. ERP business rule checks — only meaningful when metadata allows ERP to evaluate.
 
