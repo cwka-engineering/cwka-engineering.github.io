@@ -12,7 +12,7 @@ corpus_tags: [general]
 
 > **Related**: [External Engineering](/workflows/external-engineering/) | [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html) | [Package Prep](/workflows/external-engineering/package-prep.html) | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [Submittal Approval](/tools/approvals-process.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-12-02.*
+*Current as of 2026-12-19.*
 
 An External Engineering job produces messages in six places. Each place has its own readers. The team's working updates stay on the tracker and in the Vendor's thread. The PM sees only what the team asks of them and the outward events of the job.
 
@@ -67,7 +67,7 @@ These events work the same on the Initial Vendor Draw row and on the Client Subm
 |---|---|---|---|---|
 | **Send to Vendor** sends a round | A post in the Vendor's Teams thread with the folder link, the due date when the station has one, and how to upload. A Box invitation to the Vendor's Box contacts for that one folder. Record comment on the station row saying what was sent and where, with any open issues | The Vendor (thread, Box); the team (comment) | No one | Yes |
 | **Send to Vendor** is blocked | Record comment on the station row: "Blocked — nothing was sent to the vendor", with the reason | The team | The row's **Assignee** | No |
-| A round opens (a rejected return, *approved as noted*, the first **Send to Vendor** tick on an approved job that owes vendor work, or a *revise and resubmit* return) | Record comment on the station row with the folder link, naming the row's Assignee. The Vendor is not told until **Send to Vendor** shares the round | The team | No one | No |
+| A round opens (a rejected return, *approved as noted*, or a *revise and resubmit* return) | Record comment on the station row with the folder link, naming the row's Assignee. The Vendor is not told until **Send to Vendor** shares the round | The team | No one | No |
 | The Vendor's upload is filed | Record comment on the station row (one PDF, several PDFs, files but no PDF, or a file type it does not recognize). One receipt in the Vendor's thread. One review card in Teams Approvals for the batch | The team (comment, card); the Vendor (receipt) | No one. The card goes straight to the station owner | Yes, for a single-PDF upload only |
 | The station owner answers the review card | Record comment on the station row: ready for the PM, or the next round's folder link | The team | No one | No |
 | The Vendor asks a question | The Vendor's Teams thread. Nothing is posted by the tracker; tick **Open Vendor Inquiry** | The team | As the Vendor writes it | No |
@@ -91,6 +91,9 @@ The card itself, the reminders, and what approval files are described on [Submit
 | Epicor's client status goes to **Revise Resubmit** | "Client review: revise and resubmit" post in the job's thread. Record comment on the Job Summary row, with the return date taken from Epicor | The PMs (thread); the team (comment) | No one | Yes |
 | Other Epicor client status changes | Record comment on the Job Summary row | The team | No one | No |
 | **File Complete Released To Post Processing** is ticked | Nothing is sent. The Client Submittal owner tells the Post Processing row's **Assignee** in chat | The Assignee, from the Client Submittal owner | | No |
+| The Vendor's upload holds the 3D model (at any station) | Record comment on the Post Processing row: "3D received". **3D Received** and **Vendor Last Return** are set. One receipt in the Vendor's thread. No review card and no Send to PM | The team (comment); the Vendor (receipt) | The row's **Assignee** | No |
+| **Send to Vendor** is ticked on the Post Processing row | The "Field dimensions" message in the Vendor's Teams thread, asking them to adjust the 3D model. A Box invitation for that one folder. Record comment on the Post Processing row. **Vendor Last Released** is set | The Vendor (thread, Box); the team (comment) | No one | Yes |
+| The Vendor returns the adjusted model | Record comment on the Post Processing row: "Field dimension adjustment returned". **Vendor Last Return** is set. One receipt in the Vendor's thread. No review card and no Send to PM. The OS team reviews it and ticks **FD Adjustment Reviewed** | The team (comment); the Vendor (receipt) | The row's **Assignee** | No |
 | Epicor shows the job released, and the tracker ticks **Released To PE** | "Post-submittal: handed off" post in the job's thread. Record comment on the Job Summary row | The PMs (thread); the team (comment) | No one | No |
 
 ### Every Monday
@@ -116,7 +119,7 @@ Airtable also emails a person when they are added to a people field, such as **P
 | What a send, an upload, or a PM answer did | Record comments on the station row |
 | Why a tick did nothing | The newest record comment on the station row. A blocked comment means nothing was sent, and it mentions the row's Assignee |
 | What changed in Epicor | Record comments on the Job Summary row, and **AUTO Sync Note** |
-| A Vendor return to review | The review card in Teams Approvals, and the dated folder under `03_Return` |
+| A Vendor return to review | The review card in Teams Approvals, and the dated folder under `03_Return`. A return at Post Processing has no card; read the comment on the Post Processing row |
 | What the Vendor has been told, and their questions | The Vendor's Teams thread for the job |
 | Open questions with the PM | The Issues table; **Open Hold Issues** on Job Summary; the issue's post in EXT Engineering |
 | What exactly was sent or returned | The job's `02_Sent` and `03_Return` folders. See [Box Folders and File Names](/workflows/external-engineering/box-folders.html) |
@@ -139,7 +142,8 @@ Vendor traffic, uploads, and the team's own steps are not posted to you. You see
 
 | I want to know | Look at |
 |---|---|
-| That a job is ready for me | The Client Submittal owner tells you in chat. The tracker does not. The job is **Queue for post processing** on its Post Processing row |
+| That a job is ready for me | The job reads **Queue for post processing** on its Post Processing row, once the 3D and the field-dimension adjustment are done. The Client Submittal owner tells you in chat when the job is released; the tracker does not |
+| Whether the 3D or the field-dimension adjustment is in | The Post Processing row's status, and its comments: "3D received" and "Field dimension adjustment returned" |
 | My assignment | The engineering schedule, and **Assignee** on the job's Post Processing row |
 | The Vendor's approved files | The job's `03_Return` folder. See [Box Folders and File Names](/workflows/external-engineering/box-folders.html) |
 | The release | The FE to PE Releases channel and the release thread, as on any job. See [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html) |

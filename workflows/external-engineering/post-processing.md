@@ -12,16 +12,18 @@ corpus_tags: [general, fe-release]
 
 > **Related**: [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [FE to PE Release](/workflows/fe-to-pe-release.html) | [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html) | [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html) | [Box Folders and File Names](/workflows/external-engineering/box-folders.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-12-02.*
+*Current as of 2026-12-19.*
 
-Post Processing is the last station on an External Engineering job. It turns the Vendor's approved deliverables into a job core PE can take: a conformant Rhino model, a complete BOM, and a normal FE to PE release. It starts when the Client Submittal owner ticks **File Complete Released To Post Processing**, and it ends when **Released To PE** is ticked on the job's Post Processing row.
+Post Processing is the last station on an External Engineering job. It collects the Vendor's 3D model and the field-dimension adjustment, then turns them into a job core PE can take: a conformant Rhino model, a complete BOM, and a normal FE to PE release. It starts when the Client Submittal owner ticks **File Complete Released To Post Processing**, and it ends when **Released To PE** is ticked on the job's Post Processing row. The job joins the post processing queue only once the 3D and the field-dimension adjustment are in and reviewed.
 
 ## Who does it
 
 | Who | What they do |
 |---|---|
 | **Managing FE** | Assigns the job's post-submittal task on the engineering schedule, by capacity, and sets the same person as **Assignee** on the job's Post Processing row. The person doing it varies from job to job |
-| **Client Submittal owner** | Releases the job to Post Processing, and tells the Assignee the job is ready |
+| **Client Submittal owner** | Releases the job to Post Processing, and tells the Assignee the job is released |
+| **OS team** | Reviews the Vendor's 3D model, collects the field dimensions, sends them to the Vendor, and reviews the adjusted model |
+| **Vendor** | Returns the 3D model, then adjusts it to the field dimensions, through the Box File Request |
 | **Post Processing owner** | The person the Managing FE assigned. Does the post-submittal work, the Vendor-specific steps, and the FE to PE release |
 | **Project Manager (PM)** | Records the client's approval in Epicor, and answers any issue raised from this station |
 | **Core PE** | Receives the release, as on any job |
@@ -39,19 +41,25 @@ Extract the Vendor's zip files outside Box Drive, on a short local root such as 
 ## How do I take a job through Post Processing?
 {: #steps}
 
-1. **Client Submittal owner:** ticks **File Complete Released To Post Processing** on the Client Submittal row. The Post Processing row becomes **Queue for post processing**. A job is not released while the Vendor still owes the 3D model or the field dimensions; see [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#release).
+1. **Client Submittal owner:** ticks **File Complete Released To Post Processing** on the Client Submittal row, on the client's approval alone; see [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#release). The Post Processing row then waits for the 3D and the field-dimension adjustment, below.
 2. **Managing FE:** sets the **Assignee** on the job's Post Processing row to the engineer scheduled for the post-submittal task, if it is not already set.
-3. **Client Submittal owner:** tells the Assignee in chat that the job is ready. The tracker does not tell them.
-4. **Post Processing owner:** sets the status to **File Working** when you start. There is no "file started" box, so this one status is set by hand.
-5. **Post Processing owner:** builds the Rhino model from the Vendor's approved files.
+3. **Client Submittal owner:** tells the Assignee in chat that the job is released. The tracker does not tell them.
+4. **Vendor:** returns the 3D model through the Box File Request. The return is filed in the job's `03_Return` folder, and the tracker sets **3D Received** on the Post Processing row, stamps **Vendor Last Return**, and comments on the row ("3D received"). No approval card is raised and there is no Send to PM for it. A 3D model that came with the drawings earlier sets **3D Received** too, and it is never cleared by a later return.
+5. **OS team:** reviews the 3D model and ticks **3D Reviewed**. Tick **3D Not Needed** instead when the job has no Vendor 3D (a buyout, or work the internal team does).
+6. **OS team:** collects the field dimensions and ticks **Field Dimensions Collected**. The Vendor does not deliver field dimensions. Tick **FDs Not Needed** instead when the job needs none.
+7. **OS team:** ticks **Send to Vendor** on the Post Processing row. The box unticks itself. The Vendor gets the "Field dimensions" message to adjust the 3D model, and **Vendor Last Released** is stamped.
+8. **Vendor:** returns the adjusted model through the same Box File Request. It is filed in `03_Return`, **Vendor Last Return** is stamped, and the row gets a comment ("Field dimension adjustment returned"). Again, no approval card and no Send to PM.
+9. **OS team:** reviews the adjusted model and ticks **FD Adjustment Reviewed**. The row becomes **Queue for post processing**. A job with both **3D Not Needed** and **FDs Not Needed** queues the moment it is released.
+10. **Post Processing owner:** sets the status to **File Working** when you start. There is no "file started" box, so this one status is set by hand.
+11. **Post Processing owner:** builds the Rhino model from the Vendor's approved files.
    - Work in the job's folder under `01_FE_Models`. A name ending in `_FE.3dm` is the working model.
    - Model to the department standards, as for any job: [Rhino Drafting](/standards/rhino-drafting/), [Layer Organization](/standards/layer-organization/), and [Part Naming](/workflows/fabrication-engineer/part-naming.html).
    - Save the release file as `[EpicorCode]_PE_YYYYMMDD.3dm` in the same folder. See [FE to PE Release](/workflows/fe-to-pe-release.html#how-to-clean-pe-file).
-6. **Post Processing owner:** does the post-submittal work, as on any job: the Epicor BOM, Engineering Complete on each material, and the shipping components. Vendors have no Epicor access, so this work is ours.
-7. **Post Processing owner:** ticks **BOM Complete** on the Post Processing row when the BOM is done. This box is the tracker's own record. It does not set Epicor's BOM Complete, so set that in Epicor too.
-8. **Post Processing owner:** checks the release gate milestones (below).
-9. **Post Processing owner:** releases the job with the FE to PE Release form, exactly as for any job. The checklist, the folder, and the Epicor steps are on [FE to PE Release](/workflows/fe-to-pe-release.html). The form, the check, the channel post, and `@release-bot` are on [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html).
-10. **Post Processing owner:** ticks **Released To PE** on the Post Processing row.
+12. **Post Processing owner:** does the post-submittal work, as on any job: the Epicor BOM, Engineering Complete on each material, and the shipping components. Vendors have no Epicor access, so this work is ours.
+13. **Post Processing owner:** ticks **BOM Complete** on the Post Processing row when the BOM is done. This box is the tracker's own record. It does not set Epicor's BOM Complete, so set that in Epicor too.
+14. **Post Processing owner:** checks the release gate milestones (below).
+15. **Post Processing owner:** releases the job with the FE to PE Release form, exactly as for any job. The checklist, the folder, and the Epicor steps are on [FE to PE Release](/workflows/fe-to-pe-release.html). The form, the check, the channel post, and `@release-bot` are on [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html).
+16. **Post Processing owner:** ticks **Released To PE** on the Post Processing row.
    - The status becomes **Released to PE**, and the job reads Done in the tracker.
    - The release form does not tick this box. Tick it yourself once the job is released.
 
@@ -59,18 +67,45 @@ If you need the PM to answer something, raise an issue from the Post Processing 
 
 ## Statuses on the Post Processing row
 
+Once the Client Submittal is released, a job moves through these statuses in order. The tracker sets them from the boxes below; only **File Working** is set by hand.
+
 | Status | Whose turn | What it means |
 |---|---|---|
 | Waiting for submittal release | Waiting | The Client Submittal is not released yet |
-| Queue for post processing | Post Processing owner | The Client Submittal is **Released to post processing** |
+| Waiting for 3D | Waiting | The Vendor owes the 3D model |
+| Review 3D | OS team | The 3D model is in (**3D Received**) and not yet reviewed |
+| Waiting for field dimensions | OS team | The field dimensions are not collected yet |
+| Send field dimensions | OS team | **Field Dimensions Collected** is ticked and nothing has been sent to the Vendor yet |
+| Waiting on vendor (field dimensions) | Waiting | The field dimensions are with the Vendor, who has not returned the adjusted model |
+| Review FD adjustment | OS team | The adjusted model is back and not yet reviewed |
+| Queue for post processing | Post Processing owner | The 3D and the field-dimension adjustment are done, or marked not needed |
 | Held For Issue | PM | An open issue with **Hold Job** ticked |
 | File Working | Post Processing owner | Set by hand when the work starts |
 | Released to PE | Done | **Released To PE** is ticked |
 
-## Why a job may wait before Post Processing
+**3D Not Needed** skips the two 3D statuses, and **FDs Not Needed** skips the four field-dimension statuses. A job with both queues the moment the Client Submittal is released.
+
+## Fields for the 3D and the field dimensions
+{: #fields}
+
+All of these are on the Post Processing row.
+
+| Field | Set by | What it says |
+|---|---|---|
+| **3D Received** | The tracker, from a Vendor return that holds the 3D model | The 3D model is in. Never cleared by a later return |
+| **3D Reviewed** | OS team | The 3D model was reviewed |
+| **3D Not Needed** | OS team | The job has no Vendor 3D to wait for |
+| **FDs Not Needed** | OS team | The job needs no field-dimension adjustment |
+| **Field Dimensions Collected** | OS team | The field dimensions are in hand and ready to send |
+| **FD Adjustment Reviewed** | OS team | The Vendor's adjusted model came back and was reviewed |
+| **Send to Vendor** | OS team (tick) | Sends the field dimensions to the Vendor. The box unticks itself |
+| **Vendor Last Released** | The tracker | When the field dimensions were last sent |
+| **Vendor Last Return** | The tracker | When the Vendor last returned files |
+
+## Why a job may wait before it is queued
 {: #vendor-work-wait}
 
-Epicor's Approved only means the client approved the 2D drawings. The Vendor may still owe a fabrication-ready 3D model and the field dimensions. Until the Client Submittal owner has them and releases the job, the Post Processing row stays at **Waiting for submittal release**, and in the engineering schedule the job's post-submittal shows **Vendor Work Hold**. See [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#approved).
+Epicor's Approved only means the client approved the 2D drawings. The job is not ready for post processing until the Vendor's fabrication-ready 3D model is in and reviewed, and the Vendor has adjusted it to the field dimensions and the OS team has reviewed that adjustment. Until then the Post Processing row shows one of the waiting or review statuses above, and in the engineering schedule the job's post-submittal shows **Vendor Work Hold**. It lifts when the row reads **Queue for post processing**.
 
 ## Release gate milestones
 {: #release-gate}
