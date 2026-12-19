@@ -172,7 +172,7 @@
       "id": "/reference/glossary.html",
       "title": "Glossary",
       "section": "Home",
-      "degree": 30
+      "degree": 31
     },
     {
       "id": "/reference/",
@@ -532,7 +532,7 @@
       "id": "/workflows/external-engineering/post-processing.html",
       "title": "Post Processing and Handoff to PE",
       "section": "Workflows",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "/workflows/external-engineering/station-owners.html",
@@ -1381,6 +1381,10 @@
     {
       "source": "/reference/glossary.html",
       "target": "/workflows/external-engineering/client-submittal.html"
+    },
+    {
+      "source": "/reference/glossary.html",
+      "target": "/workflows/external-engineering/post-processing.html"
     },
     {
       "source": "/reference/glossary.html",
