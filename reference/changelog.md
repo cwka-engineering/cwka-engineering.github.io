@@ -12,6 +12,10 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ---
 
+## 2026-12-14 – 2026-12-20
+
+- **[Troubleshooting](/workflows/external-engineering/troubleshooting.html):** the release-box and Return Deliverables entries are replaced by why a released job still waits at Post Processing and why 3D Received did not tick. The 3D model and field dimensions are now tracked at Post Processing (see [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html)); Client Submittal releases on the drawing alone.
+
 ## 2026-11-30 – 2026-12-06
 
 - **[Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) / [Box Folders and File Names](/workflows/external-engineering/box-folders.html) / [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) / [Troubleshooting](/workflows/external-engineering/troubleshooting.html) / [Notifications](/workflows/external-engineering/notifications.html)** — External Engineering now tracks the 3D model and field dimensions the Vendor owes after the client approves. Remaining Post-Approval Vendor Work, two new Approved statuses, a release gate, the job's Latest Round and Round State, and a Send to Vendor tick that opens the round first and shares it second. The Glossary and Quick Reference have matching entries.
