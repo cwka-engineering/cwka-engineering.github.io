@@ -16,7 +16,7 @@ corpus_tags: [general, fe-release]
 
 Post Processing is the last station on an External Engineering job. On an External Engineering job the Vendor does the drafting that an internal engineer would do at Submittal, but what the Vendor returns does not fully meet our standards. Post Processing brings that output up to the point where ordinary Post-Submittal labor can begin, and then carries the job through that labor to a normal FE to PE release. It starts when the Client Submittal owner ticks **File Complete Released To Post Processing**, and it ends when **Released To PE** is ticked on the job's Post Processing row.
 
-The job reaches **Queue for post processing** once the 3D and the field-dimension adjustment are in and reviewed. That status is the handoff: the Managing FE assigns an internal FE, schedules the Post-Submittal task for that person, and the FE takes the job from there.
+The job reaches **Ready for Post-Submittal** once the 3D and the field-dimension adjustment are in and reviewed. That status is the handoff: the Managing FE assigns an internal FE, schedules the Post-Submittal task for that person, and the FE takes the job from there.
 
 ## Who does it
 
@@ -34,7 +34,7 @@ The assigned FE comes from the engineering schedule. The Post Processing row sho
 
 ## What Post Processing is
 
-Labor on a job flows Submittal, then Post-Submittal, then Production Engineering. On an External Engineering job the Vendor replaces the internal Submittal drafting, so Post Processing sits between the Vendor's return and the usual Post-Submittal labor. Up to **Queue for post processing** it is the bringup: the 3D model and the field-dimension adjustment come in and are reviewed. After it, the assigned FE does the usual Post-Submittal work on any job, plus Vendor-specific steps.
+Labor on a job flows Submittal, then Post-Submittal, then Production Engineering. On an External Engineering job the Vendor replaces the internal Submittal drafting, so Post Processing sits between the Vendor's return and the usual Post-Submittal labor. Up to **Ready for Post-Submittal** it is the bringup: the 3D model and the field-dimension adjustment come in and are reviewed. After it, the assigned FE does the usual Post-Submittal work on any job, plus Vendor-specific steps.
 
 Where the translation of the Vendor's files into a Rhino model falls (the last part of the bringup, or the first Post-Submittal labor) is not settled. This page lists it after the queue, as the work is done today.
 
@@ -53,7 +53,7 @@ Extract the Vendor's zip files outside Box Drive, on a short local root such as 
 6. **OS team:** collects the field dimensions and ticks **Field Dimensions Collected**. The Vendor does not deliver field dimensions. Tick **FDs Not Needed** instead when the job needs none.
 7. **OS team:** ticks **Send to Vendor** on the Post Processing row. The box unticks itself. The Vendor gets the "Field dimensions" message to adjust the 3D model, and **Vendor Last Released** is stamped.
 8. **Vendor:** returns the adjusted model through the same Box File Request. It is filed in `03_Return`, **Vendor Last Return** is stamped, and the row gets a comment ("Field dimension adjustment returned"). Again, no approval card and no Send to PM.
-9. **OS team:** reviews the adjusted model and ticks **FD Adjustment Reviewed**. The row becomes **Queue for post processing**. A job with both **3D Not Needed** and **FDs Not Needed** queues the moment it is released.
+9. **OS team:** reviews the adjusted model and ticks **FD Adjustment Reviewed**. The row becomes **Ready for Post-Submittal**. A job with both **3D Not Needed** and **FDs Not Needed** queues the moment it is released.
 10. **Post Processing owner:** sets the status to **File Working** when you start. There is no "file started" box, so this one status is set by hand.
 11. **Post Processing owner:** builds the Rhino model from the Vendor's approved files.
    - Work in the job's folder under `01_FE_Models`. A name ending in `_FE.3dm` is the working model.
@@ -82,7 +82,7 @@ Once the Client Submittal is released, a job moves through these statuses in ord
 | Send field dimensions | OS team | **Field Dimensions Collected** is ticked and nothing has been sent to the Vendor yet |
 | Waiting on vendor (field dimensions) | Waiting | The field dimensions are with the Vendor, who has not returned the adjusted model |
 | Review FD adjustment | OS team | The adjusted model is back and not yet reviewed |
-| Queue for post processing | Managing FE, then the assigned FE | The bringup is done: the 3D and the field-dimension adjustment are done, or marked not needed. This is the handoff to the assigned FE |
+| Ready for Post-Submittal | Managing FE, then the assigned FE | The bringup is done: the 3D and the field-dimension adjustment are done, or marked not needed. This is the handoff to the assigned FE |
 | Held For Issue | PM | An open issue with **Hold Job** ticked |
 | File Working | Post Processing owner | Set by hand when the work starts |
 | Released to PE | Done | **Released To PE** is ticked |
@@ -109,7 +109,7 @@ All of these are on the Post Processing row.
 ## Why a job may wait before it is queued
 {: #vendor-work-wait}
 
-Epicor's Approved only means the client approved the 2D drawings. The job is not ready for post processing until the Vendor's fabrication-ready 3D model is in and reviewed, and the Vendor has adjusted it to the field dimensions and the OS team has reviewed that adjustment. Until then the Post Processing row shows one of the waiting or review statuses above, and in the engineering schedule the job's post-submittal shows **Vendor Work Hold**. It lifts when the row reads **Queue for post processing**.
+Epicor's Approved only means the client approved the 2D drawings. The job is not ready for post processing until the Vendor's fabrication-ready 3D model is in and reviewed, and the Vendor has adjusted it to the field dimensions and the OS team has reviewed that adjustment. Until then the Post Processing row shows one of the waiting or review statuses above, and in the engineering schedule the job's post-submittal shows **Vendor Work Hold**. It lifts when the row reads **Ready for Post-Submittal**.
 
 ## Release gate milestones
 {: #release-gate}

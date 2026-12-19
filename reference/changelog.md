@@ -14,6 +14,7 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-14 – 2026-12-20
 
+- **[Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html):** the status **Queue for post processing** is renamed **Ready for Post-Submittal**. It is the handoff from the bringup to the FE assigned on the engineering schedule, and the assigned FE shows on the row from the schedule's Dash Engineer. The glossary, Client Submittal, Notifications and Troubleshooting pages use the new name.
 - **[Troubleshooting](/workflows/external-engineering/troubleshooting.html):** the release-box and Return Deliverables entries are replaced by why a released job still waits at Post Processing and why 3D Received did not tick. The 3D model and field dimensions are now tracked at Post Processing (see [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html)); Client Submittal releases on the drawing alone.
 
 ## 2026-11-30 – 2026-12-06

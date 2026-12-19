@@ -231,7 +231,7 @@ See [How do I raise an issue for the PM?](/workflows/external-engineering/packag
 ## Why is a released job still waiting at Post Processing?
 {: #post-processing-waiting}
 
-**What you see:** the Client Submittal shows *Released to post processing*, but the Post Processing row is not at **Queue for post processing**.
+**What you see:** the Client Submittal shows *Released to post processing*, but the Post Processing row is not at **Ready for Post-Submittal**.
 
 That is expected. Client Submittal releases on the approved drawing alone. Post Processing then waits for the Vendor's 3D model and the field-dimension adjustment. Read the row's status:
 
@@ -258,7 +258,7 @@ The tracker looks at each return's files, and inside its zips, for a 3D model. A
 
 **What you see:** an External Engineering job's post-submittal shows **Vendor Work Hold** in the engineering schedule, and is not scheduled before about ten business days out.
 
-Epicor shows Approved as soon as the client approves the 2D drawings. The Vendor's 3D model and the field-dimension adjustment are still tracked on the Post Processing row, so the schedule does not treat the post-submittal as ready until that row reaches **Queue for post processing**. The hold is counted as waiting on the Vendor. It lifts at that point. A job with no tracker row is not held.
+Epicor shows Approved as soon as the client approves the 2D drawings. The Vendor's 3D model and the field-dimension adjustment are still tracked on the Post Processing row, so the schedule does not treat the post-submittal as ready until that row reaches **Ready for Post-Submittal**. The hold is counted as waiting on the Vendor. It lifts at that point. A job with no tracker row is not held.
 
 ## Why wasn't PA Approved set in Epicor?
 {: #pa-approved}

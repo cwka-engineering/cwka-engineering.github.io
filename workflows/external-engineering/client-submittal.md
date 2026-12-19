@@ -253,7 +253,7 @@ A job already further along is left as it is. A rejection does not change Epicor
 {: #release}
 
 1. **Client Submittal owner:** when the client has approved, tick **File Complete Released To Post Processing**. The release does not wait on the 3D model or the field dimensions.
-   - The client revision becomes *complete*, the status becomes **Released to post processing**, and the Post Processing row moves on from **Waiting for submittal release**. It reads **Queue for post processing** only once the 3D and the field-dimension adjustment are done there.
+   - The client revision becomes *complete*, the status becomes **Released to post processing**, and the Post Processing row moves on from **Waiting for submittal release**. It reads **Ready for Post-Submittal** only once the 3D and the field-dimension adjustment are done there.
 2. **Client Submittal owner:** tell the Post Processing row's Assignee that the job is released. The Assignee fills from the engineering schedule when the Managing FE assigns the post-submittal task. See [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html).
 
 The job's thread in the project Team's **EXT Engineering** channel carries the outward events of this station: the submittal sent and answered, the client's return, and the handoff to core FE.

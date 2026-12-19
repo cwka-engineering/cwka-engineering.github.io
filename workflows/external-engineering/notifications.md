@@ -142,7 +142,7 @@ Vendor traffic, uploads, and the team's own steps are not posted to you. You see
 
 | I want to know | Look at |
 |---|---|
-| That a job is ready for me | The job reads **Queue for post processing** on its Post Processing row, once the 3D and the field-dimension adjustment are done. The Client Submittal owner tells you in chat when the job is released; the tracker does not |
+| That a job is ready for me | The job reads **Ready for Post-Submittal** on its Post Processing row, once the 3D and the field-dimension adjustment are done. The Client Submittal owner tells you in chat when the job is released; the tracker does not |
 | Whether the 3D or the field-dimension adjustment is in | The Post Processing row's status, and its comments: "3D received" and "Field dimension adjustment returned" |
 | My assignment | The engineering schedule, and **Assignee** on the job's Post Processing row |
 | The Vendor's approved files | The job's `03_Return` folder. See [Box Folders and File Names](/workflows/external-engineering/box-folders.html) |
@@ -152,7 +152,7 @@ Vendor traffic, uploads, and the team's own steps are not posted to you. You see
 
 | I want to know | Look at |
 |---|---|
-| Which jobs need a Post Processing owner | Post Processing rows that read **Queue for post processing**, or are nearing it on Job Summary |
+| Which jobs need a Post Processing owner | Post Processing rows that read **Ready for Post-Submittal**, or are nearing it on Job Summary |
 | When a job's work is due | The job's PE start date on Job Summary, from Epicor, and **Days Before PE Start Deadline** on the Post Processing row |
 | Who has each job | **Assignee** on the Post Processing row, which fills from the engineering schedule's Dash Engineer |
 
