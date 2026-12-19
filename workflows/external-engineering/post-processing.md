@@ -14,13 +14,15 @@ corpus_tags: [general, fe-release]
 
 *Current as of 2026-12-19.*
 
-Post Processing is the last station on an External Engineering job. It collects the Vendor's 3D model and the field-dimension adjustment, then turns them into a job core PE can take: a conformant Rhino model, a complete BOM, and a normal FE to PE release. It starts when the Client Submittal owner ticks **File Complete Released To Post Processing**, and it ends when **Released To PE** is ticked on the job's Post Processing row. The job joins the post processing queue only once the 3D and the field-dimension adjustment are in and reviewed.
+Post Processing is the last station on an External Engineering job. On an External Engineering job the Vendor does the drafting that an internal engineer would do at Submittal, but what the Vendor returns does not fully meet our standards. Post Processing brings that output up to the point where ordinary Post-Submittal labor can begin, and then carries the job through that labor to a normal FE to PE release. It starts when the Client Submittal owner ticks **File Complete Released To Post Processing**, and it ends when **Released To PE** is ticked on the job's Post Processing row.
+
+The job reaches **Queue for post processing** once the 3D and the field-dimension adjustment are in and reviewed. That status is the handoff: the Managing FE assigns an internal FE, schedules the Post-Submittal task for that person, and the FE takes the job from there.
 
 ## Who does it
 
 | Who | What they do |
 |---|---|
-| **Managing FE** | Assigns the job's post-submittal task on the engineering schedule, by capacity, and sets the same person as **Assignee** on the job's Post Processing row. The person doing it varies from job to job |
+| **Managing FE** | Assigns the job's post-submittal task on the engineering schedule, by capacity, by setting **Dash Engineer** on the task. The tracker takes the person from the schedule. The person doing it varies from job to job |
 | **Client Submittal owner** | Releases the job to Post Processing, and tells the Assignee the job is released |
 | **OS team** | Reviews the Vendor's 3D model, collects the field dimensions, sends them to the Vendor, and reviews the adjusted model |
 | **Vendor** | Returns the 3D model, then adjusts it to the field dimensions, through the Box File Request |
@@ -28,11 +30,13 @@ Post Processing is the last station on an External Engineering job. It collects 
 | **Project Manager (PM)** | Records the client's approval in Epicor, and answers any issue raised from this station |
 | **Core PE** | Receives the release, as on any job |
 
-The Post Processing row's **Assignee** in the External Engineering Tracker is not linked to the engineering schedule, so the Managing FE sets both: the task on the schedule, and the Assignee on the row.
+The assigned FE comes from the engineering schedule. The Post Processing row shows the schedule's task (**EXT Task**) and its **Dash Engineer**, both synced. When the row has a Dash Engineer and no **Assignee**, an automation sets **Assignee** to that person, matched by name in the Engineer Users table. It never overwrites an Assignee someone set. The Managing FE therefore assigns once, on the schedule, and does not set the Assignee by hand.
 
 ## What Post Processing is
 
-It is the usual post-submittal work on any job, plus Vendor-specific steps.
+Labor on a job flows Submittal, then Post-Submittal, then Production Engineering. On an External Engineering job the Vendor replaces the internal Submittal drafting, so Post Processing sits between the Vendor's return and the usual Post-Submittal labor. Up to **Queue for post processing** it is the bringup: the 3D model and the field-dimension adjustment come in and are reviewed. After it, the assigned FE does the usual Post-Submittal work on any job, plus Vendor-specific steps.
+
+Where the translation of the Vendor's files into a Rhino model falls (the last part of the bringup, or the first Post-Submittal labor) is not settled. This page lists it after the queue, as the work is done today.
 
 Vendors do not work in Rhino. They return Autodesk Inventor files and flattened PDFs, filed in the job's `03_Return` folder under `04_EXT_Packages` (see [Box Folders and File Names](/workflows/external-engineering/box-folders.html)). The Vendor-specific work is translating those files into a conformant Rhino model in the job's `01_FE_Models` folder. From there the release is the same as any other: the release form and its check read the model in `01_FE_Models`, never the Vendor's returned files.
 
@@ -42,7 +46,7 @@ Extract the Vendor's zip files outside Box Drive, on a short local root such as 
 {: #steps}
 
 1. **Client Submittal owner:** ticks **File Complete Released To Post Processing** on the Client Submittal row, on the client's approval alone; see [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#release). The Post Processing row then waits for the 3D and the field-dimension adjustment, below.
-2. **Managing FE:** sets the **Assignee** on the job's Post Processing row to the engineer scheduled for the post-submittal task, if it is not already set.
+2. **Managing FE:** assigns the post-submittal task on the engineering schedule (**Dash Engineer**). The Post Processing row shows that engineer once the schedule syncs, and **Assignee** fills from it.
 3. **Client Submittal owner:** tells the Assignee in chat that the job is released. The tracker does not tell them.
 4. **Vendor:** returns the 3D model through the Box File Request. The return is filed in the job's `03_Return` folder, and the tracker sets **3D Received** on the Post Processing row, stamps **Vendor Last Return**, and comments on the row ("3D received"). No approval card is raised and there is no Send to PM for it. A 3D model that came with the drawings earlier sets **3D Received** too, and it is never cleared by a later return.
 5. **OS team:** reviews the 3D model and ticks **3D Reviewed**. Tick **3D Not Needed** instead when the job has no Vendor 3D (a buyout, or work the internal team does).
@@ -78,7 +82,7 @@ Once the Client Submittal is released, a job moves through these statuses in ord
 | Send field dimensions | OS team | **Field Dimensions Collected** is ticked and nothing has been sent to the Vendor yet |
 | Waiting on vendor (field dimensions) | Waiting | The field dimensions are with the Vendor, who has not returned the adjusted model |
 | Review FD adjustment | OS team | The adjusted model is back and not yet reviewed |
-| Queue for post processing | Post Processing owner | The 3D and the field-dimension adjustment are done, or marked not needed |
+| Queue for post processing | Managing FE, then the assigned FE | The bringup is done: the 3D and the field-dimension adjustment are done, or marked not needed. This is the handoff to the assigned FE |
 | Held For Issue | PM | An open issue with **Hold Job** ticked |
 | File Working | Post Processing owner | Set by hand when the work starts |
 | Released to PE | Done | **Released To PE** is ticked |

@@ -154,7 +154,7 @@ Vendor traffic, uploads, and the team's own steps are not posted to you. You see
 |---|---|
 | Which jobs need a Post Processing owner | Post Processing rows that read **Queue for post processing**, or are nearing it on Job Summary |
 | When a job's work is due | The job's PE start date on Job Summary, from Epicor, and **Days Before PE Start Deadline** on the Post Processing row |
-| Who has each job | **Assignee** on the Post Processing row, which you set to match the engineering schedule |
+| Who has each job | **Assignee** on the Post Processing row, which fills from the engineering schedule's Dash Engineer |
 
 ---
 
