@@ -113,7 +113,8 @@ The comment begins **Blocked — nothing was sent to the PM**.
 | The job's Box folder could not be found or made | Check **AUTO Folder Note** on Package Prep. If it repeats, contact Caleb Marhoover |
 | The Client Submittal revision is complete or not recognised | The client round is over. Nothing goes to the PM after **File Complete Released To Post Processing** |
 | The Revision Note is empty (what changed since the client's comments) | Fill in **Revision Note** on the Client Submittal row |
-| The job has no Submittal task in the engineering schedule yet | Nothing to fix. The comment says so. Tick **Send to PM** again after the next engineering schedule update |
+| The job has no Submittal task in the engineering schedule yet | A new job: nothing to fix. Tick **Send to PM** again after the next engineering schedule update |
+| The job has tasks in the engineering schedule but no Submittal task, so its Submittal operation may be missing or renamed in Epicor | Nothing to fix in the tracker, and waiting will not clear it. Tell Caleb Marhoover. The job's first operation in Epicor needs to be named Submittal. Once it is, the Submittal task appears within the hour and **Send to PM** can be ticked again |
 | There is nobody to name as the author: no Assignee here, no Package Assigned To on Package Prep and no default | Set **Assignee** on the row |
 | The project has no Project Manager in the tracker | Add the project's PMs to the project in the tracker |
 
