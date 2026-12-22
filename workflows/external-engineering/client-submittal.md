@@ -12,7 +12,7 @@ corpus_tags: [general, fe-submittal]
 
 > **Related**: [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) | [Box Folders and File Names](/workflows/external-engineering/box-folders.html) | [Submittal Approval](/tools/approvals-process.html) | [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html) | [Revision History](/standards/rhino-drafting/revision-history.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-12-19.*
+*Current as of 2026-12-22.*
 
 The Client Submittal station is the client round on an External Engineering job: out to the client, back from the client, the Vendor's revisions, and the PM's review of each resubmittal. It starts when the PM approves the Vendor's drawings on [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html). It ends when the client has approved the drawings, the Client Submittal owner ticks **File Complete Released To Post Processing**, and the job moves to [Post Processing](/workflows/external-engineering/post-processing.html). The release does not wait on the 3D model or the field dimensions; [Post Processing](/workflows/external-engineering/post-processing.html) tracks those.
 

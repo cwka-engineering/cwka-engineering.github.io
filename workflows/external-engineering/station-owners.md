@@ -12,7 +12,7 @@ corpus_tags: [general]
 
 > **Related**: [External Engineering](/workflows/external-engineering/) | [Package Prep](/workflows/external-engineering/package-prep.html) | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) | [Adjacent Roles & Interfaces](/reference/adjacent-roles/)
 
-*Current as of 2026-12-02.*
+*Current as of 2026-12-22.*
 
 Each of the four stations has an owner. The procedure pages name owners, not people. Who holds each role today is on the one line at the bottom of this page.
 

@@ -34,4 +34,4 @@ The drafting standards ensure consistency across all CWKA engineering drawings.
 - **New Drawing**: [Layout Structure](/standards/rhino-drafting/layout-structure.html)
 - **Making Sections**: [Sections & Clipping](/standards/rhino-drafting/sections-clipping.html)
 - **Printing**: [Printing Guide](/standards/rhino-drafting/printing.html)
-- **FE handoff**: [FE to PE Release — model checks](/workflows/fe-to-pe-release.html#1-rhino-model-geometry-and-hygiene) (purge, naming, PDF export expectations)
+- **FE handoff**: [FE to PE Release — model checks](/workflows/fe-to-pe-release.html#checklist-rhino-geometry) (purge, naming, PDF export expectations)

@@ -25,9 +25,9 @@ corpus_tags: [fe-release, fe-submittal]
 ## External Engineering
 
 - **External Engineering**: Work on a job drawn by an outside firm instead of by core FE. The External Engineering team prepares the package, sends it to the Vendor, reviews the return, and carries the drawings through the client submittal. Core FE takes over in Post Processing. See [External Engineering](/workflows/external-engineering/).
-- **Vendor**: The outside firm that draws an External Engineering job. The OS team links the Vendor to the job in the tracker; Epicor does not hold it. Vendors work only from the package and the material schedule. They have no Epicor or toolkit access.
+- **Vendor**: The outside firm that draws an External Engineering job. The External Engineering team links the Vendor to the job in the tracker; Epicor does not hold it. Vendors work only from the package and the material schedule. They have no Epicor or toolkit access.
 - **External drafting**: The mark on a production job's header in Epicor that makes it an External Engineering job. It is set by hand. See [External Engineering](/workflows/external-engineering/#when-a-job-is-external-engineering).
-- **EXT**: The one lane the engineering schedule uses for every outside Vendor, so a Vendor's Submittal is not counted against core engineers. The older codes EXT1, EXT2 and EXT3 are being retired and read as EXT.
+- **EXT**: The one lane the engineering schedule uses for every outside Vendor, so a Vendor's Submittal is not counted against core engineers. The older codes EXT1, EXT2 and EXT3 are retired. Anything still carrying one reads as EXT.
 - **External Engineering Tracker**: The Airtable base where the team tracks every External Engineering job: one row per job and one row per station.
 - **Station**: One of the four stages of an External Engineering job, in order: Package Prep, Initial Vendor Draw, Client Submittal, Post Processing. Each station has an owner. See [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html).
 - **Sent round / Return round**: A dated folder of what the Vendor was sent, or of what the Vendor returned that day. Named `<job>_R<n>_<yyyyMMdd>_r<k>`. See [Box Folders and File Names](/workflows/external-engineering/box-folders.html#round-names).
@@ -140,7 +140,7 @@ Every material and part number in Epicor is assigned a material class. These are
 - **VIF (Verify in Field)**: Dimensions to be verified on-site. Uses the `CWKA_2024-VIF` annotation style.
 - **Material Tag**: Project-specific identifier for a material or finish, used on drawings and in the Material Transmittal Log. Format: abbreviation + double-digit number with no spaces/hyphens/underscores (e.g., PLY01, MDF02, FN03). See [Material Tag Vocabulary](/reference/reference-tables/material-tag-vocabulary.html).
 - **ARCH Tag**: Architect's tag designation for the same material. Cross-referenced on the G00 page alongside the CWK material tag.
-- **Transmittal Number**: Tracking number for material submittals, format T###.## (e.g., T5.01)
+- **Transmittal Number**: Tracking number for material submittals, format `T ###.##`, package number then revision (e.g., `T 005.01`)
 
 ## Tools & Systems
 

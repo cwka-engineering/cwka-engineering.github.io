@@ -32,7 +32,7 @@ Blum's own catalogs and spec sheets use a consistent set of abbreviations — wo
 
 ## How cup position and overlay are determined
 
-The hinge cup bore is a standard 35mm diameter, with mounting screw holes at a fixed 45mm spacing (Ø8) — the same 32mm-system logic already used for [shelf-pin line boring](/reference/construction-standards/casework/carcase-and-line-bore.html#32mm-system).
+The hinge cup bore is a standard 35mm diameter, with mounting screw holes at a fixed 45mm spacing (Ø8) — the same 32mm-system logic already used for [shelf-pin line boring](/reference/construction-standards/casework/carcase-and-line-bore.html#system-32mm).
 
 The cup's position relative to the door edge is set by the **boring distance (B)** — a small standardized index (not a mm value the engineer picks freely). **B**, combined with the **mounting plate height (H)**, determines the resulting **door overlay (OL)**: different B/H combinations produce different overlays on the same hinge.
 

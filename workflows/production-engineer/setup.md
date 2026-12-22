@@ -59,7 +59,7 @@ Files produced by PE are stored on the Z: drive.
 All geometry created by PE lives under the layer:
 -   **04_CWKA-PE**
 
-For complete layer organization standards, see [Layer Organization](/standards/layer-organization/#04_cwka-pe-production-engineering).
+For complete layer organization standards, see [Layer Organization](/standards/layer-organization/standard-layers.html).
 
 A sublayer named **MACHINING** is created under `04_CWKA-PE` for all programming geometry:
 -   Perimeter geometry

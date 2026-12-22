@@ -26,7 +26,7 @@ Task-oriented index for standards and reference procedures. Each link goes direc
 | F57 | Use the Pen display mode for vector output without hidden lines | [Display Modes](/standards/rhino-drafting/display-modes.html#how-to-use-pen-mode) |
 | F58 | Use Technical mode to show hidden lines | [Display Modes](/standards/rhino-drafting/display-modes.html#how-to-use-technical-mode) |
 | F59 | Print a drawing set to PDF | [Printing](/standards/rhino-drafting/printing.html#how-to-print-to-pdf) |
-| F60 | Add material tag leaders with mask backgrounds | [Annotations](/standards/rhino-drafting/annotations.html#how-to-add-material-tags) |
+| F60 | Add material tag leaders with mask backgrounds | [Annotations](/standards/rhino-drafting/annotations.html#how-to-place-material-tag-leaders) |
 | F61 | Set the current annotation style | [Annotations](/standards/rhino-drafting/annotations.html#how-to-set-annotation-style) |
 
 ## Modeling Standards

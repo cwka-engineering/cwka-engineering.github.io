@@ -10,7 +10,7 @@ corpus_tags: [general, fe-submittal]
 
 # Construction Boring
 
-CNC boring patterns for all dowel joints and predrill positions. All machining is based on the [32mm system](/reference/construction-standards/casework/carcase-and-line-bore.html#32mm-system).
+CNC boring patterns for all dowel joints and predrill positions. All machining is based on the [32mm system](/reference/construction-standards/casework/carcase-and-line-bore.html#system-32mm).
 
 ## Who Places Dowels?
 
@@ -18,7 +18,7 @@ CNC boring patterns for all dowel joints and predrill positions. All machining i
 
 Files arriving **partially or incorrectly dowelled are worse than files with no dowels at all** — PE then has to determine what's actually there before applying the standard, rather than applying it fresh. If a file has partial or incorrect dowelling, verify what's present or strip it and reapply, rather than shipping it through as-is.
 
-**Exception**: shelf pins (32mm line-bore holes) are always present regardless — see [Carcase Assembly & 32mm System](/reference/construction-standards/casework/carcase-and-line-bore.html#32mm-system).
+**Exception**: shelf pins (32mm line-bore holes) are always present regardless — see [Carcase Assembly & 32mm System](/reference/construction-standards/casework/carcase-and-line-bore.html#system-32mm).
 
 Separately, **FE is responsible for hardware machining** — hinge cups (see [Hinge Hardware & Cup Boring](/reference/construction-standards/casework/hinge-hardware.html)), drawer slides, and other applied hardware. Drawer slides in particular should be checked for both presence and correct orientation — see [Common Mistakes — Drawer slides mirrored or rotated](/reference/common-mistakes.html#drawer-slides-mirrored-or-rotated-180).
 

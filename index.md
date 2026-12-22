@@ -43,6 +43,12 @@ Essential documents for PE work:
 - **[FE to PE Release](/workflows/fe-to-pe-release.html)** - What the handoff contains, and how to read the Epicor line
 - **[Epicor Usage](/tools/epicor/)** - Epicor procedures for PE
 
+### External Engineering
+Essential documents for Vendor-drawn jobs:
+
+- **[External Engineering](/workflows/external-engineering/)** - Overview of the four stations
+- **[Station Owners](/workflows/external-engineering/station-owners.html)** - Who does what, and when
+
 ### All Engineers
 Common resources:
 

@@ -78,7 +78,7 @@ Within a few minutes you get one message.
 
 The finished package is a new file, `<scope>_R<revision>_<yyyyMMdd>.pdf`, in `00_Internal_Review`. Your original PDF stays where you attached it from. Submitting the same submittal again files a new package. The scope's earlier review files move to `ARCHIVE` under `00_Internal_Review`; other files there stay. Submitting twice on the same day at the same revision uploads a new version of the same file.
 
-**What the drawing check looks at.** The message groups its findings under five headings, and each finding is an error, a warning, or a note. Findings never stop the request, but fix the errors before the PM sees the set.
+**What the drawing check looks at.** The message groups its findings under five headings, and each finding is an error (⛔), a warning (⚠️), or a note (ℹ️). Findings never stop the request, but fix the errors before the PM sees the set.
 
 | Heading | Errors | Warnings |
 |---|---|---|

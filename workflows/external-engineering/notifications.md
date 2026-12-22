@@ -12,7 +12,7 @@ corpus_tags: [general]
 
 > **Related**: [External Engineering](/workflows/external-engineering/) | [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html) | [Package Prep](/workflows/external-engineering/package-prep.html) | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [Submittal Approval](/tools/approvals-process.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-12-19.*
+*Current as of 2026-12-22.*
 
 An External Engineering job produces messages in six places. Each place has its own readers. The team's working updates stay on the tracker and in the Vendor's thread. The PM sees only what the team asks of them and the outward events of the job.
 
@@ -93,7 +93,7 @@ The card itself, the reminders, and what approval files are described on [Submit
 | **File Complete Released To Post Processing** is ticked | Nothing is sent. The Client Submittal owner tells the Post Processing row's **Assignee** in chat | The Assignee, from the Client Submittal owner | | No |
 | The Vendor's upload holds the 3D model (at any station) | Record comment on the Post Processing row: "3D received". **3D Received** and **Vendor Last Return** are set. One receipt in the Vendor's thread. No review card and no Send to PM | The team (comment); the Vendor (receipt) | The row's **Assignee** | No |
 | **Send to Vendor** is ticked on the Post Processing row | With no round open, the first tick only opens the round folder (record comment): add the field dimensions and tick again. That sends the "Field dimensions" message in the Vendor's Teams thread, asking them to adjust the 3D model. A Box invitation for that one folder. Record comment on the Post Processing row. **Vendor Last Released** is set | The Vendor (thread, Box); the team (comment) | No one | Yes |
-| The Vendor returns the adjusted model | Record comment on the Post Processing row: "Field dimension adjustment returned". **Vendor Last Return** is set. One receipt in the Vendor's thread. No review card and no Send to PM. The OS team reviews it and ticks **FD Adjustment Reviewed** | The team (comment); the Vendor (receipt) | The row's **Assignee** | No |
+| The Vendor returns the adjusted model | Record comment on the Post Processing row: "Field dimension adjustment returned". **Vendor Last Return** is set. One receipt in the Vendor's thread. No review card and no Send to PM. The External Engineering team reviews it and ticks **FD Adjustment Reviewed** | The team (comment); the Vendor (receipt) | The row's **Assignee** | No |
 | Epicor shows the job released, and the tracker ticks **Released To PE** | "Post-submittal: handed off" post in the job's thread. Record comment on the Job Summary row | The PMs (thread); the team (comment) | No one | No |
 
 ### Every Monday

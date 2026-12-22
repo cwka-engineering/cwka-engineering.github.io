@@ -12,7 +12,7 @@ corpus_tags: [general]
 
 > **Related**: [External Engineering](/workflows/external-engineering/) | [Package Prep](/workflows/external-engineering/package-prep.html) | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [Box Folders and File Names](/workflows/external-engineering/box-folders.html) | [Notifications and Where to Look](/workflows/external-engineering/notifications.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-11-28.*
+*Current as of 2026-12-22.*
 
 Initial Vendor Draw is the second station. The Initial Vendor Draw owner sends the approved package to the Vendor, reviews what the Vendor returns, and sends the drawings to the PM for internal review. The station is done when the PM approves the drawings. That approval is the moment the submittal goes to the client, and the job moves to [Client Submittal](/workflows/external-engineering/client-submittal.html).
 

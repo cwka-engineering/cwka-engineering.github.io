@@ -184,7 +184,7 @@ Obtain key information from the PM, including:
 
 ## Job Scheduling
 
-Job scheduling is handled via the Scheduling Dashboards in Epicor. See [Epicor Usage - Engineering Scheduling](/tools/epicor/#engineering-scheduling) for detailed procedures.
+Job scheduling is handled via the Scheduling Dashboards in Epicor. See [Scheduling Dashboards](/tools/epicor/dashboards.html#scheduling-dashboards) for detailed procedures.
 
 ### Key Responsibilities
 

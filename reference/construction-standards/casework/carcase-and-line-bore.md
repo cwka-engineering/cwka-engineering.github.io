@@ -78,7 +78,7 @@ If the face is a finished/visible condition, omit predrills on that face. See [C
 ---
 
 ## The 32mm System — Shelf-Pin Line Boring
-{: #32mm-system}
+{: #system-32mm}
 
 The 32mm system is the backbone of adjustable shelf positioning and is used on every cabinet with adjustable shelves.
 

@@ -79,7 +79,7 @@ Download from Box (see link above). Install system-wide (right-click → Install
 - Keep **autosave** on. Optionally relocate the autosave path.
 - Leave **file locking** enabled — it helps detect when another user has a file open.
 
-> **Related**: [FE Workflow - Engineering Toolkit Usage](/workflows/fabrication-engineer/#engineering-toolkit-usage) | [Rhino Drafting and Layouts](/standards/rhino-drafting/)
+> **Related**: [FE Workflow - Engineering Toolkit Usage](/workflows/fabrication-engineer/toolkit/) | [Rhino Drafting and Layouts](/standards/rhino-drafting/)
 
 ---
 

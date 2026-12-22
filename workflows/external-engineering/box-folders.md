@@ -12,7 +12,7 @@ corpus_tags: [general]
 
 > **Related**: [External Engineering](/workflows/external-engineering/) | [Package Prep](/workflows/external-engineering/package-prep.html) | [Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html) | [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-12-02.*
+*Current as of 2026-12-22.*
 
 Every External Engineering job has one job folder in Box, under the project's `03 Engineering\02_WORKING_Drawings_Models\04_EXT_Packages`. The tracker's flows make the folder, copy the package into a new Sent round for each send, and file each Vendor upload into a Return round. The flows find every folder by its name, so keep the names as they are.
 

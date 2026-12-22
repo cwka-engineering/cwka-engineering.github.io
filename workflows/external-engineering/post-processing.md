@@ -12,7 +12,7 @@ corpus_tags: [general, fe-release]
 
 > **Related**: [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html) | [FE to PE Release](/workflows/fe-to-pe-release.html) | [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html) | [Station Owners and Who Does What](/workflows/external-engineering/station-owners.html) | [Box Folders and File Names](/workflows/external-engineering/box-folders.html) | [Troubleshooting](/workflows/external-engineering/troubleshooting.html)
 
-*Current as of 2026-12-19.*
+*Current as of 2026-12-22.*
 
 Post Processing is the last station on an External Engineering job. On an External Engineering job the Vendor does the drafting that an internal engineer would do at Submittal, but what the Vendor returns does not fully meet our standards. Post Processing brings that output up to the point where ordinary Post-Submittal labor can begin, and then carries the job through that labor to a normal FE to PE release. It starts when the Client Submittal owner ticks **File Complete Released To Post Processing**, and it ends when **Released To PE** is ticked on the job's Post Processing row.
 
@@ -24,7 +24,7 @@ The job reaches **Ready for Post-Submittal** once the 3D and the field-dimension
 |---|---|
 | **Managing FE** | Assigns the job's post-submittal engineer in Epicor, by capacity. The engineering schedule follows at the next calibration (Monday 12:30 and Thursday 5:30 pm Eastern), and the tracker takes the person from the schedule. The person doing it varies from job to job |
 | **Client Submittal owner** | Releases the job to Post Processing, and tells the Assignee the job is released |
-| **OS team** | Reviews the Vendor's 3D model, collects the field dimensions, sends them to the Vendor, and reviews the adjusted model |
+| **External Engineering team** | Reviews the Vendor's 3D model, collects the field dimensions, sends them to the Vendor, and reviews the adjusted model |
 | **Vendor** | Returns the 3D model, then adjusts it to the field dimensions, through the Box File Request |
 | **Post Processing owner** | The person the Managing FE assigned. Does the post-submittal work, the Vendor-specific steps, and the FE to PE release |
 | **Project Manager (PM)** | Records the client's approval in Epicor, and answers any issue raised from this station |
@@ -49,11 +49,11 @@ Extract the Vendor's zip files outside Box Drive, on a short local root such as 
 2. **Managing FE:** assigns the post-submittal engineer in Epicor. The Post Processing row shows that engineer once the schedule syncs at the next calibration, and **Assignee** fills from it.
 3. **Client Submittal owner:** tells the Assignee in chat that the job is released. The tracker does not tell them.
 4. **Vendor:** returns the 3D model through the Box File Request. The return is filed in the job's `03_Return` folder, and the tracker sets **3D Received** on the Post Processing row, stamps **Vendor Last Return**, and comments on the row ("3D received"). No approval card is raised and there is no Send to PM for it. A 3D model that came with the drawings earlier sets **3D Received** too, and it is never cleared by a later return.
-5. **OS team:** reviews the 3D model and ticks **3D Reviewed**. Tick **3D Not Needed** instead when the job has no Vendor 3D (a buyout, or work the internal team does).
-6. **OS team:** collects the field dimensions and ticks **Field Dimensions Collected**. The Vendor does not deliver field dimensions. Tick **FDs Not Needed** instead when the job needs none.
+5. **External Engineering team:** reviews the 3D model and ticks **3D Reviewed**. Tick **3D Not Needed** instead when the job has no Vendor 3D (a buyout, or work the internal team does).
+6. **External Engineering team:** collects the field dimensions and ticks **Field Dimensions Collected**. The Vendor does not deliver field dimensions. Tick **FDs Not Needed** instead when the job needs none.
 7. **External Engineering team:** ticks **Send to Vendor** on the Post Processing row. With no round open, this first tick only opens the round folder: add the field dimensions to it, then tick **Send to Vendor** again to share it. The box unticks itself. The Vendor gets the "Field dimensions" message to adjust the 3D model, and **Vendor Last Released** is stamped.
 8. **Vendor:** returns the adjusted model through the same Box File Request. It is filed in `03_Return`, **Vendor Last Return** is stamped, and the row gets a comment ("Field dimension adjustment returned"). Again, no approval card and no Send to PM.
-9. **OS team:** reviews the adjusted model and ticks **FD Adjustment Reviewed**. The row becomes **Ready for Post-Submittal**. A job with both **3D Not Needed** and **FDs Not Needed** queues the moment it is released.
+9. **External Engineering team:** reviews the adjusted model and ticks **FD Adjustment Reviewed**. The row becomes **Ready for Post-Submittal**. A job with both **3D Not Needed** and **FDs Not Needed** queues the moment it is released.
 10. **Post Processing owner:** sets the status to **File Working** when you start. There is no "file started" box, so this one status is set by hand.
 11. **Post Processing owner:** builds the Rhino model from the Vendor's approved files.
    - Work in the job's folder under `01_FE_Models`. A name ending in `_FE.3dm` is the working model.
@@ -77,11 +77,11 @@ Once the Client Submittal is released, a job moves through these statuses in ord
 |---|---|---|
 | Waiting for submittal release | Waiting | The Client Submittal is not released yet |
 | Waiting for 3D | Waiting | The Vendor owes the 3D model |
-| Review 3D | OS team | The 3D model is in (**3D Received**) and not yet reviewed |
-| Waiting for field dimensions | OS team | The field dimensions are not collected yet |
-| Send field dimensions | OS team | **Field Dimensions Collected** is ticked and nothing has been sent to the Vendor yet |
+| Review 3D | External Engineering team | The 3D model is in (**3D Received**) and not yet reviewed |
+| Waiting for field dimensions | External Engineering team | The field dimensions are not collected yet |
+| Send field dimensions | External Engineering team | **Field Dimensions Collected** is ticked and nothing has been sent to the Vendor yet |
 | Waiting on vendor (field dimensions) | Waiting | The field dimensions are with the Vendor, who has not returned the adjusted model |
-| Review FD adjustment | OS team | The adjusted model is back and not yet reviewed |
+| Review FD adjustment | External Engineering team | The adjusted model is back and not yet reviewed |
 | Ready for Post-Submittal | Managing FE, then the assigned FE | The bringup is done: the 3D and the field-dimension adjustment are done, or marked not needed. This is the handoff to the assigned FE |
 | Held For Issue | PM | An open issue with **Hold Job** ticked |
 | File Working | Post Processing owner | Set by hand when the work starts |
@@ -97,19 +97,19 @@ All of these are on the Post Processing row.
 | Field | Set by | What it says |
 |---|---|---|
 | **3D Received** | The tracker, from a Vendor return that holds the 3D model | The 3D model is in. Never cleared by a later return |
-| **3D Reviewed** | OS team | The 3D model was reviewed |
-| **3D Not Needed** | OS team | The job has no Vendor 3D to wait for |
-| **FDs Not Needed** | OS team | The job needs no field-dimension adjustment |
-| **Field Dimensions Collected** | OS team | The field dimensions are in hand and ready to send |
-| **FD Adjustment Reviewed** | OS team | The Vendor's adjusted model came back and was reviewed |
-| **Send to Vendor** | OS team (tick) | Sends the field dimensions to the Vendor. The box unticks itself |
+| **3D Reviewed** | External Engineering team | The 3D model was reviewed |
+| **3D Not Needed** | External Engineering team | The job has no Vendor 3D to wait for |
+| **FDs Not Needed** | External Engineering team | The job needs no field-dimension adjustment |
+| **Field Dimensions Collected** | External Engineering team | The field dimensions are in hand and ready to send |
+| **FD Adjustment Reviewed** | External Engineering team | The Vendor's adjusted model came back and was reviewed |
+| **Send to Vendor** | External Engineering team (tick) | Sends the field dimensions to the Vendor. The box unticks itself |
 | **Vendor Last Released** | The tracker | When the field dimensions were last sent |
 | **Vendor Last Return** | The tracker | When the Vendor last returned files |
 
 ## Why a job may wait before it is queued
 {: #vendor-work-wait}
 
-Epicor's Approved only means the client approved the 2D drawings. The job is not ready for post processing until the Vendor's fabrication-ready 3D model is in and reviewed, and the Vendor has adjusted it to the field dimensions and the OS team has reviewed that adjustment. Until then the Post Processing row shows one of the waiting or review statuses above, and in the engineering schedule the job's post-submittal shows **Vendor Work Hold**. It lifts when the row reads **Ready for Post-Submittal**.
+Epicor's Approved only means the client approved the 2D drawings. The job is not ready for post processing until the Vendor's fabrication-ready 3D model is in and reviewed, and the Vendor has adjusted it to the field dimensions and the External Engineering team has reviewed that adjustment. Until then the Post Processing row shows one of the waiting or review statuses above, and in the engineering schedule the job's post-submittal shows **Vendor Work Hold**. It lifts when the row reads **Ready for Post-Submittal**.
 
 ## Release gate milestones
 {: #release-gate}
