@@ -4,7 +4,7 @@
       "id": "/",
       "title": "Home",
       "section": "Home",
-      "degree": 15
+      "degree": 17
     },
     {
       "id": "/onboarding/engineer-progression-framework.html",
@@ -274,7 +274,7 @@
       "id": "/standards/layer-organization/standard-layers.html",
       "title": "Standard Layers",
       "section": "Standards",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "/standards/rhino-drafting/annotation-styles-reference.html",
@@ -454,19 +454,19 @@
       "id": "/tools/releases-and-requests/",
       "title": "Releases & Requests",
       "section": "Tools",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "/tools/remote-desktop.html",
       "title": "Remote Desktop (Splashtop)",
       "section": "Tools",
-      "degree": 0
+      "degree": 1
     },
     {
       "id": "/tools/time-entry/toggl.html",
       "title": "Toggl Setup & Upload",
       "section": "Tools",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "/tools/time-entry/weekly-approval.html",
@@ -484,7 +484,7 @@
       "id": "/tools/",
       "title": "Tools",
       "section": "Tools",
-      "degree": 6
+      "degree": 9
     },
     {
       "id": "/workflows/external-engineering/box-folders.html",
@@ -502,7 +502,7 @@
       "id": "/workflows/external-engineering/",
       "title": "External Engineering",
       "section": "Workflows",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "/workflows/external-engineering/initial-vendor-draw.html",
@@ -538,7 +538,7 @@
       "id": "/workflows/external-engineering/station-owners.html",
       "title": "Station Owners and Who Does What",
       "section": "Workflows",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "/workflows/external-engineering/troubleshooting.html",
@@ -682,7 +682,7 @@
       "id": "/workflows/production-engineer/setup.html",
       "title": "Setup & Organization",
       "section": "Workflows",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "/workflows/production-engineer/troubleshooting.html",
@@ -745,6 +745,14 @@
     {
       "source": "/",
       "target": "/tools/time-entry.html"
+    },
+    {
+      "source": "/",
+      "target": "/workflows/external-engineering/"
+    },
+    {
+      "source": "/",
+      "target": "/workflows/external-engineering/station-owners.html"
     },
     {
       "source": "/",
@@ -1671,6 +1679,10 @@
       "target": "/standards/rhino-drafting/annotations.html"
     },
     {
+      "source": "/standards/layer-organization/standard-layers.html",
+      "target": "/workflows/production-engineer/setup.html"
+    },
+    {
       "source": "/standards/rhino-drafting/",
       "target": "/standards/rhino-drafting/annotation-styles-reference.html"
     },
@@ -1844,7 +1856,19 @@
     },
     {
       "source": "/tools/",
+      "target": "/tools/releases-and-requests/"
+    },
+    {
+      "source": "/tools/",
+      "target": "/tools/remote-desktop.html"
+    },
+    {
+      "source": "/tools/",
       "target": "/tools/time-entry.html"
+    },
+    {
+      "source": "/tools/",
+      "target": "/tools/time-entry/toggl.html"
     },
     {
       "source": "/tools/approvals-process.html",
