@@ -67,7 +67,7 @@ The check counts approved PTO and holiday time from Paylocity toward the week. I
 | **PTO_WASTED** | PTO taken in a week where you already worked 40 hours | PTO beyond 40 hours does not carry over. Confirm with your manager whether it was intended. See [Weekly Time Approval](/tools/time-entry/weekly-approval.html) |
 | **No labor rows** | No entries at all for the period | If you worked, submit your time immediately |
 
-The Director of Technology & Computational Design and Engineering Consultants are not checked for Miss, OT, Break!, Lunch?, or no labor rows. The other checks apply to everyone.
+Engineering Consultants are not checked for Miss, OT, Break!, Lunch?, or no labor rows; the other checks apply to them. Anyone marked **Skip Time QC** on the engineering Roles table is not checked at all and gets no message.
 
 ## How do I clock into a job using Office MES?
 {: #how-to-clock-in-mes}
