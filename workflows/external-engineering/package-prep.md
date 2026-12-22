@@ -35,7 +35,7 @@ There is generally no Lead Engineer on an External Engineering job. The lead wor
 
 You do not create the job. It arrives on its own.
 
-1. **Epicor assigns the parent job to EXT1, EXT2, or EXT3.** The Epicor feed checks every hour on weekdays and adds the job within the hour. A closed job is not added. A manufacturing job (`####.M.` or `####.W.`) is not added. An engineering dot release is.
+1. **The parent job is marked external drafting in Epicor.** A job nobody has marked does not appear in the tracker. The Epicor feed checks every hour on weekdays and adds the job within the hour. A closed job is not added. A manufacturing job (`####.M.` or `####.W.`) is not added. An engineering dot release is.
 2. **The tracker creates the rows.** The job gets one row in **Job Summary** and one row in each of the four station tables: Package Prep, Initial Vendor Draw, Client Submittal, and Post Processing.
 3. **The job's Box folder is created.** The folder is `04_EXT_Packages\<job>_EXT` under the project's `02_WORKING_Drawings_Models`. **Package Link** on the Package Prep row opens the package folder, `01_Initial`. An older job may use `01_Working` instead. That folder is the same package. See [Box Folders and File Names](/workflows/external-engineering/box-folders.html).
 4. **The job's thread opens in EXT Engineering.** The project Team's **EXT Engineering** channel gets a thread for the job. That thread is where the PM sees the package and submittal sent and answered, the client's return, issues, and the handoff to core FE.
@@ -53,9 +53,9 @@ If a job does not appear, see [Troubleshooting](/workflows/external-engineering/
 
 1. **Package Prep owner:** set the Package Prep status to **Scoping and issue identification**. This status is set by hand.
 2. **Package Prep owner:** check the Vendor and the project's PMs. Link the Vendor on the Job Summary row.
-   - On the next feed run, one linked Vendor with an EXT code is written to Epicor as the job's team code.
-   - Linking **Cancelled** clears the team in Epicor and completes the job.
-   - A Vendor with no EXT code, or two Vendors, is left unchanged in Epicor. **AUTO Sync Note** on Job Summary says why.
+   - The link stays in the tracker. It is never written to Epicor.
+   - Until a Vendor is linked, **AUTO Sync Note** on Job Summary reads "No vendor linked yet". It clears when you link one.
+   - Linking **Cancelled** completes the job.
 3. **Package Prep owner:** set **Package Assigned To**. Add notes in **Package Notes** as needed. Package Notes are quoted on the PM's package card.
 4. **Package Prep owner:** raise an issue for anything the PM has to answer before the package can be built. See the next section.
 5. **Package Prep owner:** tick **Scoping Complete** when the job is ready for a package.

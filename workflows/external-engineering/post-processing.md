@@ -22,7 +22,7 @@ The job reaches **Ready for Post-Submittal** once the 3D and the field-dimension
 
 | Who | What they do |
 |---|---|
-| **Managing FE** | Assigns the job's post-submittal task on the engineering schedule, by capacity, by setting **Dash Engineer** on the task. The tracker takes the person from the schedule. The person doing it varies from job to job |
+| **Managing FE** | Assigns the job's post-submittal engineer in Epicor, by capacity. The engineering schedule follows at the next calibration (Monday 12:30 and Thursday 5:30 pm Eastern), and the tracker takes the person from the schedule. The person doing it varies from job to job |
 | **Client Submittal owner** | Releases the job to Post Processing, and tells the Assignee the job is released |
 | **OS team** | Reviews the Vendor's 3D model, collects the field dimensions, sends them to the Vendor, and reviews the adjusted model |
 | **Vendor** | Returns the 3D model, then adjusts it to the field dimensions, through the Box File Request |
@@ -30,7 +30,7 @@ The job reaches **Ready for Post-Submittal** once the 3D and the field-dimension
 | **Project Manager (PM)** | Records the client's approval in Epicor, and answers any issue raised from this station |
 | **Core PE** | Receives the release, as on any job |
 
-The assigned FE comes from the engineering schedule. The Post Processing row shows the schedule's task (**EXT Task**) and its **Dash Engineer**, both synced. When the row has a Dash Engineer and no **Assignee**, an automation sets **Assignee** to that person, matched by name in the Engineer Users table. It never overwrites an Assignee someone set. The Managing FE therefore assigns once, on the schedule, and does not set the Assignee by hand.
+The assigned FE comes from the engineering schedule. The Post Processing row shows the schedule's task (**EXT Task**) and its **Dash Engineer**, both synced. When the row has a Dash Engineer and no **Assignee**, an automation sets **Assignee** to that person, matched by name in the Engineer Users table. It never overwrites an Assignee someone set. The Managing FE therefore assigns once, in Epicor, and does not set the Assignee by hand.
 
 ## What Post Processing is
 
@@ -46,7 +46,7 @@ Extract the Vendor's zip files outside Box Drive, on a short local root such as 
 {: #steps}
 
 1. **Client Submittal owner:** ticks **File Complete Released To Post Processing** on the Client Submittal row, on the client's approval alone; see [Client Submittal and Revisions](/workflows/external-engineering/client-submittal.html#release). The Post Processing row then waits for the 3D and the field-dimension adjustment, below.
-2. **Managing FE:** assigns the post-submittal task on the engineering schedule (**Dash Engineer**). The Post Processing row shows that engineer once the schedule syncs, and **Assignee** fills from it.
+2. **Managing FE:** assigns the post-submittal engineer in Epicor. The Post Processing row shows that engineer once the schedule syncs at the next calibration, and **Assignee** fills from it.
 3. **Client Submittal owner:** tells the Assignee in chat that the job is released. The tracker does not tell them.
 4. **Vendor:** returns the 3D model through the Box File Request. The return is filed in the job's `03_Return` folder, and the tracker sets **3D Received** on the Post Processing row, stamps **Vendor Last Return**, and comments on the row ("3D received"). No approval card is raised and there is no Send to PM for it. A 3D model that came with the drawings earlier sets **3D Received** too, and it is never cleared by a later return.
 5. **OS team:** reviews the 3D model and ticks **3D Reviewed**. Tick **3D Not Needed** instead when the job has no Vendor 3D (a buyout, or work the internal team does).

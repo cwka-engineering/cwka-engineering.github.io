@@ -12,6 +12,11 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ---
 
+## 2026-12-21 – 2026-12-27
+
+- **[External Engineering](/workflows/external-engineering/) / [Package Prep](/workflows/external-engineering/package-prep.html) / [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) / [Station Owners](/workflows/external-engineering/station-owners.html) / [Troubleshooting](/workflows/external-engineering/troubleshooting.html) / [Notifications](/workflows/external-engineering/notifications.html):** a job is External Engineering when its header is marked external drafting in Epicor, not when it is on team EXT1, EXT2 or EXT3. The Vendor link on Job Summary stays in the tracker and is no longer written to Epicor. The Managing FE assigns the post-submittal engineer in Epicor, and the schedule follows at the next calibration. Two new AUTO Sync Notes are explained in Troubleshooting.
+- **[Glossary](/reference/glossary.html):** new entries for external drafting and the single EXT lane; the EXT1 to EXT3 entry is gone.
+
 ## 2026-12-14 – 2026-12-20
 
 - **[Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html):** the status **Queue for post processing** is renamed **Ready for Post-Submittal**. It is the handoff from the bringup to the FE assigned on the engineering schedule, and the assigned FE shows on the row from the schedule's Dash Engineer. The glossary, Client Submittal, Notifications and Troubleshooting pages use the new name.

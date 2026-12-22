@@ -25,11 +25,11 @@ Start with the record comments. Every send, refusal, and upload leaves a comment
 
 **What you see:** a job assigned to External Engineering in Epicor has no row in the External Engineering Tracker.
 
-**Why:** the Epicor feed adds a job only when it is a parent job on team **EXT1**, **EXT2**, or **EXT3** and is not closed. A manufacturing job (`####.M.` or `####.W.`) is never added. An engineering dot release is. The feed runs hourly on weekdays, from 6:30 am to 7:30 pm Eastern, so a job set late on Friday arrives on Monday.
+**Why:** the Epicor feed adds a job only when it is a parent job marked **external drafting** and is not closed. A manufacturing job (`####.M.` or `####.W.`) is never added. An engineering dot release is. The feed runs hourly on weekdays, from 6:30 am to 7:30 pm Eastern, so a job set late on Friday arrives on Monday.
 
 **What to do:**
 
-1. Check the job's team code in Epicor. If it is not EXT1, EXT2, or EXT3, ask the PM, or the Epicor contact under [Getting Help](#getting-help), to set it.
+1. Check that the job's header is marked external drafting in Epicor. The mark is set by hand, so a job nobody has marked never appears. If it is not marked, ask the PM, or the Epicor contact under [Getting Help](#getting-help), to mark it.
 2. Wait for the next hourly run.
 3. If it still does not appear, type the job number into a new Job Summary row. The tracker makes its station rows, and the feed takes the job over on its next run.
 
@@ -50,9 +50,11 @@ See [How a job arrives](/workflows/external-engineering/package-prep.html#how-a-
 |---|---|---|
 | The job is closed in Epicor. The job is marked Completed | The job was closed in Epicor | If it should be open, ask the PM. A job closed at one site and re-created at the other goes back to Active by itself |
 | A manufacturing job is not tracked. The job is marked Completed | The job number is `####.M.` or `####.W.` | Nothing. Manufacturing jobs are not External Engineering jobs |
-| The Cancelled vendor cleared the FE team in Epicor. The job is marked Completed | **Cancelled** was linked as the Vendor on Job Summary | If that was a mistake, link the right Vendor, and ask the Epicor contact under [Getting Help](#getting-help) to restore the team in Epicor and Caleb Marhoover to set the job back to Active |
-| No longer an EXT job in Epicor. The job is marked Needs review | The job left EXT1 to EXT3 in Epicor and was not released | Check the job's team code in Epicor. If the job is still External Engineering, have the code set back. If not, mark the job Completed |
-| Epicor has this job open again with no EXT team or FE assignee | The EXT copy was closed, and the open copy at the other site has no EXT team | Set EXT1, EXT2, or EXT3 on the open job in Epicor if it is still External Engineering, or mark the job Completed |
+| The job is marked Completed after you linked the Cancelled vendor | **Cancelled** was linked as the Vendor on Job Summary. Nothing changes in Epicor | If that was a mistake, link the right Vendor and ask Caleb Marhoover to set the job back to Active |
+| No longer marked as external drafting in Epicor. The job is marked Needs review | The mark was removed from the job's header in Epicor and the job was not released | Check the job's external drafting mark in Epicor. If the job is still External Engineering, have the mark set back. If not, mark the job Completed |
+| Epicor has this job open again and it is not marked as external drafting | The marked copy was closed, and the open copy at the other site is not marked | Mark the open job as external drafting in Epicor if it is still External Engineering, or mark the job Completed |
+| AUTO Sync Note reads "No vendor linked yet" | A job was marked in Epicor and no one has linked a Vendor on Job Summary yet | The OS team links the Vendor. The note clears by itself |
+| AUTO Sync Note reads "Not marked as external drafting in Epicor" | The job was made by hand in the tracker and Epicor does not mark it | If it is External Engineering, ask the Epicor contact to mark the job. If not, mark it Completed |
 
 A job that leaves EXT after it was released in Epicor is marked *Completed*, not *Needs review*. A job the feed first sees already released is created as *Completed*, with **Released To PE** ticked on Post Processing.
 
@@ -298,7 +300,7 @@ See [How a client return branches](/workflows/external-engineering/client-submit
 ## Getting Help
 
 - **The tracker, the flows, Box filing, and Teams posts:** Caleb Marhoover
-- **Epicor (team codes, PA Approved, job status):** Fernando Saucedo
+- **Epicor (external drafting mark, PA Approved, job status):** Fernando Saucedo
 - **A PM's answer or an issue:** the job's PM, in the job's thread in the **EXT Engineering** channel
 - **Process questions:** your Managing FE
 

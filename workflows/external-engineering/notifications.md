@@ -40,7 +40,6 @@ A silent copy of some events is also kept in the job's thread in Engineering Bot
 |---|---|---|---|---|
 | The job appears in the tracker | The job's thread opens in EXT Engineering, headed with the job and its scope | The project Team | No one | No |
 | Epicor moves the PE start or the client submittal target | Record comment on the Job Summary row | The team | No one | No |
-| The Vendor linked on Job Summary is written to Epicor's team code, or refused | Record comment on the Job Summary row. A refusal also sets **AUTO Sync Note** | The team | No one | No |
 | The job is closed, is a manufacturing job, or leaves the EXT list in Epicor | Record comment on the Job Summary row | The team | No one | No |
 | Epicor closes the job at one site and opens it at the other | Record comment on the Job Summary row | The team | No one | Yes |
 
@@ -154,7 +153,7 @@ Vendor traffic, uploads, and the team's own steps are not posted to you. You see
 |---|---|
 | Which jobs need a Post Processing owner | Post Processing rows that read **Ready for Post-Submittal**, or are nearing it on Job Summary |
 | When a job's work is due | The job's PE start date on Job Summary, from Epicor, and **Days Before PE Start Deadline** on the Post Processing row |
-| Who has each job | **Assignee** on the Post Processing row, which fills from the engineering schedule's Dash Engineer |
+| Who has each job | **Assignee** on the Post Processing row, which fills from the engineering schedule's Dash Engineer. The schedule takes the person from the job's assignee in Epicor at each calibration |
 
 ---
 

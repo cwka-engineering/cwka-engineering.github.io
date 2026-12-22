@@ -21,9 +21,9 @@ The team tracks every job in the **External Engineering Tracker**, an Airtable b
 
 ## When a job is External Engineering
 
-A job is External Engineering when its parent job carries one of the team codes **EXT1**, **EXT2**, or **EXT3** in Epicor. Each code belongs to one Vendor firm. The Vendors table in the External Engineering Tracker has the current list.
+A job is External Engineering when its parent job is marked **external drafting** in Epicor. The mark is set by hand on the production job's header, by the Epicor administrator. Which Vendor firm draws the job is the OS team's choice, made in the tracker by linking a Vendor on Job Summary; Epicor does not hold it. The Vendors table in the External Engineering Tracker has the current list.
 
-Once a parent job is on one of these codes and is not closed, it appears in the tracker within the hour, on weekdays. Manufacturing jobs (`####.M.` and `####.W.`) are not added. An engineering dot release is. The job's dates (PE start and the client submittal target) come from Epicor and follow it when they change there.
+Once a parent job is marked and is not closed, it appears in the tracker within the hour, on weekdays. Manufacturing jobs (`####.M.` and `####.W.`) are not added. An engineering dot release is. The job's dates (PE start and the client submittal target) come from Epicor and follow it when they change there.
 
 ## The four stations
 
