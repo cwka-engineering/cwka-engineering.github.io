@@ -35,7 +35,7 @@ Layouts follow a "Hundred level page number" system:
 ## Standard Page Types
 
 ### XXXX.C00: Cover
-- The logo page (digifabshop | CWKA logo on a blank tabloid page); no text and no title block
+- The logo page (the contract company's logo, or the combined digifabshop | CWKA mark, on a blank tabloid page); no text and no title block
 - Comes first in the set, ahead of T00
 
 ### XXXX.T00: Title Sheet

@@ -55,6 +55,14 @@ Each rule returns one of four statuses:
 | ⚠️ Warning | Potential issue — review before release |
 | ❌ Failed | Rule not met — must be resolved before release |
 
+### Rules worth knowing
+{: #rules-worth-knowing}
+
+- A dot-release number is valid in file and part names, for example `1148.032.1_PE.3dm`. A description before `_PE`, or a three-digit suffix, is a warning.
+- Missing part user text is a warning.
+- Construction inside a hardware block is not scored, including a `GM.HW` block missing its angle brackets. A loose brep on the hardware layer that belongs to no block is a warning.
+- When a part's dimension is blank or negative, the check measures it from the render mesh.
+
 ## Draft and release checks
 
 The same checks run at two stages. The standalone tool checks at the **draft** stage, which suits a file you are still working on. The check the [FE to PE Release form](/tools/releases-and-requests/fe-to-pe-releases.html) runs is the **release gate**. A few job milestones that other people set are softer while you draft:

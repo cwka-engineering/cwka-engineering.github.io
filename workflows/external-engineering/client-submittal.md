@@ -230,7 +230,8 @@ Once the client has returned *approved* or *approved as noted*, **Send to PM** f
    - The PM sends the set to the client. Go back to [the client's return](#client-return).
 5. **Project Advisor or PM rejects:**
    - **PM Resubmittal Review Result** becomes *Revisions Requested*, with the comments on the row. The status becomes **PM revisions - Back for review**.
-   - **Client Submittal owner:** open the next round, mark it up, and [send it to the Vendor](#send-to-vendor).
+   - The next Sent folder opens by itself from the Vendor's return, unless a round is already waiting on the Vendor.
+   - **Client Submittal owner:** mark up the PM's comments in that folder and [send it to the Vendor](#send-to-vendor).
 
 How to read and answer the card, and what it files, are on [Submittal Approval](/tools/approvals-process.html) and [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html). A newer request for the same submittal replaces a card that is still open.
 

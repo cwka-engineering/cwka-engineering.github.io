@@ -73,7 +73,7 @@ In practice, any QC error holds Released, including a job milestone that is not 
 
 Any other case leaves the job as it is, and the post names the reason. The flow never clears Released. The files can still be in the handoff. `@release-bot`, below, can set or clear Released without these gates. That change is a line on the job's log thread.
 
-**Release changes in the thread.** When a job's Released flag turns on, off, or on again, a reply under the job's post in FE to PE Releases says what changed and who changed it, from Epicor's change log. That includes a change made by hand in Epicor, and a first release made in Epicor outside the form and the bot. A change the form or the bot made is not posted twice. A job with no thread yet gets no reply.
+**Release changes in the thread.** When a job's Released flag turns on, off, or on again, a reply under the job's post in FE to PE Releases says what changed and who changed it, from Epicor's change log. That includes a change made by hand in Epicor, and a first release made in Epicor outside the form and the bot. A change the form or the bot made is not posted twice. A job with no thread yet gets no reply. A release to production also replies on the job's thread in **Production Bot - Firehose**, a silent record channel that only a few people are members of.
 
 ## Later partials
 

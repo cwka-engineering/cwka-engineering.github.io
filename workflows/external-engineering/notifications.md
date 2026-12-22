@@ -41,7 +41,7 @@ A silent copy of some events is also kept in the job's thread in Engineering Bot
 | The job appears in the tracker | The job's thread opens in EXT Engineering, headed with the job and its scope | The project Team | No one | No |
 | Epicor moves the PE start or the client submittal target | Record comment on the Job Summary row | The team | No one | No |
 | The job is closed, is a manufacturing job, or leaves the EXT list in Epicor | Record comment on the Job Summary row | The team | No one | No |
-| Epicor closes the job at one site and opens it at the other | Record comment on the Job Summary row | The team | No one | Yes |
+| Epicor closes the job at one site and opens it at the other | Record comment on the Job Summary row. A separate **Company changed** notice, posted for every job, goes to the Firehose thread and, for a parent job, the project's **General** thread | The team; the project Team (General) | No one | Yes |
 
 ### Package Prep
 

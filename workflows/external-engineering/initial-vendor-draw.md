@@ -170,6 +170,7 @@ The PM's approval is the "sent to client" moment. The Initial Vendor Draw owner 
 
 1. **PM Review Result** becomes *Revisions Requested*, and the PM's comments are on the row. Nothing is copied to `01_Outgoing`, and Epicor is left as it is.
 2. The status becomes **PM revisions - Back for review**.
-3. **Initial Vendor Draw owner:** pass the PM's comments to the Vendor in a new round, marked up in the round folder, then tick **Send to Vendor**. The Vendor's next return comes back through the same review and Send to PM steps.
+3. The next round folder under `02_Sent` opens by itself from the Vendor's return, unless one is already waiting on the Vendor.
+4. **Initial Vendor Draw owner:** mark up the PM's comments in that folder, then tick **Send to Vendor**. The Vendor's next return comes back through the same review and Send to PM steps.
 
 If a card does not arrive or a send stops when you expect it to go, see [Troubleshooting](/workflows/external-engineering/troubleshooting.html).

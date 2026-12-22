@@ -131,7 +131,7 @@ See [Shipping Components](/workflows/fabrication-engineer/shipping-components.ht
 {: #checklist-final-handoff}
 
 - **PE Rhino file names** (prefix before `_PE`):  
-  - **Standard job**: `PROJ.NUM` — e.g. `1105.007_PE.3dm`, `1105.007_PE_20250124.3dm`  
+  - **Standard job**: `PROJ.NUM` — e.g. `1105.007_PE.3dm`, `1105.007_PE_20250124.3dm`, or a dot release such as `1148.032.1_PE.3dm`  
   - **Manufactured part**: `PROJ.MT` or `PROJ.WC` + five-digit part — e.g. `1103.MT.00004_PE.3dm`  
   - **Catalog item**: two-character account + two-character category + three digits — e.g. `CM.BE.001_PE.3dm`  
   - **Catalog manufactured part**: account + MT or WC + five digits — e.g. `CM.MT.00005_PE.3dm`  

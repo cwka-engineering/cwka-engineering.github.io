@@ -14,6 +14,10 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-21 – 2026-12-27
 
+- **[FE Release Diagnostic](/tools/diagnostic.html#rules-worth-knowing)** — Dot-release names pass, missing part user text is a warning, hardware construction is not scored, and blank dimensions are measured from the mesh.
+- **[Job Management](/tools/epicor/job-management.html#pa-job-code)** — New section on the Project Advisor job code, which is filled when blank and decides who signs the submittal approval.
+- **[Submittal Approval](/tools/approvals-process.html)** — Request threads, requests that close as Superseded, and the contract company's logo on built packages.
+- **[External Engineering](/workflows/external-engineering/)** — A rejection by the Project Advisor or PM opens the next Sent round by itself.
 - **[Submittal Approval](/tools/approvals-process.html) / [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html)** — Approvers now come from Epicor: each job's Project Advisor, then the PM. People named on the request are **Reviewers**, who are mentioned and get no card.
 - **[Client Submittal](/workflows/external-engineering/client-submittal.html#record-copy)** — After the client approves, **Send to PM** sends a record copy and raises no approval.
 - **[External Engineering](/workflows/external-engineering/)** — A field-dimension send takes two ticks when no round is open; release to Post Processing is on the approved drawings alone.

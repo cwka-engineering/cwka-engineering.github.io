@@ -110,6 +110,7 @@ Case does not matter to the flows. A folder named any other way is not matched t
 |---|---|---|
 | The first **Send to Vendor** on the job | A copy of `01_Initial` | `<job>_R0_<date>_r0` |
 | The station owner rejects a Vendor return card | A copy of that return | `R<n>`, next `r` |
+| The Project Advisor or the PM rejects the drawings, with no round already open | A copy of the Vendor's return | `R<n>`, next `r` |
 | The first **Send to Vendor** tick on the Post Processing row, with no round open (field dimensions) | A copy of the Vendor's latest return. Nothing goes to the Vendor yet | `R<n>`, next `r` |
 | **Last Returned By Client As** is set to *approved as noted* | A copy of the Vendor's latest return, and the client's newest PDF from `02_Returned` | `AAN`, next `r` |
 | The Client Submittal row reads *revise and resubmit* and **Back from client** | A copy of the Vendor's latest return, and the client's newest PDF from `02_Returned` | `R<n>`, next `r` |

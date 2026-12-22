@@ -28,6 +28,13 @@ Fabrication Engineers must also satisfy the full **[FE to PE Release checklist](
 - Solid Wood Component (WC) Jobs
 - [Manufactured Metal Parts & M Jobs](/tools/epicor/manufactured-parts-jobs.html)
 
+## Project Advisor job code
+{: #pa-job-code}
+
+Epicor's **Job Code** on a job holds the Project Advisor's initials. On open parent jobs where it is blank, a sync fills it with the default advisor: one for jobs marked external drafting, and one for each site for the rest. A code a person set is never changed, so set it yourself when a different advisor is assigned.
+
+The code decides who signs the job's [submittal approval](/tools/approvals-process.html) ahead of the PM.
+
 ## Responsibilities
 
 ### BOM Management

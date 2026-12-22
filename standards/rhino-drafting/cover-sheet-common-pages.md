@@ -27,7 +27,7 @@ See [Lead Engineer Responsibilities](/onboarding/lead-engineer.html) for setup o
 ## Standard Common Pages
 
 ### Cover (C00)
-The logo page: the digifabshop | CWKA logo centred on an otherwise blank tabloid page. It has no text and no title block, so it carries no drawing number on the page.
+The logo page: a company logo centred on an otherwise blank tabloid page. A package built by the submittal form carries the mark of the job's contract company as Epicor has it; the request can choose CWK, DFW, or the combined digifabshop | CWKA mark instead. It has no text and no title block, so it carries no drawing number on the page.
 
 ### Title Sheet (T00)
 The project's front page. It shows the project name (up to three title lines), address, issue date, project number, client and architect, a **project index** of every job under the project (this submittal's jobs are set in **bold and underlined**; a grouped submittal marks each of its jobs), a referenced-contract-documents section, and a view of the item on the right. The project index lists jobs, not drawings; the list of drawings in the set is on G00.
