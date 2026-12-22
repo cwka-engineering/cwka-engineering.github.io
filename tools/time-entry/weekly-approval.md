@@ -50,7 +50,7 @@ Back in the global view, filter down to a single person. Walk their week day by 
 >
 > Occasionally you'll also see `PA` (**Partially Approved**) — cause not fully understood yet. Once an entry lands in this state, it drops off the Time & Expense Approval dashboard entirely (though it's still visible on the global Cross Company view). The fix is to recall the entry and have it resubmitted — only then can it be approved normally.
 
-**Example:** a person's Friday shows only a partial day. Before flagging it, check the Time Off calendar — a matching PTO or sick-time request for the missing hours usually means the week is actually complete, not short.
+**Example:** a person's Friday shows only a partial day. Before flagging it, check the private PTO channel in Teams or the Time Off view in Airtable (approvers have access to both) — a matching PTO or sick-time request for the missing hours usually means the week is actually complete, not short.
 
 ## 4. Reconcile the week against 40 hours
 {: #how-to-reconcile-40-hours}
