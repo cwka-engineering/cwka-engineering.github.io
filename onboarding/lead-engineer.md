@@ -19,7 +19,7 @@ This approach keeps leadership anchored to expertise rather than org chart posit
 
 **Project size threshold**: Projects of substantial size (~$350k or larger) require an **FE II** as the designated lead. Smaller or simpler projects may have a single engineer assigned regardless of level, and that engineer works directly with the PA to develop and execute the scope.
 
-**Time code**: Lead coordination work is billable and logged to the **Lead Coordination** operation on the project's `PROJ.ENG` bucket job. This is distinct from PA duties, which are logged to the non-billable **ENG Administration** indirect code.
+**Time code**: Lead coordination work is billable and logged to the **Lead Coordination** operation on the project's `PROJ.ENG` bucket job. This is distinct from PA duties, which are logged to the non-billable **020 Project Advisor** indirect code.
 
 ---
 

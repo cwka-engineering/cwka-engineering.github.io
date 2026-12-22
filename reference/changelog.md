@@ -14,6 +14,7 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-21 – 2026-12-27
 
+- **[Lead Engineer Responsibilities](/onboarding/lead-engineer.html)** — Corrected the PA time code to 020 Project Advisor.
 - **[Weekly Time Approval](/tools/time-entry/weekly-approval.html)** — Names where approvers check time off: the private PTO channel or the Time Off view.
 - **Wiki cleanup** — Fixed broken links, added External Engineering to the home page role list and two pages to the Tools index, and tidied External Engineering wording.
 - **[FE Release Diagnostic](/tools/diagnostic.html#rules-worth-knowing)** — Dot-release names pass, missing part user text is a warning, hardware construction is not scored, and blank dimensions are measured from the mesh.
