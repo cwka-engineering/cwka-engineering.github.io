@@ -14,6 +14,9 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-21 – 2026-12-27
 
+- **[FE to PE Release](/workflows/fe-to-pe-release.html) / [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html)** — The form no longer asks whether to release the job in Epicor; the flow releases it when the check passes and the other gates are clear. PA and client approval are no longer check errors.
+- **[FE Release Diagnostic](/tools/diagnostic.html)** — **Summarize Results** is now **Action Plan**, the checker's own list, with no AI summary.
+- **[Part Requests](/tools/releases-and-requests/part-requests/engineer-guide.html)** — McMaster lookups keep your description and correct only the parts that disagree.
 - **[External Engineering](/workflows/external-engineering/) / [Package Prep](/workflows/external-engineering/package-prep.html) / [Post Processing and Handoff to PE](/workflows/external-engineering/post-processing.html) / [Station Owners](/workflows/external-engineering/station-owners.html) / [Troubleshooting](/workflows/external-engineering/troubleshooting.html) / [Notifications](/workflows/external-engineering/notifications.html):** a job is External Engineering when its header is marked external drafting in Epicor, not when it is on team EXT1, EXT2 or EXT3. The Vendor link on Job Summary stays in the tracker and is no longer written to Epicor. The Managing FE assigns the post-submittal engineer in Epicor, and the schedule follows at the next calibration. Two new AUTO Sync Notes are explained in Troubleshooting.
 - **[Glossary](/reference/glossary.html):** new entries for external drafting and the single EXT lane; the EXT1 to EXT3 entry is gone.
 

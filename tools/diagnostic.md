@@ -27,7 +27,7 @@ The executable lives at:
 Box / DFW CWKA Internal / _ENG-RESOURCE / FE Release Checklist + Diagnostic /
 ```
 
-Use the most recent dated build (e.g., `FE to PE Release - Diagnostic - 20260405.exe`).
+Use the most recent dated build (e.g., `FE to PE Release - Diagnostic - 20261210.exe`).
 
 ## How to Use (Standalone GUI)
 
@@ -62,24 +62,22 @@ The same checks run at two stages. The standalone tool checks at the **draft** s
 | Check | Release gate | Draft |
 |---|---|---|
 | BOM Complete not set | Error | Warning |
-| Field Dimensions Received, PA Approval, or Client Approval not set | Error | Note |
+| Field Dimensions Received not set | Error | Note |
+| PA Approval or Client Approval not set | Note | Note |
 | A material not marked Engineering Complete | Error | Warning |
 | Job already Released while other errors exist | Error | Warning |
 
 A clean standalone run can therefore still show errors at the form. The form also tells the checker the release type, so a partial or final partial release is not faulted for the job already being Released.
 
-## Summarize Results
+## Action Plan
 
-After validation completes, click **Summarize Results**. The tool sends the findings to the wiki assistant backend and returns:
+After validation completes, click **Action Plan**. It shows the checker's own list of what to fix first, built from the root findings so that problems caused by another problem are not repeated. No AI is involved.
 
-- A prioritized list of actions ordered by impact
-- Links to the relevant Engineering Wiki page for each issue type
-
-Use this when you have multiple failures and aren't sure where to start.
+Use it when you have multiple failures and are not sure where to start.
 
 ## Export to Excel
 
-Click **Export** to save the full issue list as an Excel file. The default name is `<your file>_QC_Findings.xlsx`. The first sheet, **Action Plan**, gives the job and what to do next. It holds the plan from **Summarize Results**, so if you have not clicked that yet, the sheet says so. Click it and export again to add the plan. The detail sheets that follow are Document Structure, Model Objects, and ERP Integration, matching the validator categories. The FE to PE Release form's check saves the same workbook next to the model. Each row is one object or layer; columns correspond to individual validators. Status cells display emoji indicators (✅ ℹ️ ⚠️ ❌ or N/A) that are sortable and filterable for quick triage.
+Click **Export** to save the full issue list as an Excel file. The default name is `<your file>_QC_Findings.xlsx`. The first sheet, **Action Plan**, gives the job and what to do next. It holds the same list as the **Action Plan** button. The detail sheets that follow are Document Structure, Model Objects, and ERP Integration, matching the validator categories. The FE to PE Release form's check saves the same workbook next to the model. Each row is one object or layer; columns correspond to individual validators. Status cells display emoji indicators (✅ ℹ️ ⚠️ ❌ or N/A) that are sortable and filterable for quick triage.
 
 The **GUID** column (Model Objects sheet only) lets you locate a specific object in Rhino using the `_SelId` command.
 

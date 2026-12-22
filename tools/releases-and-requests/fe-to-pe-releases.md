@@ -20,7 +20,6 @@ When a job is ready to leave fabrication engineering, submit the [FE to PE Relea
 |---|---|
 | **Job** | One job. To release several jobs, submit once for each |
 | **Release type** | Complete, Partial, or Final partial. Leave the number blank unless you need a specific partial number. A blank number is one more than the highest partial already filed for the job |
-| **Release job in Epicor?** | Yes asks the flow to set the job Released when every gate below is clear. No leaves Epicor as it is |
 | **Box link** | A link that opens the PE `.3dm`, or blank. A name that contains `PE` is the model, including a description between `PE` and the date, wherever the link sits. The handoff copy is renamed with the date |
 | **Submittal PDF** | A Box link to the drawing, or blank. Blank takes a For Record PDF in `01_Outgoing`, then the newest PDF in `02_Returned`. For a job in a grouped submittal, always paste the link: the form does not look in the group's folder |
 | **Notes** | Copied onto the channel post. Handoff-meeting requests and late-start coordination go here |
@@ -42,7 +41,7 @@ You get two Teams messages. The same filing result is posted in **FE to PE Relea
 1. **The check.** The verdict, the job, and one link to the findings workbook with the totals. The workbook is also saved next to the model. A check that finds errors still files the handoff. When there are errors, the message groups them by who can act:
    - **To fix in the model**: up to five actions, root causes first, with the rest in the workbook. When later fixes depend on earlier ones, it says to start at the top.
    - **To fix in Epicor**: your own to-do, such as marking BOM Complete or marking materials Engineering Complete.
-   - **Waiting on others**: job milestones someone else sets, such as Field Dimensions Received, PA Approval, or Client Approval. These are not model fixes.
+   - **Waiting on others**: job milestones someone else sets, such as Field Dimensions Received. These are not model fixes.
 
    The message also compares with the job's earlier checks, for example "Down from 12 errors on the last check", "Same count as the last check", or "First check of this job." Fix the errors before the next release. **Could not run** means nothing was checked and nothing was filed. Fix the link or the file and submit again.
 2. **The filing.** What was copied into `Fabrication_Handoff`. Submitting the same release again, the same partial number or another complete release, replaces that handoff file. The earlier file stays in the folder, with superseded and the time in its name. The reply is one line and mentions only the site tag. The Releases post ends with a BOM line: how many of the job's items to buy are marked Ready to Purchase in Epicor. If Epicor cannot be read, the line says so. The BOM line never holds the release. A shipping-components workbook already in the folder is left alone. When `@release-bot` sets or clears Released, that change is its own line on the job log. A command that leaves Epicor alone adds no line.
@@ -57,21 +56,20 @@ A veneer takeoff, a cut sheet, or any other extra document is still copied into 
 
 The project's General channel gets the same filing result without the PM and site mentions. A CMG project skips that General post. The Releases channel still gets it.
 
-**What the check counts as an error.** The check the form runs is the release gate. Besides the model checks, these job milestones are errors when they are not set: BOM Complete, Field Dimensions Received, PA Approval, and Client Approval. So is a material that is not marked Engineering Complete. The checker also has a draft stage, which shows some of these as warnings or notes while a job is still in progress. The form's check never does, so an earlier clean run does not guarantee a clean check here. A partial or final partial release is not faulted because the job is already Released. A complete release of an already-Released job that has errors still is.
+**What the check counts as an error.** The check the form runs is the release gate. Besides the model checks, these job milestones are errors when they are not set: BOM Complete and Field Dimensions Received. So is a material that is not marked Engineering Complete. PA Approval and Client Approval are shown for information only, though client approval still holds Released through the approval gate below. The checker also has a draft stage, which shows some of these as warnings or notes while a job is still in progress. The form's check never does, so an earlier clean run does not guarantee a clean check here. A partial or final partial release is not faulted because the job is already Released. A complete release of an already-Released job that has errors still is.
 
 ## When Epicor is set Released
 
-Released is set only when every one of these is true:
+The form does not ask. The flow sets Released itself, and only when every one of these is true:
 
-1. You answered Yes to **Release job in Epicor?**
-2. The check ran and found no errors, and the check's Epicor rules ran.
-3. The job is already approved: its drawing-package status is Approved or N/A. N/A means client approval does not apply, and it does not hold the release. Internal Review still does.
-4. The job is a standard job. A manufacturing job is left as it is.
-5. The project name does not contain the word CMG.
-6. The job's company is CWK Associates or Digifabshop. The write goes to that company. Any other company is left unchanged.
-7. The release record exists, and its release type can be read.
+1. The check ran and found no errors, and the check's Epicor rules ran.
+2. The job is already approved: its drawing-package status is Approved or N/A. N/A means client approval does not apply, and it does not hold the release. Internal Review still does.
+3. The job is a standard job. A manufacturing job is left as it is.
+4. The project name does not contain the word CMG.
+5. The job's company is CWK Associates or Digifabshop. The write goes to that company. Any other company is left unchanged.
+6. The release record exists, and its release type can be read.
 
-In practice, any QC error holds Released, including a job milestone that is not set yet: BOM Complete, Field Dimensions Received, PA Approval, Client Approval, or a material not marked Engineering Complete. Set the milestones, or use `@release-bot` to set Released. When QC errors held Released, the Releases post ends with a Next line that names you: fix the model, then reply under that post with `@release-bot RELEASE FULL` (or `@release-bot RELEASE PARTIAL n` for a partial).
+In practice, any QC error holds Released, including a job milestone that is not set yet: BOM Complete, Field Dimensions Received, or a material not marked Engineering Complete. Set the milestones, or use `@release-bot` to set Released. When QC errors held Released, the Releases post ends with a Next line that names you: fix the model, then reply under that post with `@release-bot RELEASE FULL` (or `@release-bot RELEASE PARTIAL n` for a partial).
 
 Any other case leaves the job as it is, and the post names the reason. The flow never clears Released. The files can still be in the handoff. `@release-bot`, below, can set or clear Released without these gates. That change is a line on the job's log thread.
 

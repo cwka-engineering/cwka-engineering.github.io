@@ -56,7 +56,7 @@ If nothing arrives, ask Fernando Saucedo or Caleb Marhoover. A missing People em
 
 ### A McMaster-Carr SKU
 
-Hardware requests are looked up from the SKU alone (`91251A540`, or a `mcmaster.com` link). Any other category is looked up when the description also says McMaster. The suggested description is rewritten from that product. The brand and the SKU stay out of the description. A length you typed is replaced when McMaster states a different one, and the notes say what changed. A pack is named in the notes. The inventory unit stays each. A metric product stays in millimeters. The search word stays the subcategory you picked. If McMaster does not answer, the post uses the description and sizes from what you typed.
+Hardware requests are looked up from the SKU alone (`91251A540`, or a `mcmaster.com` link). Any other category is looked up when the description also says McMaster. Your description line is kept. McMaster corrects only the parts of it that disagree with its record, adds the ones you left out, and says in the notes what it changed. The brand and the SKU stay out of the description. A length you typed is replaced when McMaster states a different one, and the notes say what changed. A pack is named in the notes. The inventory unit stays each. A metric product stays in millimeters. The search word stays the subcategory you picked. If McMaster does not answer, the post uses the description and sizes from what you typed.
 
 ## Step 3: Reply under that post
 

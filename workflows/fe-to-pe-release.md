@@ -44,12 +44,12 @@ The form reads UD40 and writes `<job>_SHIPPING_COMPONENTS.xlsx` into `Fabricatio
 
 In **Job Entry**, for each BOM line verify: **Engineering Complete** checked, **Fixed Quantity** checked (unless catalog), **Make Direct** for MFG parts, all materials have a Part Master. Append any engineering comments to the part description. Check **BOM Complete**.
 
-Answer **Release job in Epicor?** on the form. Yes sets Released only when the check found no errors, the job is already approved, it is a standard job, and the project name does not contain the word CMG. The write is on the company that owns the job, CWK Associates or Digifabshop. A job on any other company is left unchanged. The form never clears Released. You do not click **Release** for a job you asked the form to release. `@release-bot` can set or clear Released later, without those gates, and that change is a line on the job's log thread. See [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html).
+The form does not ask whether to release. It sets Released itself, and only when the check found no errors, the job is already approved, it is a standard job, and the project name does not contain the word CMG. The write is on the company that owns the job, CWK Associates or Digifabshop. A job on any other company is left unchanged. The form never clears Released. You do not click **Release** yourself. `@release-bot` can set or clear Released later, without those gates, and that change is a line on the job's log thread. See [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html).
 
 ## How do I submit the FE to PE Release form?
 {: #how-to-submit-release-form}
 
-Open the [FE to PE Release form](https://airtable.com/app2X7JU998GzDUWj/pagcyNfJ6zPtbXXbv/form) in the Airtable base **Releases & Requests**. One submission is one job. The job stays on the form until Prod Eng is complete, so a released job can be filed again. Choose Complete, Partial, or Final partial. Answer **Release job in Epicor?** Paste a Box link to the PE `.3dm`. A name that contains `PE` is the model, including a description between `PE` and the date, and the link can sit anywhere. The handoff copy is renamed with the date. Leave the link blank, link a name without `PE`, or link a working `_FE` file, and the form takes the newest PE-named `.3dm` from the job's `01_FE_Models` folder. Paste a Box link to the submittal PDF, or leave it blank. A blank PDF link takes a For Record PDF in `01_Outgoing`, then the newest PDF in `02_Returned`. Notes are copied onto the channel post, including a handoff-meeting request or late-start coordination.
+Open the [FE to PE Release form](https://airtable.com/app2X7JU998GzDUWj/pagcyNfJ6zPtbXXbv/form) in the Airtable base **Releases & Requests**. One submission is one job. The job stays on the form until Prod Eng is complete, so a released job can be filed again. Choose Complete, Partial, or Final partial. Paste a Box link to the PE `.3dm`. A name that contains `PE` is the model, including a description between `PE` and the date, and the link can sit anywhere. The handoff copy is renamed with the date. Leave the link blank, link a name without `PE`, or link a working `_FE` file, and the form takes the newest PE-named `.3dm` from the job's `01_FE_Models` folder. Paste a Box link to the submittal PDF, or leave it blank. A blank PDF link takes a For Record PDF in `01_Outgoing`, then the newest PDF in `02_Returned`. Notes are copied onto the channel post, including a handoff-meeting request or late-start coordination.
 
 Submitting the same release again, the same partial number or another complete release, replaces that handoff file. The earlier file stays in the folder, with superseded and the time in its name. The channel reply is one line and mentions only the site tag. The shipping-components workbook already in the folder is left alone.
 
@@ -75,7 +75,7 @@ This page has two parts: a **pre-release checklist** (what must be true before y
 
 > **Run the [FE Release Diagnostic Tool](/tools/diagnostic.html) before certifying this checklist.** The tool automatically validates most of the items below and must be run on every PE release handoff file. Address all failures before proceeding. The diagnostic can also be launched directly from the Engineering Toolkit against your currently open file.
 
-By submitting the **FE to PE Release** form, you certify that your deliverables meet the requirements below (aligned with department standards). Answering Yes to **Release job in Epicor?** asks the form to set Released when every gate is clear. A check that finds errors still files the handoff and leaves Epicor as it is. A check that cannot run files nothing.
+By submitting the **FE to PE Release** form, you certify that your deliverables meet the requirements below (aligned with department standards). The form sets Released itself when every gate is clear. A check that finds errors still files the handoff and leaves Epicor as it is. A check that cannot run files nothing.
 
 ### Approval prerequisites
 {: #approval-prerequisites}
@@ -233,7 +233,7 @@ For more information on Epicor, see [Epicor Usage in Engineering](/tools/epicor/
    - All materials have a Part Master.
 9. **NOTE**: Job-specific engineering comments on BOM materials (e.g. pull from inventory, PM to verify, use alternate if unavailable) must be appended to the **part description** on the BOM.
 10. **BOM Complete**: All parts and materials accounted for.
-11. Leave **Release** for the form. Answer Yes on the form when you want Released set, and only when the gates on [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html) are clear. The write is on the company that owns the job, CWK Associates or Digifabshop. A manufacturing job, a project whose name contains the word CMG, and a job on any other company are left unchanged by the form.
+11. Leave **Release** for the form. It sets Released when the gates on [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html) are clear. The write is on the company that owns the job, CWK Associates or Digifabshop. A manufacturing job, a project whose name contains the word CMG, and a job on any other company are left unchanged by the form.
 
 ### 5. Form submission (FE to PE release form)
 {: #sop-fe-pe-form}
@@ -243,7 +243,6 @@ Open the [FE to PE Release form](https://airtable.com/app2X7JU998GzDUWj/pagcyNfJ
 One submission is one job. To release several jobs, submit once for each.
 
 - **Release type**: Complete, Partial, or Final partial
-- **Release job in Epicor?**: Yes or No
 - **Box link**: the PE `.3dm`. A name that contains `PE` is filed, including a description between `PE` and the date, wherever the link sits. Blank, a name without `PE`, or a working `_FE` file takes the newest PE-named model from `01_FE_Models`
 - **Submittal PDF**: a Box link to the drawing, or blank. Blank takes a For Record PDF in `01_Outgoing`, then the newest PDF in `02_Returned`
 - **Notes**: included manufacturing jobs, a handoff meeting request, or late-start coordination

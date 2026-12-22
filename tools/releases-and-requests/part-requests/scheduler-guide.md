@@ -82,7 +82,7 @@ The request supplies these when it has them. Your lines on `CREATE` replace them
 | Field | Starting value |
 |---|---|
 | Part number | One past the highest part in that naming series, read again at the moment of CREATE |
-| Description | The suggested Epicor description. When the request named a McMaster-Carr SKU, this is rewritten from that record |
+| Description | The suggested Epicor description. When the request named a McMaster-Carr SKU, the requester's line is kept and only the parts that disagree with that record, or were missing, come from McMaster |
 | Class | The form's class code. Metal is class `MT` and number `GM.IM.#####`. This line cannot be corrected |
 | Search word | The suggested search word, cut at 8 characters |
 | Units | The suggested unit, or the class unit below. Correct `IUM`, `PUM`, or `SalesUM` on their own lines |
