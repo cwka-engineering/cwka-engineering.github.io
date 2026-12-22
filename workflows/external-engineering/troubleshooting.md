@@ -118,7 +118,7 @@ The comment begins **Blocked — nothing was sent to the PM**.
 | The job has no Submittal task in the engineering schedule yet | A new job: nothing to fix. Tick **Send to PM** again after the next engineering schedule update |
 | The job has tasks in the engineering schedule but no Submittal task, so its Submittal operation may be missing or renamed in Epicor | Nothing to fix in the tracker, and waiting will not clear it. Tell Caleb Marhoover. The job's first operation in Epicor needs to be named Submittal. Once it is, the Submittal task appears within the hour and **Send to PM** can be ticked again |
 | There is nobody to name as the author: no Assignee here, no Package Assigned To on Package Prep and no default | Set **Assignee** on the row |
-| The project has no Project Manager in the tracker | Add the project's PMs to the project in the tracker |
+| The project has no Project Manager in the tracker | Add the project's PMs to the project in the tracker. On the drawing stations this blocks only a [record copy](/workflows/external-engineering/client-submittal.html#record-copy) |
 
 **On Package Prep:**
 
@@ -183,12 +183,11 @@ Send to PM counts only PDFs directly in the newest upload day's folder, ignores 
 
 | What you see | Why | What to do |
 |---|---|---|
-| A comment says **Waiting for the PM**, but the PM has no card | On Initial Vendor Draw and Client Submittal, the front matter is built first, then the card goes out in Teams. Cards go to approvers one at a time, with the project's PM last | Wait a few minutes. Ask the PM to check Teams Approvals. A comment that begins **Failed** means nothing reached the PM: tick **Send to PM** again |
-| The comment says a PM could not be added as an approver (not on Releases & Requests) | That PM is not a collaborator on the Releases & Requests base. The project's Epicor PM is still asked | Have the PM added as a collaborator. Contact Caleb Marhoover |
+| A comment says **Waiting for the PM**, but the PM has no card | On Initial Vendor Draw and Client Submittal, the front matter is built first, then the card goes out in Teams. Cards go to approvers one at a time: the Project Advisor, then the project's PM | Wait a few minutes. Ask the PM to check Teams Approvals. A comment that begins **Failed** means nothing reached the PM: tick **Send to PM** again |
 | The PM answered an older card, and nothing changed | A newer **Send to PM** replaced that card. On Package Prep, a comment says the answer to an earlier package approval was ignored | Ask the PM to answer the newest card |
 | A date typed into **PM Submittal Last Sent** raised no card | A typed date records a send. It never raises a card, and on Package Prep it does not set PA Approved | Tick **Send to PM** instead |
 | A typed **PM Review Result** has no effect on the status | A result counts only if it was entered after the send date | Enter the send date first, then the result |
-| The answer is *Revisions Requested*, but the PM approved | Another approver rejected first. A rejection at any step ends the chain | Read the comments on the row, then send revisions to the Vendor |
+| The answer is *Revisions Requested*, but the PM approved | The Project Advisor rejected first. A rejection at any step ends the chain | Read the comments on the row, then send revisions to the Vendor |
 
 Reminders go to the current approver on working days. For how the card works, see [Approvals Process](/tools/approvals-process.html) and [What happens when the PM answers](/workflows/external-engineering/initial-vendor-draw.html#pm-answer).
 
@@ -243,7 +242,7 @@ That is expected. Client Submittal releases on the approved drawing alone. Post 
 | Waiting for 3D | The Vendor's 3D model | It arrives through the File Request and **3D Received** ticks itself. Tick **3D Not Needed** if the job needs none |
 | Review 3D | You | Review the model, then tick **3D Reviewed** |
 | Waiting for field dimensions | You | Collect them and tick **Field Dimensions Collected**, or tick **FDs Not Needed** |
-| Send field dimensions | You | Tick **Send to Vendor** on the Post Processing row |
+| Send field dimensions | You | Tick **Send to Vendor** on the Post Processing row. With no round open, the first tick only opens the folder: add the field dimensions to it, then tick again to share it |
 | Waiting on vendor (field dimensions) | The Vendor | The adjusted model comes back through the same File Request |
 | Review FD adjustment | You | Review it, then tick **FD Adjustment Reviewed** |
 

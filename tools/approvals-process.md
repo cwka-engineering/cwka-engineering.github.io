@@ -11,7 +11,7 @@ corpus_tags: [fe-submittal]
 
 > **Related**: [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html) | [Project Delivery Overview](/onboarding/project-delivery.html) | [Material Transmittal Log](/workflows/fabrication-engineer/material-transmittal.html)
 
-When an engineer asks you to approve a submittal, you get an approval card in Teams. If other approvers are named on the request, they sign first, one at a time, and you answer last as the project's PM. Your approval files the package for the client. Reject to send it back with your comments.
+When an engineer asks you to approve a submittal, you get an approval card in Teams. The Project Advisor of each job on the request signs first, one at a time, and you answer last as the project's PM. The approvers come from Epicor, so the engineer does not choose them. Your approval files the package for the client. Reject to send it back with your comments.
 
 The card is this shop-drawing package. It arrives after the form files the package, once for this issue, and you answer before you send the set. Build strategy is reviewed with the Project Advisor in the working session before modeling, and with the lead as the approach is set. That sign-off is the **PA Approved** checkbox, checked before release to PE.
 
@@ -30,7 +30,8 @@ The card arrives in the Approvals app in Microsoft Teams. Navigate to the Teams 
 1. Keep the Transmittal Log current before the engineer submits.
 2. The card names the scope and revision, who requested it, and the review file. It includes the drawing-check results.
 3. The same request is posted, in short form, in the project's **General** channel. A project whose name contains the word CMG skips that post. The card still comes to you.
-4. If other approvers are named on the request, they get the card ahead of you, one at a time. Yours arrives only after they approve and says "Sign-off N of M". You, as the project's PM, are always last. A rejection earlier in the chain ends the request before it reaches you. When no PM is on record for the project, one card goes to everyone and the first answer counts.
+4. Each job's Project Advisor, taken from Epicor, gets the card ahead of you, one at a time. Yours arrives only after they approve and says "Sign-off N of M". You, as the project's PM, are always last. A rejection earlier in the chain ends the request before it reaches you. An advisor who is also the PM signs once, as the PM. When no advisor is on record for a job, the request says so. When no PM is on record for the project, one card goes to a fallback address.
+5. The person submitting can name **Reviewers**. They are mentioned on the Teams post and get no card.
 
 ## Open the file, then answer
 {: #how-to-respond-to-denial}
@@ -83,7 +84,7 @@ Stamps are available for marking a drawing package. They are formatted to fit th
 
 ## Notes
 
-- You answer last when other approvers are named. When no PM is on record, the first answer wins.
+- You answer last. The Project Advisor signs before you, and Reviewers get no card.
 - Comments on a rejection are the instruction the engineer revises from.
 - A CMG project still needs your answer. The General post and the Epicor update are skipped.
 - Avoid moving or renaming the review file in Windows Explorer. The card links to it.

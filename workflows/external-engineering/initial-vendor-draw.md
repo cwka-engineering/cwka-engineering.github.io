@@ -135,12 +135,11 @@ Round folders keep their own numbers, and each send and each upload day has one.
    - a Vendor return newer than any earlier send to the PM;
    - exactly one PDF on the latest upload day of the latest round;
    - the job's Submittal task in the engineering schedule;
-   - an **Assignee** on the row;
-   - at least one PM on the project in the tracker.
+   - an **Assignee** on the row.
 3. **If it is sent:**
    - The PDF from the latest upload day is used. An earlier upload day of the same round is left behind, and the comment names the file sent and the file left.
    - The cover, title sheet, and schedules are added in front, and the review file is saved in the job's `03_OUTGOING_Submittals` scope folder, in `00_Internal_Review`.
-   - A Teams approval goes to the project's PMs, the same card as an internal submittal. Approvers sign one at a time, and the project's PM is always last. See [Approvals Process](/tools/approvals-process.html).
+   - A Teams approval goes out, the same card as an internal submittal: the Project Advisor signs first, then the project's Epicor PM. The tracker's PMs are named as Reviewers. See [Approvals Process](/tools/approvals-process.html).
    - **PM Submittal Last Sent** is stamped, and the status becomes **Submitted to PM**.
    - The job's thread in EXT Engineering gets a "submittal sent" post.
 4. **If it is blocked:** a record comment on the row says nothing was sent and lists the reasons, and mentions the row's **Assignee**.

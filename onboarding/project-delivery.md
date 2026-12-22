@@ -255,7 +255,7 @@ sequenceDiagram
     
 *   Submit the [Submittal Approval Request form](https://airtable.com/app2X7JU998GzDUWj/pagn7ycolnWjLu5ra/form) in Releases & Requests. Attach the PDF, or a Box link that opens the PDF
     
-*   The form files the package in 00_Internal_Review and sends the approval cards: other named approvers first, the project's PM last. The cards are this drawing package. The PM's approval files it, before the PM sends the set.
+*   The form files the package in 00_Internal_Review and sends the approval cards: the Project Advisor first, the project's PM last. The cards are this drawing package. The PM's approval files it, before the PM sends the set.
     
 *   Build strategy was reviewed earlier, with the Project Advisor, in the working session before modeling. The sign-off is **PA Approved**, checked before release.
     

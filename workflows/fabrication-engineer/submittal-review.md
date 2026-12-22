@@ -13,7 +13,7 @@ mermaid: true
 
 How a shop-drawing package is filed, approved, sent to the client, and revised. The [Submittal Approval](/tools/approvals-process.html) page is the project manager's side of the same card.
 
-This page is the drawing-package review. After the form files the package, approval cards go out, once for that issue: other approvers named on the request sign first and the project's PM answers last, before the set goes to the client. Build strategy is reviewed earlier, with the Project Advisor, in the working session before modeling and with the lead as the approach is set. That sign-off is **PA Approved** on the [release checklist](/workflows/fe-to-pe-release.html#approval-prerequisites).
+This page is the drawing-package review. After the form files the package, approval cards go out, once for that issue: each job's Project Advisor signs first and the project's PM answers last, before the set goes to the client. Build strategy is reviewed earlier, with the Project Advisor, in the working session before modeling and with the lead as the approach is set. That sign-off is **PA Approved** on the [release checklist](/workflows/fe-to-pe-release.html#approval-prerequisites).
 
 > **Related**: [Submittal Approval](/tools/approvals-process.html) | [External Engineering](/workflows/external-engineering/) | [FE to PE Release](/workflows/fe-to-pe-release.html) | [Folder Structure](/reference/folder-structure.html) | [Material Transmittal Log](/workflows/fabrication-engineer/material-transmittal.html)
 
@@ -38,7 +38,7 @@ flowchart TD
   B -->|Failed| C["Teams message with the reason<br/>Nothing goes to the PM"]
   C --> A
   B -->|Package filed| D["00_Internal_Review<br/>scope_Rn_date.pdf"]
-  D --> E["Approval cards: other approvers first,<br/>the project's PM last"]
+  D --> E["Approval cards: Project Advisor first,<br/>the project's PM last"]
   E -->|Revisions requested| F["Revise the drawings<br/>Submit the form again"]
   F --> A
   E -->|Approved| G["File copied to 01_Outgoing<br/>Epicor Submitted or Resubmitted"]
@@ -61,7 +61,7 @@ Open the [Submittal Approval Request form](https://airtable.com/app2X7JU998GzDUW
 2. Attach the printed submittal PDF, or paste a Box link that opens that PDF. The form builds from that file. A link to a folder fails. The form does not search Box for a plot. Print the PDF from Rhino as a vector print with a text layer. The form reads each sheet's title block from that text, so a scanned or raster-only print can't be read.
 3. Type the revision. This is the client's revision. An internal reprint of the same issue stays at the same revision. Leave the revision blank for R0. From revision 1 on, the form also asks for a **Revision note** (two lines).
 
-The form has more fields, all optional. Choose **Grouped Submittal** and type the group code (for example `1162.GS.001`) when the package covers a group. Add **Approvers** to have other people sign before the PM. Other fields: **Project Image**, **BOM Exclusions** (hide manufactured, project-purchased, hardware, glass, or lighting parts from the G00 BOM), **Engineer initials** (blank takes initials from your name), **Title lines** 1 to 3, **Address** lines 1 to 3, **Architect**, **Production notes** (up to 10 lines), and **Sheet notes** (up to 16 lines). A value you type wins over the Projects table and Epicor, and the Projects table fills the architect, address, and T00 image when you leave them blank. The engineer initials and revision log still come from your title block.
+The form has more fields, all optional. Choose **Grouped Submittal** and type the group code (for example `1162.GS.001`) when the package covers a group. Add **Reviewers** to have other people mentioned on the request. They get no card; the approvers come from Epicor. Other fields: **Project Image**, **BOM Exclusions** (hide manufactured, project-purchased, hardware, glass, or lighting parts from the G00 BOM), **Engineer initials** (blank takes initials from your name), **Title lines** 1 to 3, **Address** lines 1 to 3, **Architect**, **Production notes** (up to 10 lines), and **Sheet notes** (up to 16 lines). A value you type wins over the Projects table and Epicor, and the Projects table fills the architect, address, and T00 image when you leave them blank. The engineer initials and revision log still come from your title block.
 
 The project folder under Awarded, and `03 Engineering / 03_OUTGOING_Submittals` inside it, have to already exist. If either is missing, the build fails and nothing goes to the PM.
 
@@ -92,7 +92,7 @@ Notes need no action: a font that was substituted, sketch pages left out of the 
 
 ### 3. Wait for the PM
 
-Extra approvers named on the request get the card first, one at a time, and each card says "Sign-off N of M". The project's PM is always last, and the PM's approval files the package. A rejection at any step ends the request. When no PM is on record, one card goes to everyone and the first answer decides. Reminders go out on working days, to whoever holds the card. The project's **General** channel gets a short notice that the request went out. A project whose name contains the word CMG does not get that notice. The card still goes to the PMs.
+Each job's Project Advisor, taken from Epicor, gets the card first, one at a time, and each card says "Sign-off N of M". The project's PM is always last, and the PM's approval files the package. A rejection at any step ends the request. When no PM is on record, one card goes to a fallback address. Reviewers are mentioned on the post and get no card. Reminders go out on working days, to whoever holds the card. The project's **General** channel gets a short notice that the request went out. A project whose name contains the word CMG does not get that notice. The card still goes to the PMs.
 
 Answer on the card. A reply in the job's General thread leaves the card waiting.
 

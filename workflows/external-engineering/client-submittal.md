@@ -23,7 +23,7 @@ You work from the job's Client Submittal row in the External Engineering Tracker
 | Who | What they do on this station |
 |---|---|
 | **Client Submittal owner** | Watches for the client's return, chooses how the client returned it, opens and marks up each Vendor round, ticks **Send to Vendor**, reviews the Vendor's revision, ticks **Send to PM**, and releases the job to Post Processing |
-| **Other approvers** (when named) | Sign the resubmittal's approval card before the PM, one at a time |
+| **Project Advisor** | Signs the resubmittal's approval card before the PM |
 | **Project Manager (PM)** | Signs the approval card last, sends the set to the client, records the client's answer in Epicor, and files the client's markups in the job's `02_Returned` folder |
 | **Vendor** | Reworks the drawings and returns them through the Box File Request |
 | **Client** | Reviews the submittal and returns it |
@@ -41,7 +41,7 @@ Once a job has left Package Prep, the Client Submittal owner takes over the Pack
 | Vendor working - Open inquiry | Client Submittal owner | The same, with **Open Vendor Inquiry** ticked |
 | Returned from vendor | Client Submittal owner | The Vendor's revision is newer than the send to the Vendor |
 | Submitted to PM | PM | A resubmittal is waiting on the approval chain |
-| PM revisions - Back for review | Client Submittal owner | The PM or another approver rejected the resubmittal |
+| PM revisions - Back for review | Client Submittal owner | The Project Advisor or the PM rejected the resubmittal |
 | Held for Issue | PM | An open issue with **Hold Job** ticked |
 | Released to post processing | Done | **File Complete Released To Post Processing** is ticked. The job is released on the drawing alone |
 
@@ -112,6 +112,7 @@ When the client approves the 2D drawings with no changes, the Client Submittal i
    - The newest PDF in `02_Returned` of the job's submittal folder (the client's markup) is copied to the root of the new Sent folder.
    - A comment on the row gives the folder link and names the PDF it took (the newest, when there are several). If it found none, the comment says so: add the client's markup to the folder by hand.
 2. **Client Submittal owner:** check the markup in the folder, then [send it to the Vendor](#send-to-vendor).
+3. **Client Submittal owner:** when the revision comes back and you have reviewed it, tick **Send to PM**. The client has already approved, so it goes as a [record copy](#record-copy).
 
 Opening the folder does not invite the Vendor or post to them. Nothing reaches the Vendor until **Send to Vendor**.
 
@@ -133,7 +134,7 @@ A return marked Revise for Record is a revision like any other. The reissued doc
 The tracker has no Revise for Record choice. Because Epicor shows Approved, the feed marks the row *approval received - needs triage*.
 
 1. **Client Submittal owner:** set **Last Returned By Client As** to *approved as noted*. The next Sent folder opens as for any [approved as noted](#approved-as-noted) return, with the Vendor's latest return and the client's markup.
-2. **Client Submittal owner:** [send it to the Vendor](#send-to-vendor), review the revision, and [send it to the PM](#send-to-pm) as usual. The approval request leaves Epicor at Approved, because the job is already further along.
+2. **Client Submittal owner:** [send it to the Vendor](#send-to-vendor), review the revision, and send it to the PM as a [record copy](#record-copy).
 
 ## How do I send revisions to the Vendor?
 {: #send-to-vendor}
@@ -200,6 +201,18 @@ Jobs whose earlier rounds were folders made by hand show no round until their ne
 ## How do I send a resubmittal to the PM?
 {: #send-to-pm}
 
+### Record copy after client approval
+{: #record-copy}
+
+Once the client has returned *approved* or *approved as noted*, **Send to PM** files the latest drawings for the PM and raises **no approval request**.
+
+- The PM is told in the job's thread. There is nothing for them to answer.
+- No Revision Note or Submittal task is needed, and the project needs a PM in the tracker.
+- The client revision does not step up, and the row does not go to *Submitted to PM* or *Out to client*.
+- Next, tick **File Complete Released To Post Processing** to [release the job](#release). A second tick of **Send to PM** is refused: there is nothing more to send.
+
+### A resubmittal for approval
+
 1. **Client Submittal owner:** before you tick, check that:
    - the row has an **Assignee** (the plot author);
    - a **Revision Note** is filled in, when the revision is 1 or more;
@@ -209,13 +222,13 @@ Jobs whose earlier rounds were folders made by hand show no round until their ne
    - A submittal approval request is made in Releases & Requests for the job's Submittal task, with the Revision Note and the client revision.
    - The cover, title sheet, and schedules are put in front of the Vendor's PDF, and the package is filed in `00_Internal_Review` in the job's submittal folder.
    - Epicor goes to Internal Review.
-   - The approval cards go out one at a time: other approvers named on the request first, the project's PM last. A rejection at any step ends the chain. Reminders go out on working days.
+   - The approval cards go out one at a time: the Project Advisor first, the project's PM last. The tracker's PMs are named as Reviewers. A rejection at any step ends the chain. Reminders go out on working days.
    - **PM Resubmittal Last Sent** is stamped, and the status becomes **Submitted to PM**.
 4. **PM approves:**
    - The package is copied to `01_Outgoing`, and Epicor goes to Resubmitted.
    - The tracker stamps **Client Submittal Last Sent**, steps the client revision up one, and the status becomes **Out to client**.
    - The PM sends the set to the client. Go back to [the client's return](#client-return).
-5. **PM (or another approver) rejects:**
+5. **Project Advisor or PM rejects:**
    - **PM Resubmittal Review Result** becomes *Revisions Requested*, with the comments on the row. The status becomes **PM revisions - Back for review**.
    - **Client Submittal owner:** open the next round, mark it up, and [send it to the Vendor](#send-to-vendor).
 
@@ -232,7 +245,7 @@ A refusal is a comment on the row, "Blocked — nothing was sent to the PM", wit
 | No Revision Note | Fill in **Revision Note** and tick again |
 | No Assignee | Set **Assignee** and tick again |
 | The job is not in the engineering schedule yet | Wait until its Submittal task is scheduled, then tick again |
-| The project has no PMs in the tracker | Add the project's PMs and tick again |
+| The project has no PMs in the tracker (record copy only) | Add the project's PMs and tick again |
 | Nothing new from the Vendor since the last send | Wait for the Vendor's revision, or open a round and send it to the Vendor |
 
 ## Epicor submittal statuses

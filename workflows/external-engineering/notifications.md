@@ -18,7 +18,7 @@ An External Engineering job produces messages in six places. Each place has its 
 
 | Where it lands | Who reads it |
 |---|---|
-| **Teams Approvals card** | The person the card is addressed to: the project's PMs (and any other approvers named on a submittal), or the station owner for a Vendor return |
+| **Teams Approvals card** | The person the card is addressed to: the Project Advisor and the project's PM for drawings, the project's PMs for a package, or the station owner for a Vendor return |
 | **The job's thread** in the project Team's **EXT Engineering** channel | The project Team, including the PMs. Outward events only: the package and drawings with the PM, the PM's answer, the client's return, the handoff, and pointers to issues |
 | **The issue's own post** in the project Team's **EXT Engineering** channel | The project Team. The people on the issue are mentioned |
 | **The Vendor's own Teams thread** for the job | The Vendor and the External Engineering team. PMs do not see it |
@@ -75,7 +75,8 @@ These events work the same on the Initial Vendor Draw row and on the Client Subm
 
 | Event | Where it lands | Who sees it | Mentioned | Firehose copy |
 |---|---|---|---|---|
-| **Send to PM** sends the drawings (first submittal or resubmittal) | Submittal Approval card, one approver at a time with the project's PM last. Record comment on the station row. "Submittal sent" or "resubmittal sent" post in the job's thread. Record comment on the Job Summary row. A Teams chat to the requester when the request goes out and when the front matter is built | The approvers (card); the PMs (thread); the team (comments, chat) | No one. The card goes straight to each approver | Yes |
+| **Send to PM** sends the drawings (first submittal or resubmittal) | Submittal Approval card, the Project Advisor first and the project's PM last; the tracker's PMs are mentioned as Reviewers. Record comment on the station row. "Submittal sent" or "resubmittal sent" post in the job's thread. Record comment on the Job Summary row. A Teams chat to the requester when the request goes out and when the front matter is built | The approvers (card); the PMs (thread); the team (comments, chat) | No one. The card goes straight to each approver | Yes |
+| **Send to PM** after the client has approved (record copy) | No approval card. A notice in the job's thread and a record comment on the row | The PMs (thread); the team (comment) | No one | No |
 | The card waits | Reminders on working days to whoever holds the card. After three working days the requester is told it is still open, then weekly | The approver; the requester | No one | No |
 | **Send to PM** is blocked | Record comment on the station row: "Blocked — nothing was sent to the PM", with the reasons | The team | The row's **Assignee** | No |
 | The PM answers the drawings card | **PM Review Result** (or **PM Resubmittal Review Result**) and a record comment on the station row. "Submittal approved" (on its way to the client) or "revisions requested" post in the job's thread, with the PM's comments. Record comment on the Job Summary row. A Teams chat to the requester | The team; the PMs (thread) | No one | Yes |
@@ -91,7 +92,7 @@ The card itself, the reminders, and what approval files are described on [Submit
 | Other Epicor client status changes | Record comment on the Job Summary row | The team | No one | No |
 | **File Complete Released To Post Processing** is ticked | Nothing is sent. The Client Submittal owner tells the Post Processing row's **Assignee** in chat | The Assignee, from the Client Submittal owner | | No |
 | The Vendor's upload holds the 3D model (at any station) | Record comment on the Post Processing row: "3D received". **3D Received** and **Vendor Last Return** are set. One receipt in the Vendor's thread. No review card and no Send to PM | The team (comment); the Vendor (receipt) | The row's **Assignee** | No |
-| **Send to Vendor** is ticked on the Post Processing row | The "Field dimensions" message in the Vendor's Teams thread, asking them to adjust the 3D model. A Box invitation for that one folder. Record comment on the Post Processing row. **Vendor Last Released** is set | The Vendor (thread, Box); the team (comment) | No one | Yes |
+| **Send to Vendor** is ticked on the Post Processing row | With no round open, the first tick only opens the round folder (record comment): add the field dimensions and tick again. That sends the "Field dimensions" message in the Vendor's Teams thread, asking them to adjust the 3D model. A Box invitation for that one folder. Record comment on the Post Processing row. **Vendor Last Released** is set | The Vendor (thread, Box); the team (comment) | No one | Yes |
 | The Vendor returns the adjusted model | Record comment on the Post Processing row: "Field dimension adjustment returned". **Vendor Last Return** is set. One receipt in the Vendor's thread. No review card and no Send to PM. The OS team reviews it and ticks **FD Adjustment Reviewed** | The team (comment); the Vendor (receipt) | The row's **Assignee** | No |
 | Epicor shows the job released, and the tracker ticks **Released To PE** | "Post-submittal: handed off" post in the job's thread. Record comment on the Job Summary row | The PMs (thread); the team (comment) | No one | No |
 

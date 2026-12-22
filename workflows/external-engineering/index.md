@@ -63,7 +63,7 @@ The PM still sends the set to the client, records the client's answer in Epicor,
 
 ## Where the work reaches core FE
 
-Vendors do not work in Rhino. They return Autodesk Inventor files and flattened PDFs. When the client submittal is complete, and the Vendor has delivered the 3D model and field dimensions it still owed after approval, the job goes to **Post Processing**:
+Vendors do not work in Rhino. They return Autodesk Inventor files and flattened PDFs. When the client approves the drawings, the job is released to **Post Processing**. It waits there for the Vendor's 3D model and the field-dimension adjustment, and then:
 
 1. The Managing FE assigns the job's post-submittal work on the engineering schedule, by capacity, so the engineer varies from job to job.
 2. That engineer does the usual post-submittal work, plus the Vendor-specific step: translating the Vendor's returned files into a conformant Rhino model in the job's `01_FE_Models` folder.

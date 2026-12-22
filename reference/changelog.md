@@ -14,6 +14,9 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-21 – 2026-12-27
 
+- **[Submittal Approval](/tools/approvals-process.html) / [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html)** — Approvers now come from Epicor: each job's Project Advisor, then the PM. People named on the request are **Reviewers**, who are mentioned and get no card.
+- **[Client Submittal](/workflows/external-engineering/client-submittal.html#record-copy)** — After the client approves, **Send to PM** sends a record copy and raises no approval.
+- **[External Engineering](/workflows/external-engineering/)** — A field-dimension send takes two ticks when no round is open; release to Post Processing is on the approved drawings alone.
 - **[FE to PE Release](/workflows/fe-to-pe-release.html) / [FE to PE Releases](/tools/releases-and-requests/fe-to-pe-releases.html)** — The form no longer asks whether to release the job in Epicor; the flow releases it when the check passes and the other gates are clear. PA and client approval are no longer check errors.
 - **[FE Release Diagnostic](/tools/diagnostic.html)** — **Summarize Results** is now **Action Plan**, the checker's own list, with no AI summary.
 - **[Part Requests](/tools/releases-and-requests/part-requests/engineer-guide.html)** — McMaster lookups keep your description and correct only the parts that disagree.
