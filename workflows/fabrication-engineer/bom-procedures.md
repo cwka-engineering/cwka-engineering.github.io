@@ -66,11 +66,15 @@ Submit a request via the [Part Requests workflow](/tools/releases-and-requests/p
 3. Set the **quantity** from your takeoff.
 4. Set **Rel Opr.** to the operation where the material is actually used. See [Choosing the Related Operation](#how-to-choose-related-operation).
 5. Verify **Fixed QTY** is checked (except CMG jobs). See [Production Quantity & Fixed Qty](/tools/epicor/production-quantity.html).
-6. Append job-specific comments to the part description as needed.
+6. Add any purchasing or job-specific note to the **end of the line's description**, such as a required board length or width. Keep the part description itself. See [Purchasing notes](#purchasing-notes).
 7. Check **Loose Hardware** on anything that ships loose and is used to assemble on site, such as anchors, bolts and washers. Those parts are boxed by job for Shipping. Leave it unchecked on hardware installed in the shop.
 8. **Inform the PM** when BOM'ing new materials so they can update the TRA.
 
 > **INV-class materials (SG, SS, SL, IM):** Do **not** check Ready to Purchase or Purchase Direct on the manufacturing job for these classes. They are purchased through the project's [Inventory Job](/tools/epicor/inventory-jobs.html). A BPM will block Purchase Direct if you try.
+
+> **Purchasing notes go in the description.**
+> {: #purchasing-notes }
+> Don't use the purchasing **Comments** field. An ERP automation blocks it, to keep certain material classes (most notably `GM.SL` solid lumber) from being bought directly off a regular job BOM. The PM rolls those up onto the project's [Inventory Job](/tools/epicor/inventory-jobs.html) and buys them there.
 
 ## Choosing the Related Operation
 {: #how-to-choose-related-operation}

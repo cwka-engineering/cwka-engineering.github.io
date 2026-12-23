@@ -50,7 +50,7 @@ WC nomenclature is sometimes deliberately repurposed to solve other material- or
 2. **Create the part in Epicor before labeling anything in your model.** Part format: `Project.WC.00000` (five trailing digits).
 3. Set the **UOM**:
    - **EA** — When the part has a defined length (e.g., 2" x 2" x 8' trim — BOM'ing 12 EA means you need 96 LF)
-   - **LF** — When the part has a range of lengths (e.g., a 4" x 6" crown profile). You must add the range of lengths to the BOM comments.
+   - **LF** — When the part has a range of lengths (e.g., a 4" x 6" crown profile). You must add the range of lengths to the end of the BOM line's description.
 
 **Epicor gotcha:** The UOM defaults to Counted Units (EA only). To select LF, click the dropdown and **switch to the Length Category**.
 
@@ -87,11 +87,8 @@ If uncertain, check with production. Knives take approximately **one week** to f
 1. BOM the WC part to the primary job in Job Entry.
 2. Verify the quantity.
 3. Determine realistic solid lumber order lengths (contact Purchasing).
-4. Add length comments to the BOM material:
-   - **Check** Purchase Direct → this un-grays the comments section
-   - **Add** the length range to comments
-   - **Uncheck** Purchase Direct
-   - **Check** Make Direct
+4. Add the length range to the end of the BOM line's description. Don't use the purchasing **Comments** field; see [Purchasing notes](/workflows/fabrication-engineer/bom-procedures.html#purchasing-notes).
+5. **Check** Make Direct.
 
 **Make Direct** allows an internal job to be created. **Purchase Direct should never remain checked** for WC parts.
 
