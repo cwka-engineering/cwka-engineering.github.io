@@ -12,6 +12,10 @@ ingest/transcripts/*.docx
 ingest/archive/**/*.txt
 ingest/archive/**/*.docx
 
+# Review drop folder: raw documents stay local (public repo)
+ingest/docs/*
+!ingest/docs/README.md
+
 # Generated corpus files (rebuilt by CI)
 scripts/corpus.json
 scripts/corpus_prompt.txt
