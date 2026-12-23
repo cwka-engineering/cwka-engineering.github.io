@@ -18,7 +18,7 @@ Task-oriented index for workflow procedures. Each link goes directly to the rele
 |---|------|------|
 | B10 | Find my job assignment in Epicor | [Getting Started](/workflows/fabrication-engineer/getting-started.html#how-to-find-assignments) |
 | B11 | Verify my scope in the working set | [Getting Started](/workflows/fabrication-engineer/getting-started.html#how-to-verify-scope) |
-| B12 | Set up a new project folder on Box | [Getting Started](/workflows/fabrication-engineer/getting-started.html#how-to-set-up-project-folder) |
+| B12 | Find out who creates a project folder on Box | [Getting Started](/workflows/fabrication-engineer/getting-started.html#how-to-set-up-project-folder) |
 | B13 | Set up a new FE job folder | [Getting Started](/workflows/fabrication-engineer/getting-started.html#how-to-set-up-job-folder) |
 | B14 | Create a new Rhino file from the template | [Getting Started](/workflows/fabrication-engineer/getting-started.html#how-to-create-rhino-file) |
 | B15 | Switch between CWK and Digifab sites in Epicor | [Multi-Site Operations](/tools/epicor/multi-site-operations.html#how-to-switch-sites) |

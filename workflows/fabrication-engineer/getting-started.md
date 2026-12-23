@@ -101,10 +101,10 @@ The goal is one engineer from submittal through post-submittal, but scopes do mo
 3. Tell them what is only in your head: open questions, decisions made with the PA or PM, and what you were about to do next.
 4. Stay available for questions once they get into it.
 
-## How do I set up a new project folder on Box?
+## Who creates the project folder on Box?
 {: #how-to-set-up-project-folder}
 
-Navigate to `Box/Awarded/`. Copy the template project folder. Rename with 4-digit code + description. Populate department subfolders. See [Folder Structure](/reference/folder-structure.html) for the full hierarchy.
+Not the engineer. At project kickoff, the IT/ERP Administrator creates the project folder under `Box/Awarded/`, along with the project's Teams team and channels. It should already exist when you are assigned; if it doesn't, ask the IT/ERP Administrator. You only create your own [job folder](#how-to-set-up-job-folder). See [Folder Structure](/reference/folder-structure.html) for the full hierarchy.
 
 ## How do I set up a new FE job folder?
 {: #how-to-set-up-job-folder}
