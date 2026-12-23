@@ -81,6 +81,11 @@ Epicor does not track the number of individual pieces within a kit — only the 
 - Submitting time for both sites in one batch → entries fail for the wrong site
 - Looking for a newly created GM part at NY before its request thread says it is active in both companies → part not found
 
+### Leaving every material on operation 20
+{: #all-material-on-op-20}
+
+It makes material for later operations look due early, which can cause needless expediting or vendor changes. See [Choosing the Related Operation](/workflows/fabrication-engineer/bom-procedures.html#how-to-choose-related-operation).
+
 ### Changing the quantity on an ordered BOM line
 {: #changing-an-ordered-line}
 

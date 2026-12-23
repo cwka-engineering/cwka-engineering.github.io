@@ -64,7 +64,7 @@ Submit a request via the [Part Requests workflow](/tools/releases-and-requests/p
 1. Open **Job Entry** in Epicor → select your job → **BOM tab**.
 2. Add the material from Parts master.
 3. Set the **quantity** from your takeoff.
-4. Assign the correct **Rel Opr.** (Related Operation).
+4. Set **Rel Opr.** to the operation where the material is actually used. See [Choosing the Related Operation](#how-to-choose-related-operation).
 5. Verify **Fixed QTY** is checked (except CMG jobs). See [Production Quantity & Fixed Qty](/tools/epicor/production-quantity.html).
 6. Append job-specific comments to the part description as needed.
 7. Check **Loose Hardware** on anything that ships loose and is used to assemble on site, such as anchors, bolts and washers. Those parts are boxed by job for Shipping. Leave it unchecked on hardware installed in the shop.
@@ -72,7 +72,27 @@ Submit a request via the [Part Requests workflow](/tools/releases-and-requests/p
 
 > **INV-class materials (SG, SS, SL, IM):** Do **not** check Ready to Purchase or Purchase Direct on the manufacturing job for these classes. They are purchased through the project's [Inventory Job](/tools/epicor/inventory-jobs.html). A BPM will block Purchase Direct if you try.
 
-## BOM Quantities, Process Waste & Overage
+## Choosing the Related Operation
+{: #how-to-choose-related-operation}
+
+**Rel Opr.** is the production operation where the material on that row is issued. It drives two things:
+
+- **Consumption.** When the production team marks an operation complete to move to the next one, all material BOM'd to that operation is consumed and is no longer available to later operations.
+- **Purchasing need-by dates.** Each operation is scheduled on its own, generally tip to tail, so need-by dates stagger. Material left on an early operation looks due sooner than it is, and Purchasing may pay to expedite or switch vendors for nothing.
+
+**Operation 10 is never right for material.** Every production job uses **PERR** (Production Engineering) as operation 10, so anything on it would be consumed before the shop starts.
+
+**Operation 20 is the safest default, not automatically the right answer.** Make a good-faith effort to set the operation where each material is needed. Examples, not a complete list:
+
+| Material | Typical operation |
+|---|---|
+| Sheet goods | 3-axis, 5-axis or beam saw |
+| Raw metal | Metals general, laser, bending or welding |
+| Hardware | Assembly, or inspection for loose hardware |
+| Solid wood | Bench or shaper |
+
+**Check the job's own operations list.** Beyond 10 = PERR, sequence numbers are not standard: operation 20 on one job can be a different operation on another.
+
 
 BOM the **minimum amount of material actually required** to execute the build strategy — not the net finished-part volume, and not an inflated quantity that includes a buffer for quality risk or attic stock. See [Overage, Extras & Process Waste](/workflows/fabrication-engineer/overage-and-extras.html) for full guidance and examples.
 
