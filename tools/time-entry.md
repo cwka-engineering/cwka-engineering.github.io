@@ -24,6 +24,7 @@ Every line must show **Submitted**, not only **Entered**. Entered lines never re
 - **PTO / sick days**: Enter your time before you leave. Do not assume you'll catch up Monday.
 - **Engineering Consultants**: Consultants do not use Paylocity, where employees request PTO. Tell the department the dates you cannot work on the [Blackout Date notification form](https://airtable.com/app6Vg6lB7KeTGE7S/pagXwNJfgUEtWENrF/form). Those dates show on the time-off calendar and in the engineering schedule.
 - **Weekend work**: Any time worked over the weekend must be entered before the start of work **Monday (9am EST)**.
+- **Month end**: When a month ends mid-week, enter that month's time by the **1st** of the next month, without waiting for Friday.
 
 > The previous Monday 12pm EST deadline has been retired. Friday EOD is the new standard.
 
