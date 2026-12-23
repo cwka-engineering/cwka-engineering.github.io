@@ -22,7 +22,7 @@
       "id": "/onboarding/fe-onboarding-plan.html",
       "title": "FE Onboarding Plan",
       "section": "Home",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "/onboarding/how-we-work.html",
@@ -166,13 +166,13 @@
       "id": "/reference/construction-standards/",
       "title": "Construction Standards",
       "section": "Standards",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "/reference/folder-structure.html",
       "title": "Folder Structure & File Management",
       "section": "Home",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "/reference/glossary.html",
@@ -184,7 +184,7 @@
       "id": "/reference/",
       "title": "Reference",
       "section": "Home",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "/reference/industry-references.html",
@@ -202,7 +202,7 @@
       "id": "/reference/reference-tables/cnc-drill-sizes.html",
       "title": "CNC Drill Sizes by Site",
       "section": "Home",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "/reference/reference-tables/file-naming-conventions.html",
@@ -238,7 +238,13 @@
       "id": "/reference/reference-tables/sheet-sizes.html",
       "title": "Actual Sheet Sizes",
       "section": "Home",
-      "degree": 4
+      "degree": 5
+    },
+    {
+      "id": "/reference/shop-capabilities.html",
+      "title": "Shop Capabilities",
+      "section": "Home",
+      "degree": 8
     },
     {
       "id": "/reference/training-videos.html",
@@ -274,7 +280,7 @@
       "id": "/standards/layer-organization/modeling-techniques.html",
       "title": "Modeling Techniques",
       "section": "Standards",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "/standards/layer-organization/standard-layers.html",
@@ -664,7 +670,7 @@
       "id": "/workflows/fe-to-pe-release.html",
       "title": "FE to PE Release Procedure",
       "section": "Workflows",
-      "degree": 38
+      "degree": 39
     },
     {
       "id": "/workflows/production-engineer/deliverables.html",
@@ -918,6 +924,10 @@
     },
     {
       "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/reference/shop-capabilities.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
       "target": "/reference/training-videos.html"
     },
     {
@@ -1150,6 +1160,10 @@
     },
     {
       "source": "/reference/",
+      "target": "/reference/shop-capabilities.html"
+    },
+    {
+      "source": "/reference/",
       "target": "/reference/training-videos.html"
     },
     {
@@ -1317,6 +1331,10 @@
       "target": "/reference/industry-references.html"
     },
     {
+      "source": "/reference/construction-standards/",
+      "target": "/reference/shop-capabilities.html"
+    },
+    {
       "source": "/reference/construction-standards/casework/",
       "target": "/reference/construction-standards/casework/base-cabinets.html"
     },
@@ -1459,6 +1477,10 @@
     {
       "source": "/reference/folder-structure.html",
       "target": "/reference/reference-tables/file-naming-conventions.html"
+    },
+    {
+      "source": "/reference/folder-structure.html",
+      "target": "/reference/shop-capabilities.html"
     },
     {
       "source": "/reference/folder-structure.html",
@@ -1658,6 +1680,10 @@
     },
     {
       "source": "/reference/reference-tables/cnc-drill-sizes.html",
+      "target": "/reference/shop-capabilities.html"
+    },
+    {
+      "source": "/reference/reference-tables/cnc-drill-sizes.html",
       "target": "/workflows/fe-to-pe-release.html"
     },
     {
@@ -1734,11 +1760,23 @@
     },
     {
       "source": "/reference/reference-tables/sheet-sizes.html",
+      "target": "/reference/shop-capabilities.html"
+    },
+    {
+      "source": "/reference/reference-tables/sheet-sizes.html",
       "target": "/standards/layer-organization/material-modeling.html"
     },
     {
       "source": "/reference/reference-tables/sheet-sizes.html",
       "target": "/workflows/fabrication-engineer/takeoffs.html"
+    },
+    {
+      "source": "/reference/shop-capabilities.html",
+      "target": "/standards/layer-organization/modeling-techniques.html"
+    },
+    {
+      "source": "/reference/shop-capabilities.html",
+      "target": "/workflows/fe-to-pe-release.html"
     },
     {
       "source": "/standards/",
