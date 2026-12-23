@@ -132,7 +132,7 @@ Used for time not billable to a specific project.
 - **005** Holidays DO NOT USE
 - **006** PTO DO NOT USE
 - **008** Break Time (15 min breaks only, DO NOT INCLUDE LUNCH)
-- **009** ENG Assistant, (for support role duties - printing travelers, entering part names, etc)
+- **009** ENG Assistant (support duties; mainly PE printing travelers for the production team)
 - **012** ENG Dept Improvement (for assigned development of departmental assets)
 - **015** Machine Maintenance (fixing computer problems >15 min)
 - **017** ENG Administration (for true departmental administrative work — post-mortems, operational oversight, departmental coordination)
@@ -302,7 +302,7 @@ True departmental administrative work: post-mortem coordination, managing engine
 For use by the PA while performing review or advisory duties: PA scope review calls, PA job reviews with the assigned engineer, and advisory participation in handoff or troubleshooting meetings. Reserved for staff acting in the PA role. The engineer on the receiving end of a PA call logs to SCOPEMTG on the E-job (June 1, 2026+ projects) — not to 020.
 
 **Eng Assistant (009)**
-Support role duties: Epicor part creation, job creation, job scheduling, traveler printing, and part name entry.
+Support duties, mainly PE printing travelers for the production team. It also covers Epicor part creation, job creation, job scheduling and part name entry done as support work.
 
 **Sales Engineering (001)**
 Engineering work performed for projects not yet under contract. Use when assigned to pre-contract scope development.
