@@ -154,6 +154,7 @@ Check the wiki first, including [Common Mistakes](/reference/common-mistakes.htm
 2. **The Project Advisor** for build strategy
 3. **Engineering General** in Teams for "has anyone hit this before?"
 4. **A system owner** from the contacts below
+5. **Your Managing FE** for priorities and unresolved process questions. They can take it further if needed.
 
 If something blocks you for **more than an hour**, call. Don't wait for someone to see a message.
 
