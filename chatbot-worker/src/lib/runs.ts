@@ -2,7 +2,7 @@
 // No relative imports and no I/O, so `node --test test/` can import this file directly.
 //
 // Airtable side: base "Releases & Requests", table "Rhino Diagnostic Tool". See
-// power-automate-flows/plans/diagnostic-run-tracking.md for the schema and the decisions behind it.
+// power-automate-flows/docs/plans/diagnostic-run-tracking.md for the schema and the decisions behind it.
 
 export const SCHEMA_VERSION = 1;
 
