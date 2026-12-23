@@ -27,7 +27,8 @@ Always refresh after switching. Failure to refresh can show stale data from the 
 
 ### Dashboard Cards
 - Cards labeled **CW** or **DF** are site-specific — they only open when logged into the corresponding site.
-- Cards **without** a site designation work from either site.
+- Cards labeled **Global** open only when logged into **CWK**.
+- Cards **without** a label work from either site.
 
 ### Submittal Dashboard
 Must launch from the **CW site** but includes assignments from **both** sites.

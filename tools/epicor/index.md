@@ -40,7 +40,8 @@ Epicor operates with multiple sites (CWK and Digifab Shop). [^transcript-epicor-
 - **Site Selection**: Click your user icon in the bottom left → Company → Select site (CWK or Digifab Shop)
 - **Important**: After switching sites, **refresh the page** to ensure cards display correctly
 - **Site-Specific Cards**: Cards labeled with (CW) or (DF) only work in their corresponding site
-- **Global Cards**: Cards without site labels work from either site but display site-specific data
+- **Global Cards**: Cards labeled Global open only when you are logged into CWK
+- **Unlabeled Cards**: Cards with no label work from either site but display site-specific data
 
 ## Topic Index
 
