@@ -32,6 +32,8 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 - **[Drawing Scope](/workflows/fabrication-engineer/drawing-scope.html)** — First content: who the drawings are for, how much to show, and inside dimensions.
 - **[FE Getting Started](/workflows/fabrication-engineer/getting-started.html)** — Handling field dimensions and handing a scope to another engineer.
 - **[Onboarding Quick Start](/onboarding/quick-start.html#help-ladder)** — Who to ask, and when to call.
+- **[Time Entry](/tools/time-entry.html)** — 009 ENG Assistant is mainly PE printing travelers for the production team.
+- **[External Engineering Troubleshooting](/workflows/external-engineering/troubleshooting.html)** — A job in the schedule with no Submittal task needs its first operation named Submittal in Epicor; waiting will not clear it.
 - **Smaller additions** — Schedule dates, print self-check, folder structure, layout names, common mistakes, modeling habits, sheet-count estimating and free Rhino courses.
 - **[Time Entry](/tools/time-entry.html)** — Who the weekly check skips is now set by the Skip Time QC box on the Roles table.
 - **[Lead Engineer Responsibilities](/onboarding/lead-engineer.html)** — Corrected the PA time code to 020 Project Advisor.
