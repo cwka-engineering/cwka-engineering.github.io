@@ -18,6 +18,8 @@ This document covers time entry procedures using both Epicor and Toggl for Engin
 
 All time for the week must be fully entered in Epicor by **EOD Friday (6pm EST)**. A department reminder is sent at 6pm EST each Friday.
 
+Every line must show **Submitted**, not only **Entered**. Entered lines never reach approval. After entering or pasting time, check the status column, select any line that is still Entered, and click **Submit**.
+
 - **Best practice**: Enter time at EOD every day — don't let it accumulate.
 - **PTO / sick days**: Enter your time before you leave. Do not assume you'll catch up Monday.
 - **Engineering Consultants**: Consultants do not use Paylocity, where employees request PTO. Tell the department the dates you cannot work on the [Blackout Date notification form](https://airtable.com/app6Vg6lB7KeTGE7S/pagXwNJfgUEtWENrF/form). Those dates show on the time-off calendar and in the engineering schedule.
@@ -77,7 +79,46 @@ Office MES → **Start Production** (manufacturing jobs) or **Start Indirect** (
 ## How do I record rework time?
 {: #how-to-record-rework}
 
-Office MES → **Start Rework** (same job pool as production, flagged differently in backend). In Time and Expense Entry, check the Rework box and select Machine Error, providing a quick description.
+Office MES → **Start Rework** (same job pool as production, flagged differently in backend). In Time and Expense Entry, check the Rework box, pick the reason that matches the cause, and add a short description.
+
+For FE work the usual reason is **drawing error**: an engineering mistake that means a part is recut or the model and files are redone. The other causes are tracked separately, such as a client design change after approval, an assembly error, a material quality problem, or a machine or finishing error.
+
+A client change made under a change order is normally not rework. Ask your manager if you are not sure.
+
+## How do I enter time from a spreadsheet?
+{: #how-to-paste-time}
+
+If you keep your own log, you can paste it into Time and Expense Entry. Start from the [Excel template for pasted time entry](/onboarding/quick-start.html#epicor-access-and-resources) and save your own copy; do not edit the shared one.
+
+**Set up once, in each company (CWK and DFW):**
+
+1. In Time and Expense Entry, open the three-dot menu and personalize the grid columns so their order matches the spreadsheet. Keep the blank column that lines up with Epicor's checkbox column, or the paste shifts.
+2. Click **Save Layout**.
+3. In your copy of the spreadsheet, use the tab for that site and set your own resource group (fabrication engineering) and resource ID. Your employee ID is different at each site.
+
+**Fill in each row:**
+
+| Field | What to enter |
+|---|---|
+| Status | Leave as submitted |
+| Labor type | Production or Indirect |
+| Job | Required on production rows (E-job or `####.ENG` bucket) |
+| Indirect code | Required on indirect rows |
+| Operation | Required on production rows |
+| Note | Required on indirect and bucket rows. See [Labor note requirements](#labor-note-requirements) |
+| Rework | Change to true and give a reason only when it is rework |
+| Clock in / out | 24-hour decimal hours, so 2:45 PM is 14.75 |
+
+**Paste:** copy your rows, then in the Time and Expense Entry detail grid choose **Paste New**. Paste New adds rows. **Paste Update** overwrites entries that already match, so use it only to correct rows.
+
+**Paste at the right site.** Direct time goes in the company that owns the job. Indirect time can go in either.
+
+**If an error appears:**
+
+- An error that asks you to continue or abort names a bad row, such as a missing operation, a wrong job, or a production row with an indirect code. The rows before it are already in. Refresh, fix the row, and paste only from that row down.
+- A message with only **OK**, such as "Row is modified by another user", usually still imports. Check the rows afterwards.
+
+Then check the daily totals and confirm every line shows **Submitted**.
 
 ## Time Codes
 

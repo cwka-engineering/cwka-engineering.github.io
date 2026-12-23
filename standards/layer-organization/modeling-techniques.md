@@ -77,5 +77,17 @@ When modeling pockets, notches, or slot geometry intended for CNC routing — wa
 
 Square-cornered clearance ensures the geometry machines correctly across both shops for router bits 0.5" diameter and smaller, regardless of tooling or programming approach. Modeled radii create shop-specific geometry that may collide with toolpath constraints at one site.
 
+## Modeling habits
+{: #modeling-habits}
+
+- `MergeAllCoplanarFaces` removes stray face edges that would print on drawings.
+- Run cutting solids slightly past the face they cut, to avoid Boolean failures.
+- `Zoom Selected` recentres the orbit on what you are working on.
+- Keep **End** and **Mid** object snaps on; turn Center and Intersection on as needed.
+- `UntrimHoles` closes a hole, `MoveFace` resizes a solid, `ReplaceBlock` swaps hardware.
+- Block repeated parts.
+- Align the gumball to the object when working on skewed geometry.
+- Give new layers a distinct colour; many toolkit layers arrive black or grey.
+
 ## Next Steps
 - Learn about [Manufactured Parts](/standards/layer-organization/manufactured-parts.html)

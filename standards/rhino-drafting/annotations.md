@@ -38,6 +38,11 @@ Select the annotation and change its style in Properties. Four standard styles a
   - Maintain a gap between dimension line and geometry (prevents merging and improves readability).
   - Place dimensions off the drawing geometry to avoid clutter.
 
+## Panels sent long
+{: #panels-sent-long}
+
+One way to show a panel that ships long for scribing on site: model it to the finished edge, draw the extra length as a hidden line in paper space, and add a leader note.
+
 ## Material Tags
 
 - **Use the Leader command** for material tags and other annotations.

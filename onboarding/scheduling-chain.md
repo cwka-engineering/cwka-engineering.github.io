@@ -40,6 +40,16 @@ Each job inherits its Required By date from the Sales Order release.
 ### Operation Start Dates
 Epicor back-calculates operation start dates from the Required By date, accounting for operation sequence, estimated hours, and resource availability. The **PE start date** is one of these calculated dates.
 
+## Dates you will see
+{: #schedule-dates}
+
+| Date | What it means |
+|---|---|
+| **Submittal target** | Set by the PM. It is the date given to the client, with no buffer built in |
+| **PE start** | The date your FE release is due to PE |
+| **Due date** | The planned ship date. It can be earlier than Required By when the shop has capacity |
+| **Required By** | The date needed on site, from the Sales Order release |
+
 ## Late Release Impact
 
 When an FE releases a job **after** the scheduled PE start date:

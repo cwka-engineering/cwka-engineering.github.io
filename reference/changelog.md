@@ -14,6 +14,12 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-21 – 2026-12-27
 
+- **[Time Entry](/tools/time-entry.html#how-to-paste-time)** — How to paste time from a spreadsheet, the Submitted status, and corrected rework reasons.
+- **[BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html#how-to-paste-bom)** — Pasting a BOM, Loose Hardware, FSC and fire requirements, and changes after ordering.
+- **[Drawing Scope](/workflows/fabrication-engineer/drawing-scope.html)** — First content: who the drawings are for, how much to show, and inside dimensions.
+- **[FE Getting Started](/workflows/fabrication-engineer/getting-started.html)** — Handling field dimensions and handing a scope to another engineer.
+- **[Onboarding Quick Start](/onboarding/quick-start.html#help-ladder)** — Who to ask, and when to call.
+- **Smaller additions** — Schedule dates, print self-check, folder structure, layout names, common mistakes, modeling habits, sheet-count estimating and free Rhino courses.
 - **[Time Entry](/tools/time-entry.html)** — Who the weekly check skips is now set by the Skip Time QC box on the Roles table.
 - **[Lead Engineer Responsibilities](/onboarding/lead-engineer.html)** — Corrected the PA time code to 020 Project Advisor.
 - **[Weekly Time Approval](/tools/time-entry/weekly-approval.html)** — Names where approvers check time off: the private PTO channel or the Time Off view.

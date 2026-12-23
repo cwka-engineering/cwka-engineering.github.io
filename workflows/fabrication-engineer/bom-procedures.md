@@ -67,7 +67,8 @@ Submit a request via the [Part Requests workflow](/tools/releases-and-requests/p
 4. Assign the correct **Rel Opr.** (Related Operation).
 5. Verify **Fixed QTY** is checked (except CMG jobs). See [Production Quantity & Fixed Qty](/tools/epicor/production-quantity.html).
 6. Append job-specific comments to the part description as needed.
-7. **Inform the PM** when BOM'ing new materials so they can update the TRA.
+7. Check **Loose Hardware** on anything that ships loose and is used to assemble on site, such as anchors, bolts and washers. Those parts are boxed by job for Shipping. Leave it unchecked on hardware installed in the shop.
+8. **Inform the PM** when BOM'ing new materials so they can update the TRA.
 
 > **INV-class materials (SG, SS, SL, IM):** Do **not** check Ready to Purchase or Purchase Direct on the manufacturing job for these classes. They are purchased through the project's [Inventory Job](/tools/epicor/inventory-jobs.html). A BPM will block Purchase Direct if you try.
 
@@ -93,6 +94,7 @@ Cross-check your BOM against the Rhino model before release:
 
 - **Every material tag in the Rhino model** must appear on the Epicor BOM
 - **Every BOM line** must tie to a valid Epicor Parts master entry
+- Each material meets any **FSC, fire-rating or moisture-resistance** requirement on the material schedule. These usually need a different part number (for example an FSC or fire-rated sheet, or moisture-resistant MDF)
 - Each material must be assigned to the correct **Rel Opr.**
 - Takeoff quantities follow company standards
 - No bulk overage beyond takeoff amounts
@@ -102,8 +104,23 @@ Cross-check your BOM against the Rhino model before release:
 
 Use the Modeling Toolkit → Takeoffs → **Export**. This generates an Excel file formatted for direct paste into Epicor BOM.
 
+### Pasting a BOM into Epicor
+{: #how-to-paste-bom}
+
+1. Open the **production** job (no `E` prefix) and go to its materials. If Epicor offers to create a new job, the job number was mistyped; answer no.
+2. Personalize the grid so the column order matches your spreadsheet, and save the layout. Do this once in each company.
+3. **Material sequence** numbers go in tens (10, 20, 30). Don't reuse a number that is already on the job.
+4. **Delete the pasted descriptions** before pasting, so the spreadsheet doesn't overwrite the Epicor part description.
+5. Choose **Paste New** to add lines. **Paste Update** overwrites the lines with matching sequence numbers.
+6. Check every line: part, description, quantity and unit of measure.
+7. Click **Save**. Unsaved lines are lost when the window closes.
+
 ## Post-Release BOM Changes
 {: #how-to-handle-post-release-changes}
+
+**Once a line is Ready to Purchase or purchased, don't change its quantity**, even though Epicor allows it. Add a new line with the same part number for the extra amount.
+
+**If a part moves to a manufactured-part job after it was ordered**, set the quantity on the original job to 0 and add the part to the new job. Don't delete the original line. The [Release Diagnostic](/tools/diagnostic.html) will report the line as in the BOM but not in the model, which is expected.
 
 When materials are added to the BOM after initial release:
 - Flag changes with the **"Added Mtl"** checkbox per Epicor practice

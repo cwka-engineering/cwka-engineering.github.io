@@ -5,18 +5,32 @@ permalink: /workflows/fabrication-engineer/drawing-scope.html
 nav_order: 5
 parent: Fabrication Engineer (FE)
 grand_parent: Workflows
-corpus_exclude: true
+corpus_tags: [fe-submittal]
 ---
 
 # Drawing Scope & Cartooning
 
-> **Page in development.** This page will document how to calibrate drawing effort to scope, including the tiered scope framework, cartooning for complex sets, and mock-up drawing requirements.
+How to decide what goes in a shop drawing set and how much of it to show.
 
-## Drawing Scope Tiers
+> Scope tiers and mock-up drawing sets are not documented yet. Ask your Lead Engineer.
 
-*Content pending — based on review of completed drawing sets across varied project types and scales.*
+## Who the drawings are for
+{: #who-the-drawings-are-for}
 
-The goal of this section is to provide a practical decision framework for determining what level of drawing effort a given scope requires — from a full client submittal package down to a minimal mock-up set.
+A shop drawing set works like a contract: it is how we agree with the client on what they will get, and both sides can be held to it. Before laying out sheets, once the geometry and build approach are roughly settled, ask who will read the set (a designer or a general contractor) and what they need to approve. That decides the dimensions, views and details.
+
+- **Start the 200-level sheets with a 3D view** (isometric or perspective) so the reader can see how the item goes together.
+- **Don't draw every nut and bolt.** Show the details the client needs to approve. Extra detail that doesn't match the built result creates disputes.
+- **No photo-realistic renders, and generally no wood-grain hatches on elevations.** Clients read them as the promised appearance. Show grain direction with the grain symbols.
+- **Line up plan, elevation and section** on the sheet where you can.
+- **Don't repeat the same dimension** across views. Fewer dimensions means less to fix and check when the model changes.
+
+## Inside dimensions and hardware fit
+{: #inside-dimensions}
+
+- Call out **inside dimensions** on drawers and cabinets where the client cares what fits.
+- Have a **specific drawer slide** in mind before you submit, and confirm it fits and leaves the drawer you are calling out.
+- Material thickness, slide space and back clearance can push the overall size up. If both the inside and overall sizes are fixed, raise it before submitting: different hardware, thinner material, or a different construction.
 
 ---
 
@@ -35,15 +49,9 @@ Cartooning is the practice of planning the full sheet structure of a drawing set
 
 Cartooning is most valuable on large or multi-engineer scopes where the drawing set has significant depth or where work will be handed between engineers. For smaller, straightforward scopes a mental outline may suffice — but any scope where you would hesitate to describe the full set off the top of your head benefits from a written cartoon.
 
-*Detailed guidance on how to produce and maintain a cartoon set for CWK/DFW drawing packages — including integration with the G00 sheet index and toolkit workflows — will be added here.*
-
----
-
 ## Mock-Up Drawing Sets
 
-*Content pending.*
-
-Mock-up scopes — whether contractually obligated or internally driven — require drawings. The level of detail is calibrated to the purpose of the mock-up, not the project budget. Minimum content and workflow will be documented here.
+Mock-up scopes, whether contractual or internal, need drawings. Set the level of detail by the purpose of the mock-up, not the project budget.
 
 ---
 

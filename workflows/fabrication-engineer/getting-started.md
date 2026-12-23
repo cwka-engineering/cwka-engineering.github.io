@@ -68,6 +68,14 @@ Some materials require significantly more procurement lead time than standard sh
 
 > Early flagging of long-lead materials is one of the highest-value contributions an engineer can make on a complex project. A missed procurement window can delay an entire production run.
 
+## How do I handle field dimensions?
+{: #how-to-handle-field-dimensions}
+
+1. **Review them as soon as they arrive** from the PM. Compare them with your model and the approved drawings.
+2. **Flag problems to the PM right away**: anything that needs clarification, a re-dimension, a redesign, or an [RFI](/workflows/fabrication-engineer/submittal-review.html#rfis).
+3. **Work them into the model** before release, replacing the `HOLD TO VIF` assumptions they answer.
+4. **Plan time for it** when you estimate your release date.
+
 ## PA Working Session — Required Before Work Begins
 {: #how-to-schedule-pa-session}
 
@@ -82,6 +90,16 @@ Before doing any substantive modeling or drafting, every engineer must:
 The session is where the Project Advisor reviews build strategy. Hold it at assignment, before modeling. The sign-off is **PA Approved**, checked before release to PE. Later, on the submittal card, the Project Advisor and then the PM approve the shop drawings, once each package is filed and ready to send.
 
 See [Lead Engineer Responsibilities](/onboarding/lead-engineer.html#pa-working-session--mandatory-kickoff) for how this fits into the broader project structure.
+
+## How do I hand off a scope to another engineer?
+{: #how-to-hand-off-a-scope}
+
+The goal is one engineer from submittal through post-submittal, but scopes do move when approvals stall or workloads shift. If you are handing one off:
+
+1. Get on a call with the engineer taking over.
+2. Cover the state of the **BOM**, the **model** and **redline pickup**.
+3. Tell them what is only in your head: open questions, decisions made with the PA or PM, and what you were about to do next.
+4. Stay available for questions once they get into it.
 
 ## How do I set up a new project folder on Box?
 {: #how-to-set-up-project-folder}

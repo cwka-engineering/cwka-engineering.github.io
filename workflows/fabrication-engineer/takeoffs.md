@@ -80,6 +80,18 @@ Modeling Toolkit → **2D Nesting**. Select the sheet material (width/length pre
 - **Refinement**: [^transcript-adv-toolkit] Auto-BOM may estimate 4.75 sheets based on area, but 2D nesting shows actual waste and may reveal you need 7 sheets minimum. This refines the BOM quantities.
 - **Integration**: [^transcript-adv-toolkit] After refinement, Auto-BOM will indicate which rows have been refined. Publish changes to update BOM with refined quantities.
 
+## Estimating sheet counts by hand
+{: #estimating-sheet-counts}
+
+The FE owns the sheet count; nesting for production is PE's. The toolkit gives only a rough estimate, so a quick hand check is often worth it:
+
+1. Ungroup one representative unit, such as one cabinet of a run.
+2. Lay its parts on a modeled 4x8 or 4x10 sheet, with grain running the right way.
+3. Multiply across the similar units.
+4. Save the sketch in the job folder. If PE reports a very different count, you can compare.
+
+Aim to have enough without a large overshoot. An optimal yield is not required.
+
 ## Takeoff Quantities and the Inventory Job
 
 For **SG, SS, SL, and IM** materials, takeoff quantities are entered on manufacturing jobs for demand visibility, but **purchasing happens through the project's [Inventory Job](/tools/epicor/inventory-jobs.html)** (`ProjectNumber.INV`). Do **not** check Ready to Purchase or Purchase Direct on the manufacturing job for these classes — a BPM will block it.

@@ -145,6 +145,18 @@ A structured path through the wiki for new engineers. Adapt timing to your pace 
 
 > **Related**: [Epicor Usage in Engineering](/tools/epicor/) | [Time Entry](/tools/time-entry.html)
 
+## Getting Help
+{: #help-ladder}
+
+Check the wiki first, including [Common Mistakes](/reference/common-mistakes.html). Then ask:
+
+1. **Your Managing FE** in your first 90 days, then your **Lead Engineer** once you are on their project
+2. **The Project Advisor** for build strategy
+3. **Engineering General** in Teams for "has anyone hit this before?"
+4. **A system owner** from the contacts below
+
+If something blocks you for **more than an hour**, call. Don't wait for someone to see a message.
+
 ## Primary Troubleshooting Contacts
 
 When you need help with specific systems or tools:

@@ -42,6 +42,28 @@ Two common causes when Generate Names silently skips parts:
 
 See [Part Naming](/workflows/fabrication-engineer/part-naming.html).
 
+## Workflow
+
+### Modeling before the PA working session
+{: #modeling-before-pa-session}
+
+Extensive modeling done before the [PA working session](/workflows/fabrication-engineer/getting-started.html#how-to-schedule-pa-session) often has to be redone, because the build strategy changes.
+
+### Modeling around a missing part
+{: #modeling-around-a-missing-part}
+
+Picking a near-enough material or hardware part, or leaving a placeholder, without filing a [Part Request](/tools/releases-and-requests/part-requests/engineer-guide.html). Determine the correct part and request it if it doesn't exist.
+
+### Sitting on field dimensions
+{: #sitting-on-field-dimensions}
+
+Field dimensions left unreviewed surface their problems late, when there is no time to redesign or raise an RFI. See [handling field dimensions](/workflows/fabrication-engineer/getting-started.html#how-to-handle-field-dimensions).
+
+### Dirty dimensions hidden by fractional display
+{: #dirty-dimensions}
+
+A fractional display rounds, so a part that is slightly off reads as correct. Model in decimal inches at four or five places to see it.
+
 ## Epicor
 
 ### Drawing quantity mistaken for Production Quantity
@@ -58,5 +80,10 @@ Epicor does not track the number of individual pieces within a kit — only the 
 - Updating a Production Report from the wrong site → changes won't save
 - Submitting time for both sites in one batch → entries fail for the wrong site
 - Looking for a newly created GM part at NY before its request thread says it is active in both companies → part not found
+
+### Changing the quantity on an ordered BOM line
+{: #changing-an-ordered-line}
+
+Epicor lets you edit the quantity on a line that is already Ready to Purchase or purchased, and the extra amount is easy to miss. Add a new line instead. See [Post-Release BOM Changes](/workflows/fabrication-engineer/bom-procedures.html#how-to-handle-post-release-changes).
 
 See [Multi-Site Operations](/tools/epicor/multi-site-operations.html).

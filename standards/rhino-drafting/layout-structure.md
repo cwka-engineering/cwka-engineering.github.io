@@ -32,6 +32,8 @@ Layouts follow a "Hundred level page number" system:
 - Double-click to rename
 - **Note**: When using the toolkit, layouts generate in standard numerical order (100s, 200s, 300s, 400s, etc.)
 
+> **The layout name is the drawing number.** It prints in the title block, so extra words in the name print too, and renaming a layout renumbers the sheet. To mark where install drawings start in a long set, add a separate divider layout and don't print it.
+
 ## Standard Page Types
 
 ### XXXX.C00: Cover

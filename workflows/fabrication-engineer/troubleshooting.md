@@ -28,6 +28,11 @@ corpus_tags: [fe-release]
 - Ensure scrap percentages are appropriate
 - Re-run Auto-BOM if needed
 
+### Pasted time entry throws errors
+**Causes**: Grid columns don't match the spreadsheet, a row is missing its job or operation, or the job belongs to the other site
+
+**Solutions**: See [Entering time from a spreadsheet](/tools/time-entry.html#how-to-paste-time)
+
 ### Can't find job in Submittal Dashboard
 
 - Verify job is assigned to you in Epicor

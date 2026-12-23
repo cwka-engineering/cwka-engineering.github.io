@@ -50,12 +50,14 @@ Box/
               Production_Drawings/
             [PROJ.M.000 or PROJ.W.000]/
               (same layout as a job release folder)
+          04_EXT_Packages/
         03_OUTGOING_Submittals/
           [PROJ.JOB_ScopeDescription]/
             00_Internal_Review/
             01_Outgoing/
             02_Returned/
       04 Purchasing/
+        02_Approved Part Drawings/
       05 Shipping/
 ```
 
@@ -121,6 +123,8 @@ Houses working drawings and models:
 - **PE release file naming**: `[PROJ.JOB]_PE_YYYYMMDD.3dm` — e.g., `1105.007_PE_20250124.3dm`
 - `00_GS_Master_Models/`: Grouped submittal master models — see [Grouped Submittal (GS)](/reference/glossary.html) in the glossary and [time-entry rules for GS jobs](/tools/time-entry.html#direct-gs-jobs).
 
+Box keeps a version every time you save, so don't make dated copies of your working file. To go back, open the file's **Version History** in Box. Keep one `_FE.3dm` per job, and put sketches or old options in an archive folder.
+
 #### 02_CoverSheet_CommonPages
 Contains two categories of project-level assets:
 
@@ -153,6 +157,9 @@ WC and MT jobs get their own release folder directly in `03_PE_Releases`. The fo
 - The enclosing **folder** is named using the Epicor **job number** with three trailing digits — e.g., `1130.M.005`
 - The Rhino **file** within is named using the Epicor **part number** with five trailing digits — e.g., `1130.MT.00022_PE.3dm`
 
+#### 04_EXT_Packages
+One folder per External Engineering job. The tracker's flows make and fill it. See [Box Folders and File Names](/workflows/external-engineering/box-folders.html).
+
 ### 03_OUTGOING_Submittals
 
 Three-folder submittal review workflow. See [Submittal Review Cycle](/workflows/fabrication-engineer/submittal-review.html).
@@ -167,3 +174,8 @@ Each job has its own subfolder (`PROJ.JOB_ScopeDescription/`) containing:
 
 #### 02_Returned
 - Drawings returned by the architect with markups, to be reviewed and picked up by FE.
+
+## 04 Purchasing: Approved Part Drawings
+{: #approved-part-drawings}
+
+Drawings for parts that are sent out to be made, such as veneer sequences, metal for an outside machine shop, or water-jet parts too large for the bed, go in `04 Purchasing/02_Approved Part Drawings`. Create the part in Epicor first and name the drawing folder by its part number.

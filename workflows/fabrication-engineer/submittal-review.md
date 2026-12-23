@@ -69,6 +69,8 @@ Finish, veneer, and general material on the package print from the project's [Ma
 
 **What the form does with your print.** It does not use the front matter in your print. It builds a new C00, T00, and G00 from Epicor, dated the day the form runs, and puts them in front of your sheets. A C00, T00, or G00 already in the print is dropped. The file path in a sheet's plot footer is left off the review set. It reads the drawing number, sheet title, and issue date from each sheet's title block to build the index, and it takes your engineer initials and revision log from the title block too, so fill those in before you print. When the request leaves them blank, it also fills the client, architect, and address from the print's own cover sheets. Sketch pages (`SK##`) stay in the PDF but are left out of the index. In the finished PDF every index row and every sheet is a link or a bookmark.
 
+**Check your own print before you submit.** Page through the PDF and confirm drawing titles, scales, drawing numbers and dimensions, and that everything you expect is visible. Leave extra time on your first set to get print settings right.
+
 ### 2. Read the Teams message
 
 Within a few minutes you get one message.
