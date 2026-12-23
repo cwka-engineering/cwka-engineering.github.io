@@ -64,7 +64,7 @@ Some materials require significantly more procurement lead time than standard sh
 
 1. **Identify potential long-lead items** during your initial scope review — even before modeling begins. Consult with the PA if you're uncertain about lead times.
 2. **Flag to PM immediately** — Do not wait until BOM-complete to surface long-lead concerns. The PM needs this information early to initiate procurement and adjust the milestone schedule if needed.
-3. **BOM as early as possible** — For confirmed long-lead materials, BOM them to the job and mark **Ready to Purchase (RTP)** as soon as the material selection is confirmed, even if other BOM items are still in progress.
+3. **BOM as early as possible** — For confirmed long-lead materials, BOM them to the job as soon as the material selection is confirmed, check **Engineering Complete** on those lines, and tell the PM, even if other BOM items are still in progress. The PM marks **Ready to Purchase (RTP)**; engineers do not.
 
 > Early flagging of long-lead materials is one of the highest-value contributions an engineer can make on a complex project. A missed procurement window can delay an entire production run.
 
