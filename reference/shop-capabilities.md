@@ -58,7 +58,7 @@ Water-jet parts too large for our beds are sent out, with a drawing in [Approved
 
 ### Sheet metal
 
-Only Albany bends sheet metal. There is an internal SOP for the press brake's tooling and limits: ask a PE for it before designing a bent part, especially long or thick ones.
+Only Albany bends sheet metal. The press brake takes bends up to 120" long at up to 112.4 tons. See [Sheet Metal and Press Brake](/reference/sheet-metal.html) before designing a bent part.
 
 ### Laminating
 
@@ -75,5 +75,6 @@ Think about how a part will be moved and worked on in the shop. A tall or heavy 
 |---|---|
 | Albany CNC | 5' × 12' |
 | Metal laser (Albany) | 5' × 10' |
+| Press brake (Albany) | 120" bend length, 29-3/4" flange depth |
 
 Not the whole sheet is nestable: keep the [perimeter clearance](/reference/reference-tables/sheet-sizes.html). Confirm any other limit with PE before you rely on it.
