@@ -45,7 +45,7 @@ Each face (veneer or plastic laminate, regardless of spec) is assumed to be **1/
 
 ## Non-Nominal Thickness Exception
 
-Only **3/4" plywood** deviates from nominal — model at **0.73"** (always thinner than nominal). All other sheet goods are modeled at their nominal thickness.
+Only **3/4" plywood** deviates from nominal — model at **0.72"** (always thinner than nominal). All other sheet goods are modeled at their nominal thickness.
 
 ## PE Usage
 

@@ -18,7 +18,7 @@ Some materials are consistently under- or over-sized relative to their nominal t
 
 | Material | Nominal | Actual | Notes |
 |---|---|---|---|
-| Plywood (shop ply, non-finish-grade) | 3/4" | 0.73" | Standard shop-ply undersizing; see [Material Modeling](/standards/layer-organization/material-modeling.html#modeled-thickness). |
+| Plywood (shop ply, non-finish-grade) | 3/4" | 0.72" | Standard shop-ply undersizing; see [Material Modeling](/standards/layer-organization/material-modeling.html#modeled-thickness). |
 | Bending ply | 3/8" | 5/16" | Supplier/nominal-naming quirk specific to this material — curve core and flex board, by contrast, run true to nominal. |
 
 Any uncommon or specialty sheet good not listed here must be checked with a micrometer rather than assumed to run true to nominal.

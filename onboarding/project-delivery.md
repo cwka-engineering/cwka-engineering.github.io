@@ -189,7 +189,7 @@ sequenceDiagram
 
 ### Material Thickness
 
-*   Nominal thickness (e.g., ¾" plywood = 0.73")
+*   Nominal thickness (e.g., ¾" plywood = 0.72")
     
 *   Solid wood: design thickness
     

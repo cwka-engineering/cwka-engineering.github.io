@@ -25,7 +25,7 @@ See [Model Cleanup Commands](/reference/reference-tables/model-cleanup-commands.
 
 - **Most materials**: Model at nominal thickness (3/4" = 0.75", 1/2" = 0.5", 1" = 1.0")
 - **Metric-spec materials**: Model at metric nominal (18mm plywood = 18mm)
-- **Exception — 3/4" plywood**: Model at **0.73"** (always thinner than nominal). This is the only standard deviation.
+- **Exception — 3/4" plywood**: Model at **0.72"** (always thinner than nominal). This is the only standard deviation.
 - **Solid wood**: Model at design thickness. BOM rough lumber at appropriate oversize (you cannot get a 1.0" part from 4/4 rough lumber; use at least 5/4).
 
 **Model in decimal inches.** Set model space to decimal units at four or five places, so an off value such as 0.047999 is visible. Sheets still dimension in fractions. Where the design allows, land on values that read on a tape measure (1/16" or 1/32"), because the shop and installers measure with tapes.
