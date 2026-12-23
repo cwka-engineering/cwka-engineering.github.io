@@ -14,6 +14,7 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-21 – 2026-12-27
 
+- **[FE Release Diagnostic](/tools/diagnostic.html#how-to-work-through-findings)** — How to work through findings, and what resolving a failed rule means.
 - **[Multi-Site Operations](/tools/epicor/multi-site-operations.html)** — Cards labeled Global open only when logged into CWK.
 - **[BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html#long-lead-materials)** — Only the PM marks Ready to Purchase; engineers check Engineering Complete and tell the PM.
 - **[Material Modeling](/standards/layer-organization/material-modeling.html#modeled-thickness)** — 3/4" shop plywood is modeled at 0.72" everywhere, including casework nailers.

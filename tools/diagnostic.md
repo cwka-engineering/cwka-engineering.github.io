@@ -63,6 +63,25 @@ Each rule returns one of four statuses:
 - Construction inside a hardware block is not scored, including a `GM.HW` block missing its angle brackets. A loose brep on the hardware layer that belongs to no block is a warning.
 - When a part's dimension is blank or negative, the check measures it from the render mesh.
 
+## How to work through the findings
+{: #how-to-work-through-findings}
+
+1. **Open the [Action Plan](#action-plan) first.** It lists the root problems in order. Fix from the top: one fix often clears many findings.
+2. **Then expand the failed rules** to see the specific objects and layers. In the exported workbook, the **GUID** column finds an object in Rhino with `_SelId`.
+3. **Fix in Rhino, save, reload and re-run.**
+
+### What "must be resolved" means
+{: #what-resolved-means}
+
+Every **Failed** rule is resolved in one of two ways:
+
+- **Fix it**, then re-run until it passes.
+- **If the rule does not apply to this job**, clear its checkbox, re-run, and say which rule and why in the release **Notes**. The checkbox only affects your own run. The form runs its own check with its own settings, so the finding can still appear there, and your note explains it.
+
+Turning a rule off because it is inconvenient to fix does not resolve it. If you are not sure whether a rule applies, ask your Managing FE.
+
+**Warnings** are for review: check each one, and fix it if it is real.
+
 ## Draft and release checks
 
 The same checks run at two stages. The standalone tool checks at the **draft** stage, which suits a file you are still working on. The check the [FE to PE Release form](/tools/releases-and-requests/fe-to-pe-releases.html) runs is the **release gate**. A few job milestones that other people set are softer while you draft:
@@ -79,7 +98,7 @@ A clean standalone run can therefore still show errors at the form. The form als
 
 ## Action Plan
 
-After validation completes, click **Action Plan**. It shows the checker's own list of what to fix first, built from the root findings so that problems caused by another problem are not repeated. No AI is involved.
+After validation completes, click **Action Plan**. It shows the checker's own list of what to fix first, built from the root findings so that problems caused by another problem are not repeated. Each numbered step says what to do, and some note what else the fix clears. Smaller items can appear on one line below the steps. No AI is involved.
 
 Use it when you have multiple failures and are not sure where to start.
 
