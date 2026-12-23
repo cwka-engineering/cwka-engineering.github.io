@@ -14,6 +14,7 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-21 – 2026-12-27
 
+- **[Epicor Usage](/tools/epicor/#how-to-import-layout)** — Import Layout is on the three-dot menu as well as right-click.
 - **[Time Entry](/tools/time-entry.html#deadlines)** — When a month ends mid-week, that month's time is due on the 1st.
 - **[BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html#purchasing-notes) / [Solid Wood Components](/workflows/fabrication-engineer/solid-wood-components.html#how-to-bom-wc-part)** — Purchasing notes and length ranges go in the line description, not the Comments field.
 - **[BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html#how-to-choose-related-operation)** — What the Related Operation controls and how to choose it.

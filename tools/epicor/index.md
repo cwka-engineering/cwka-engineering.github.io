@@ -17,7 +17,7 @@ Central system for managing project data, workflows, and production readiness.
 ## How do I import and set up my Epicor layout?
 {: #how-to-import-layout}
 
-In Epicor, navigate to your home screen. Right-click the card area → **Import Layout** to load a shared layout file from the Engineering Team folder. Arrange cards by dragging/dropping. Site-specific cards (labeled CW or DF) only work in their corresponding site — see [Multi-Site Operations](/tools/epicor/multi-site-operations.html).
+In Epicor, navigate to your home screen. Open the **three-dot menu** at the upper right, or right-click the card area, then choose **Import Layout** to load a shared layout file from the Engineering Team folder. Arrange cards by dragging/dropping. Site-specific cards (labeled CW or DF) only work in their corresponding site — see [Multi-Site Operations](/tools/epicor/multi-site-operations.html).
 
 ## How do I personalize dashboard columns?
 {: #how-to-personalize-columns}
