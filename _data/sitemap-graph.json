@@ -184,7 +184,7 @@
       "id": "/reference/",
       "title": "Reference",
       "section": "Home",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "/reference/industry-references.html",
@@ -241,10 +241,16 @@
       "degree": 5
     },
     {
+      "id": "/reference/sheet-metal.html",
+      "title": "Sheet Metal and Press Brake",
+      "section": "Home",
+      "degree": 4
+    },
+    {
       "id": "/reference/shop-capabilities.html",
       "title": "Shop Capabilities",
       "section": "Home",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "/reference/training-videos.html",
@@ -400,7 +406,7 @@
       "id": "/tools/epicor/manufactured-parts-jobs.html",
       "title": "Manufactured Metal Parts & M Jobs",
       "section": "Tools",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "/tools/epicor/multi-site-operations.html",
@@ -670,7 +676,7 @@
       "id": "/workflows/fe-to-pe-release.html",
       "title": "FE to PE Release Procedure",
       "section": "Workflows",
-      "degree": 39
+      "degree": 40
     },
     {
       "id": "/workflows/production-engineer/deliverables.html",
@@ -1157,6 +1163,10 @@
     {
       "source": "/reference/",
       "target": "/reference/reference-tables/"
+    },
+    {
+      "source": "/reference/",
+      "target": "/reference/sheet-metal.html"
     },
     {
       "source": "/reference/",
@@ -1769,6 +1779,18 @@
     {
       "source": "/reference/reference-tables/sheet-sizes.html",
       "target": "/workflows/fabrication-engineer/takeoffs.html"
+    },
+    {
+      "source": "/reference/sheet-metal.html",
+      "target": "/reference/shop-capabilities.html"
+    },
+    {
+      "source": "/reference/sheet-metal.html",
+      "target": "/tools/epicor/manufactured-parts-jobs.html"
+    },
+    {
+      "source": "/reference/sheet-metal.html",
+      "target": "/workflows/fe-to-pe-release.html"
     },
     {
       "source": "/reference/shop-capabilities.html",
