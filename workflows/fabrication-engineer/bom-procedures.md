@@ -126,7 +126,11 @@ Cross-check your BOM against the Rhino model before release:
 ## Exporting BOM for Epicor
 {: #how-to-export-bom-for-epicor}
 
-Use the Modeling Toolkit → Takeoffs → **Export**. This generates an Excel file formatted for direct paste into Epicor BOM.
+Use the Modeling Toolkit → Takeoffs → **Export**. This generates an Excel file (`bom.xlsx`, in the same folder as the open model). **Treat it as a starting point, not a finished BOM.** Before pasting:
+
+- Copy the rows into your BOM spreadsheet and check the column order.
+- Check quantities and units, including parts sold by the roll or with a length in the description.
+- Add anything missing, such as manufactured parts.
 
 ### Pasting a BOM into Epicor
 {: #how-to-paste-bom}

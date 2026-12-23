@@ -31,7 +31,7 @@ Modeling Toolkit → **2D Nesting**. Select the sheet material (width/length pre
 
 - **Purpose**: [^transcript-adv-toolkit] Provides first-pass BOM approximation based on model geometry. **Not guaranteed to be correct** - it's a starting point for refinement.
 - **How It Works**: [^transcript-adv-toolkit] Contacts Epicor to find dimension-specific fields, then does first-order rough takeoff based on lengths and widths recorded in each part during naming.
-- **Output Location**: Export to Excel file (formatted for paste-insert directly into Epicor BOM). [^transcript-adv-toolkit] Older files may still show published changes on the L001 page (pick list) user text, but L001 has been removed from the general Rhino tabloid template — don't rely on it for new work.
+- **Output Location**: Export to Excel file. It is a starting point for the Epicor BOM: check it and complete it before pasting. See [Exporting BOM for Epicor](/workflows/fabrication-engineer/bom-procedures.html#how-to-export-bom-for-epicor). [^transcript-adv-toolkit] Older files may still show published changes on the L001 page (pick list) user text, but L001 has been removed from the general Rhino tabloid template — don't rely on it for new work.
 
 ## Conditions for Takeoffs
 
@@ -53,7 +53,7 @@ Modeling Toolkit → **2D Nesting**. Select the sheet material (width/length pre
 
 ## Export
 
-- Export BOM to Excel for Epicor (formatted for paste-insert).
+- Export BOM to Excel, then check it before pasting into Epicor.
 
 ## 1D Nesting
 

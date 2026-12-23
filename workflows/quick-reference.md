@@ -77,7 +77,7 @@ Task-oriented index for workflow procedures. Each link goes directly to the rele
 | # | Task | Page |
 |---|------|------|
 | G62 | Run the Auto-BOM feature | [Takeoffs](/workflows/fabrication-engineer/takeoffs.html#how-to-run-auto-bom) |
-| G63 | Export BOM data for Epicor paste-insert | [BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html#how-to-export-bom-for-epicor) |
+| G63 | Export BOM data for Epicor | [BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html#how-to-export-bom-for-epicor) |
 | G64 | Run 1D nesting (stick optimization) | [Takeoffs](/workflows/fabrication-engineer/takeoffs.html#how-to-1d-nesting) |
 | G65 | Run 2D nesting (sheet optimization) | [Takeoffs](/workflows/fabrication-engineer/takeoffs.html#how-to-2d-nesting) |
 | G66 | Create a part in Epicor (project-specific material) | [BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html#how-to-create-epicor-part) |
