@@ -40,7 +40,7 @@ Your Managing FE runs these live on Teams, each shortly before you first need it
 | 4 | Epicor overview | Day 2 | 45 min | [Epicor Usage](/tools/epicor/), [Multi-Site Operations](/tools/epicor/multi-site-operations.html) |
 | 5 | Time entry | Day 3 | 30 min | [Time Entry](/tools/time-entry.html), [Toggl](/tools/time-entry/toggl.html) |
 | 6 | Rhino modeling and Toolkit setup | Day 3 | 60 min | [Toolkit Setup](/workflows/fabrication-engineer/toolkit/), [Layer Organization](/standards/layer-organization/) |
-| 7 | How we build: construction and shop capabilities | Day 4 | 60 min | [Casework Construction Standards](/reference/construction-standards/casework/) |
+| 7 | How we build: construction and shop capabilities | Day 4 | 60 min | [Shop Capabilities](/reference/shop-capabilities.html), [Casework Construction Standards](/reference/construction-standards/casework/) |
 | 8 | Submittal modeling and shop drawings | Day 5 | 60 min | [Rhino Drafting Standards](/standards/rhino-drafting/), [Drawing Scope](/workflows/fabrication-engineer/drawing-scope.html) |
 | 9 | BOMs and takeoffs | Day 6, then 1:1 on your first post-submittal scope | 30 min | [BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html), [Takeoffs](/workflows/fabrication-engineer/takeoffs.html) |
 | 10 | PE model prep | Day 7 | 45 min | [Release Diagnostic](/tools/diagnostic.html), [Shipping Components](/workflows/fabrication-engineer/shipping-components.html) |
