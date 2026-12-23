@@ -14,7 +14,7 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-21 – 2026-12-27
 
-- **[Material Modeling](/standards/layer-organization/material-modeling.html#modeled-thickness)** — 3/4" shop plywood is modeled at 0.72" everywhere it was listed as 0.73".
+- **[Material Modeling](/standards/layer-organization/material-modeling.html#modeled-thickness)** — 3/4" shop plywood is modeled at 0.72" everywhere, including casework nailers.
 - **[Time Entry](/tools/time-entry.html#how-to-paste-time)** — How to paste time from a spreadsheet, the Submitted status, and corrected rework reasons.
 - **[BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html#how-to-paste-bom)** — Pasting a BOM, Loose Hardware, FSC and fire requirements, and changes after ordering.
 - **[Drawing Scope](/workflows/fabrication-engineer/drawing-scope.html)** — First content: who the drawings are for, how much to show, and inside dimensions.

@@ -19,7 +19,7 @@ Tall cabinets follow the universal [Carcase Assembly & 32mm System](/reference/c
 | Standard height | 80" |
 | Standard depth | 25" |
 | Side thickness | 3/4" |
-| Nailer thickness | 0.75" (shop plywood — same as base and upper) |
+| Nailer thickness | 0.72" (3/4" shop plywood — same as base and upper) |
 
 ## Fixed Shelf Requirement
 
@@ -55,10 +55,10 @@ Tall cabinets follow the universal [Carcase Assembly & 32mm System](/reference/c
 ## Internal Layout
 {: #internal-layout}
 
-1. **Top nailer** — 4" × 0.75", pocket screwed at top
+1. **Top nailer** — 4" × 0.72", pocket screwed at top
 2. **Upper adjustable shelf zone** — line bore from 6" below top to 6" above fixed shelf
 3. **Fixed shelf** — at approximately mid-height, doweled
 4. **Nailer pairs** — flanking the fixed shelf (above and below)
 5. **Lower adjustable shelf zone** — line bore from 6" above bottom to 6" below fixed shelf
-6. **Bottom nailer** — 4" × 0.75", 3" above bottom
+6. **Bottom nailer** — 4" × 0.72", 3" above bottom
 7. **Back panel** — 1/4", dadoed, same rules as base cabinets

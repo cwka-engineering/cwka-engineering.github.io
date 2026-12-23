@@ -63,11 +63,11 @@ Fast lookup for the reveals, pull/hinge positions, thresholds, and material thic
 |---|---|---|---|
 | MDF (carcase panels) | 3/4" | 0.75" | Sides, tops, bottoms, shelves, dividers, stretchers |
 | MDF (backs, standard) | 1/4" | 0.25" | Back panels |
-| Shop plywood (nailers, ALL cabinets) | 3/4" | 0.75" | Nailers in base, tall, and upper cabinets |
+| Shop plywood (nailers, ALL cabinets) | 3/4" | 0.72" | Nailers in base, tall, and upper cabinets |
 | MDF MEL02 (drawer sides, shop-built) | 1/2" | 0.50" | Drawer box sides, backs, subfronts |
 | MDF MEL02 (drawer bottoms, shop-built) | 1/4" | 0.25" | Drawer box bottoms |
 | Maple (drawer sides, buyout) | 5/8" | 0.625" | Buyout drawer box sides, backs, subfronts |
 | Maple veneer (drawer bottoms, buyout) | 1/4" | 0.25" | Buyout drawer box bottoms |
 | Door panels | 3/4" | 0.75" | Laminated or veneered |
 
-> **Note:** There is exactly one nailer material/thickness — 0.75" shop plywood — used identically across base, tall, and upper cabinets. Don't treat upper-cabinet nailers as a distinct "panel stock" spec.
+> **Note:** There is exactly one nailer material/thickness — 3/4" shop plywood (0.72" actual) — used identically across base, tall, and upper cabinets. Don't treat upper-cabinet nailers as a distinct "panel stock" spec.

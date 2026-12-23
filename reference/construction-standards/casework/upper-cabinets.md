@@ -19,7 +19,7 @@ Upper cabinets follow the universal [Carcase Assembly & 32mm System](/reference/
 | Horizontal members | Stretchers (5" wide, doweled) | Nailers ONLY (4" wide, pocket screwed) |
 | Top panel | None (open, covered by countertop) | Yes — 3/4" thick panel |
 | Back capture | 3 sides (sides + bottom) | 3 sides standard; 4 sides if top is visible |
-| Nailer material | 0.75" shop plywood | 0.75" shop plywood (same material — not a separate panel stock) |
+| Nailer material | 3/4" shop plywood (0.72" actual) | 3/4" shop plywood (0.72" actual) (same material — not a separate panel stock) |
 | Door pull position | 1-1/2" down from TOP | 1-1/2" up from BOTTOM |
 | Door alignment (vertical) | 1/4" reveal at top | **FLUSH** with top and bottom (sides remain inset 1/16") |
 
@@ -32,14 +32,14 @@ Upper cabinets follow the universal [Carcase Assembly & 32mm System](/reference/
 | Side thickness | 3/4" |
 | Top thickness | 3/4" |
 | Bottom thickness | 3/4" |
-| Nailer thickness | 0.75" |
+| Nailer thickness | 0.72" |
 
 ## Internal Layout (Cross Section)
 
 1. **Top panel** — 3/4" thick, between sides
-2. **Nailer (top)** — 4" wide × 0.75", pocket screwed below top
+2. **Nailer (top)** — 4" wide × 0.72", pocket screwed below top
 3. **Adjustable shelf zone** — line bore columns at 2" from front and back
-4. **Nailer (bottom)** — 4" wide × 0.75", pocket screwed above bottom
+4. **Nailer (bottom)** — 4" wide × 0.72", pocket screwed above bottom
 5. **Bottom panel** — 3/4" thick, between sides
 6. **Back panel** — 1/4" thick, in 7mm dado, 3/4" inset from rear
 

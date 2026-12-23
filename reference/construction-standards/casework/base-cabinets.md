@@ -22,7 +22,7 @@ Standard base cabinets follow the universal [Carcase Assembly & 32mm System](/re
 | Standard depth | 24" (side panel depth) |
 | Side thickness | 3/4" |
 | Bottom thickness | 3/4" |
-| Nailer thickness | 0.75" (shop plywood — same material used on tall and upper cabinets) |
+| Nailer thickness | 0.72" (3/4" shop plywood — same material used on tall and upper cabinets) |
 
 ## Internal Layout (Cross Section, Top to Bottom)
 
@@ -30,10 +30,10 @@ Base cabinets carry **two stretchers, both located near the top of the carcase**
 
 1. **Front stretcher** — 5" wide × 3/4" thick, doweled between sides at the top front of the carcase
 2. **Back stretcher** — 5" wide × 3/4" thick, doweled between sides at the top, inside the back (pairs with the front stretcher to form the top frame)
-3. **Nailer** — 4" wide × 0.75" thick, glued and pocket screwed, immediately below the stretchers
+3. **Nailer** — 4" wide × 0.72" thick, glued and pocket screwed, immediately below the stretchers
 4. **Adjustable shelf zone** — line bore columns at 2" from front and back edges of the adjustable shelf
 5. **Bottom panel** — 3/4" thick, between sides
-6. **Back nailer** — 4" wide × 0.75" thick, at rear, pocket screwed
+6. **Back nailer** — 4" wide × 0.72" thick, at rear, pocket screwed
 7. **Back panel** — 1/4" thick, in 7mm dado, 3/4" inset from rear
 
 ## Stretcher Count by Type
@@ -125,7 +125,7 @@ The ladder base is a structural platform that raises base cabinets off the floor
 |---|---|
 | Overall height | 4" standard |
 | Depth | Matches cabinet depth minus toekick setback |
-| Material | All 0.75" shop plywood |
+| Material | All 3/4" shop plywood (0.72" actual) |
 | Construction | Open frame ("ladder" rungs) with cross-members for support |
 | Toekick setback | 3" from front face |
 

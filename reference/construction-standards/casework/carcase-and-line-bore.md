@@ -27,7 +27,7 @@ Stretchers are the primary structural horizontal members that receive dowel join
 
 **Exception — Sink cabinets (BS2D):** The back stretcher is 4" wide, not 5". See [Base Cabinets — Type-Specific Notes](/reference/construction-standards/casework/base-cabinets.html#type-specific-notes).
 
-> **Note:** All nailers, across base, tall, and upper cabinets alike, are the same material: **0.75" shop plywood**. There is no separate nailer spec per cabinet family.
+> **Note:** All nailers, across base, tall, and upper cabinets alike, are the same material: **3/4" shop plywood (0.72" actual)**. There is no separate nailer spec per cabinet family.
 
 ---
 
