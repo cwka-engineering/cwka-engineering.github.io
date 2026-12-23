@@ -88,7 +88,7 @@
       "id": "/reference/common-mistakes.html",
       "title": "Common Mistakes",
       "section": "Home",
-      "degree": 12
+      "degree": 15
     },
     {
       "id": "/reference/construction-standards/casework/base-cabinets.html",
@@ -166,7 +166,7 @@
       "id": "/reference/folder-structure.html",
       "title": "Folder Structure & File Management",
       "section": "Home",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "/reference/glossary.html",
@@ -436,7 +436,7 @@
       "id": "/tools/releases-and-requests/part-requests/engineer-guide.html",
       "title": "Engineer Guide",
       "section": "Home",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "/tools/releases-and-requests/part-requests/scheduler-guide.html",
@@ -478,7 +478,7 @@
       "id": "/tools/time-entry.html",
       "title": "Time Entry",
       "section": "Tools",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "/tools/",
@@ -490,7 +490,7 @@
       "id": "/workflows/external-engineering/box-folders.html",
       "title": "Box Folders and File Names",
       "section": "Workflows",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "/workflows/external-engineering/client-submittal.html",
@@ -556,7 +556,7 @@
       "id": "/workflows/fabrication-engineer/bom-procedures.html",
       "title": "BOM Procedures & Validation",
       "section": "Workflows",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "/workflows/fabrication-engineer/design-engineering.html",
@@ -580,7 +580,7 @@
       "id": "/workflows/fabrication-engineer/getting-started.html",
       "title": "Getting Started",
       "section": "Workflows",
-      "degree": 14
+      "degree": 16
     },
     {
       "id": "/workflows/fabrication-engineer/",
@@ -622,7 +622,7 @@
       "id": "/workflows/fabrication-engineer/submittal-review.html",
       "title": "Submittal Review Cycle",
       "section": "Workflows",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "/workflows/fabrication-engineer/takeoffs.html",
@@ -652,7 +652,7 @@
       "id": "/workflows/fabrication-engineer/troubleshooting.html",
       "title": "Troubleshooting",
       "section": "Workflows",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "/workflows/fe-to-pe-release.html",
@@ -1124,7 +1124,19 @@
     },
     {
       "source": "/reference/common-mistakes.html",
+      "target": "/tools/releases-and-requests/part-requests/engineer-guide.html"
+    },
+    {
+      "source": "/reference/common-mistakes.html",
       "target": "/workflows/external-engineering/troubleshooting.html"
+    },
+    {
+      "source": "/reference/common-mistakes.html",
+      "target": "/workflows/fabrication-engineer/bom-procedures.html"
+    },
+    {
+      "source": "/reference/common-mistakes.html",
+      "target": "/workflows/fabrication-engineer/getting-started.html"
     },
     {
       "source": "/reference/common-mistakes.html",
@@ -1317,6 +1329,10 @@
     {
       "source": "/reference/folder-structure.html",
       "target": "/tools/time-entry.html"
+    },
+    {
+      "source": "/reference/folder-structure.html",
+      "target": "/workflows/external-engineering/box-folders.html"
     },
     {
       "source": "/reference/folder-structure.html",
@@ -2243,6 +2259,10 @@
       "target": "/workflows/fabrication-engineer/toolkit/drafting.html"
     },
     {
+      "source": "/tools/time-entry.html",
+      "target": "/workflows/fabrication-engineer/troubleshooting.html"
+    },
+    {
       "source": "/tools/time-entry/toggl.html",
       "target": "/tools/time-entry/weekly-approval.html"
     },
@@ -2581,6 +2601,10 @@
     {
       "source": "/workflows/fabrication-engineer/epicor-interaction.html",
       "target": "/workflows/fe-to-pe-release.html"
+    },
+    {
+      "source": "/workflows/fabrication-engineer/getting-started.html",
+      "target": "/workflows/fabrication-engineer/submittal-review.html"
     },
     {
       "source": "/workflows/fabrication-engineer/getting-started.html",
