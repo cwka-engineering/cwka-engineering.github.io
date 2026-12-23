@@ -14,7 +14,7 @@ corpus_tags: [general]
 
 *Current as of 2026-12-22.*
 
-Each of the four stations has an owner. The procedure pages name owners, not people. Who holds each role today is on the one line at the bottom of this page.
+Each of the four stations has an owner. The procedure pages name owners, not people. The tracker shows [who is who](#who-is-who).
 
 There is generally no Lead Engineer on an External Engineering job. That work falls to the Package Prep owner or the Client Submittal owner, depending on capacity. Once a job has left Package Prep, the Client Submittal owner takes over the Package Prep owner's follow-up work on it: issues for the PM, material questions, and spec changes.
 
@@ -48,5 +48,6 @@ There is generally no Lead Engineer on an External Engineering job. That work fa
 Questions for the PM can be raised from any station. They post in the job's thread in the project Team's **EXT Engineering** channel. A Vendor's question goes to the station owner in the Vendor's own thread, not to the PM.
 
 ## Who is who
+{: #who-is-who}
 
-As of 2026-11-28 (this changes; update this line, not the procedure pages): Package Prep owner, Trevor. Initial Vendor Draw and Client Submittal owner, Angel. Post Processing, assigned per job by the Managing FE (currently Eren or Youngju).
+The External Engineering Tracker shows who holds each station for every job. **Job Summary** lists the Package Prep, Initial Vendor Draw, Client Submittal and Post Processing assignees side by side. An empty one means nobody is assigned yet. The Managing FE assigns Post Processing.

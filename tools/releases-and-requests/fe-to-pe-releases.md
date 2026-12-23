@@ -116,4 +116,4 @@ A later partial pings you only when FE types the mention in that reply. `@releas
 
 ## Questions or issues
 
-Contact Fernando Saucedo or Caleb Marhoover if the check cannot run twice, the wrong model is filed, or the channel post does not match the folder.
+Contact the IT/ERP Administrator or the Director of Technology if the check cannot run twice, the wrong model is filed, or the channel post does not match the folder.

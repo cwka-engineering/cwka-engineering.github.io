@@ -149,10 +149,14 @@ If something blocks you for **more than an hour**, call. Don't wait for someone 
 
 When you need help with specific systems or tools:
 
-- **Epicor**: @Fernando Saucedo
-- **Rhino Template**: @Duncan Standridge
-- **Microsoft Account**: @Complete.net
-- **GH Toolkit**: @Caleb Marhoover
+| System | Who |
+|---|---|
+| Epicor | IT/ERP Administrator |
+| Microsoft account | Complete.net |
+| Rhino template | Managing FE |
+| Grasshopper Toolkit | Director of Technology |
+| Engineering forms, bots, automations and trackers | Director of Technology |
+| Part requests and the materials catalog | Master Scheduler |
 
 ## Microsoft Teams Channels
 

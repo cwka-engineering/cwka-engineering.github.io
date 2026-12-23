@@ -50,7 +50,7 @@ See [How a job arrives](/workflows/external-engineering/package-prep.html#how-a-
 |---|---|---|
 | The job is closed in Epicor. The job is marked Completed | The job was closed in Epicor | If it should be open, ask the PM. A job closed at one site and re-created at the other goes back to Active by itself |
 | A manufacturing job is not tracked. The job is marked Completed | The job number is `####.M.` or `####.W.` | Nothing. Manufacturing jobs are not External Engineering jobs |
-| The job is marked Completed after you linked the Cancelled vendor | **Cancelled** was linked as the Vendor on Job Summary. Nothing changes in Epicor | If that was a mistake, link the right Vendor and ask Caleb Marhoover to set the job back to Active |
+| The job is marked Completed after you linked the Cancelled vendor | **Cancelled** was linked as the Vendor on Job Summary. Nothing changes in Epicor | If that was a mistake, link the right Vendor and ask the IT/ERP Administrator or the Director of Technology to set the job back to Active |
 | No longer marked as external drafting in Epicor. The job is marked Needs review | The mark was removed from the job's header in Epicor and the job was not released | Check the job's external drafting mark in Epicor. If the job is still External Engineering, have the mark set back. If not, mark the job Completed |
 | Epicor has this job open again and it is not marked as external drafting | The marked copy was closed, and the open copy at the other site is not marked | Mark the open job as external drafting in Epicor if it is still External Engineering, or mark the job Completed |
 | AUTO Sync Note reads "No vendor linked yet" | A job was marked in Epicor and no one has linked a Vendor on Job Summary yet | The External Engineering team links the Vendor. The note clears by itself |
@@ -72,19 +72,19 @@ The comment begins **Blocked — nothing was sent to the vendor**. The reasons i
 
 | The comment says | What to do |
 |---|---|
-| This row is not linked to a job | Link the station row to its Job Summary row. If the link is missing on a job the tracker made, contact Caleb Marhoover |
+| This row is not linked to a job | Link the station row to its Job Summary row. If the link is missing on a job the tracker made, contact the IT/ERP Administrator or the Director of Technology |
 | The job has no Package Link (its Box folder could not be set up) | Check **AUTO Folder Note** on the Package Prep row. See [no Package Link](#job-not-in-tracker) |
 | Box could not open the Package Link. It must be a Box shared link or folder link | Put a working Box link to the package folder in **Package Link** |
 | The job's Working folder in Box is empty. Build the package there first | Build the package in `01_Initial` (or `01_Working` on an older job) |
 | The Package Link opens the whole job folder. Point it at the job's Working folder | Change **Package Link** to the `01_Initial` (or `01_Working`) folder |
-| The job's Box folder could not be checked (...) | Tick again in a few minutes. If it repeats, contact Caleb Marhoover |
+| The job's Box folder could not be checked (...) | Tick again in a few minutes. If it repeats, contact the IT/ERP Administrator or the Director of Technology |
 | The job has no vendor | Link the Vendor on the Job Summary row |
 | *(Vendor)* has no Vendor Team ID | Fill in the Vendor's **Vendor Team ID** in the Vendors table |
 | *(Vendor)* has no Box Contact Emails, so nobody there could open the package | Fill in the Vendor's **Box Contact Emails** in the Vendors table |
 | Epicor shows the client approved, but nobody has said how the client returned it yet | Set **Last Returned By Client As** to *approved*, *approved as noted*, or *revise and resubmit*. See [Classify an approval](/workflows/external-engineering/client-submittal.html#triage) |
 | The client has already returned this job and no Sent round is open | Open the next round first: set *approved as noted* or reject the Vendor's return. For *revise and resubmit*, see [No Sent round opened](#no-round-after-client-return) |
 | The latest return is already in. Reject it to open the next round in Sent, or tick Send to PM if the drawings are ready | Nothing is owed by the Vendor and no round is open, so there is nothing to send. Answer the Vendor's return card. Reject opens the next round; approve, then tick **Send to PM** |
-| The round could not be named from the job and its revision | The Client Submittal revision is *complete* or not set. Check the Client Submittal row. If it looks right, contact Caleb Marhoover |
+| The round could not be named from the job and its revision | The Client Submittal revision is *complete* or not set. Check the Client Submittal row. If it looks right, contact the IT/ERP Administrator or the Director of Technology |
 
 Other Send to Vendor comments:
 
@@ -112,11 +112,11 @@ The comment begins **Blocked — nothing was sent to the PM**.
 | There is no PDF in the latest return folder | The newest upload day has no PDF. Ask the Vendor for the PDF |
 | There are *N* PDFs in the latest return (...), and only one can go to the PM | Ask the Vendor for one combined PDF, or combine them yourself. See [Several PDFs in a return](#several-pdfs) |
 | There is no 03_Returned folder for this job yet | Nothing has been filed for the job. Check that the Vendor used the File Request |
-| The job's Box folder could not be found or made | Check **AUTO Folder Note** on Package Prep. If it repeats, contact Caleb Marhoover |
+| The job's Box folder could not be found or made | Check **AUTO Folder Note** on Package Prep. If it repeats, contact the IT/ERP Administrator or the Director of Technology |
 | The Client Submittal revision is complete or not recognised | The client round is over. Nothing goes to the PM after **File Complete Released To Post Processing** |
 | The Revision Note is empty (what changed since the client's comments) | Fill in **Revision Note** on the Client Submittal row |
 | The job has no Submittal task in the engineering schedule yet | A new job: nothing to fix. Tick **Send to PM** again after the next engineering schedule update |
-| The job has tasks in the engineering schedule but no Submittal task, so its Submittal operation may be missing or renamed in Epicor | Nothing to fix in the tracker, and waiting will not clear it. Tell Caleb Marhoover. The job's first operation in Epicor needs to be named Submittal. Once it is, the Submittal task appears within the hour and **Send to PM** can be ticked again |
+| The job has tasks in the engineering schedule but no Submittal task, so its Submittal operation may be missing or renamed in Epicor | Nothing to fix in the tracker, and waiting will not clear it. Tell the IT/ERP Administrator or the Director of Technology. The job's first operation in Epicor needs to be named Submittal. Once it is, the Submittal task appears within the hour and **Send to PM** can be ticked again |
 | There is nobody to name as the author: no Assignee here, no Package Assigned To on Package Prep and no default | Set **Assignee** on the row |
 | The project has no Project Manager in the tracker | Add the project's PMs to the project in the tracker. On the drawing stations this blocks only a [record copy](/workflows/external-engineering/client-submittal.html#record-copy) |
 
@@ -126,14 +126,14 @@ The comment begins **Blocked — nothing was sent to the PM**.
 |---|---|
 | The job has no Package Link | See [no Package Link](#job-not-in-tracker) |
 | The Working folder is empty. Build the package there first | Build the package in the folder **Package Link** opens |
-| The job folder could not be checked (...) | Tick again in a few minutes. If it repeats, contact Caleb Marhoover |
+| The job folder could not be checked (...) | Tick again in a few minutes. If it repeats, contact the IT/ERP Administrator or the Director of Technology |
 | Build Notes Complete is not ticked | Tick **Build Notes Complete** when the build notes are done |
 | There is nobody to name as the author ... | Set **Package Assigned To** |
 | The project has no Project Manager in the tracker | Add the project's PMs to the project in the tracker |
 
 Open issues never block a send. They are listed in the comment as a warning.
 
-**A comment that begins Failed — nothing reached the PM** means the request was made but the front matter or the request could not be built. Tick **Send to PM** again. If it fails again, contact Caleb Marhoover.
+**A comment that begins Failed — nothing reached the PM** means the request was made but the front matter or the request could not be built. Tick **Send to PM** again. If it fails again, contact the IT/ERP Administrator or the Director of Technology.
 
 See [Send to PM on Package Prep](/workflows/external-engineering/package-prep.html#how-to-send-to-pm), [on Initial Vendor Draw](/workflows/external-engineering/initial-vendor-draw.html#how-to-send-to-pm), and [on Client Submittal](/workflows/external-engineering/client-submittal.html#send-to-pm-refusals).
 
@@ -145,7 +145,7 @@ See [Send to PM on Package Prep](/workflows/external-engineering/package-prep.ht
 **Nothing was filed, and there is no comment on the row.**
 
 - **Why:** an upload that cannot be filed stays in the File Request's intake folder in Box, and nobody is told. The usual causes are a Job Number on the form that does not match a job in Epicor, or a project with no project folder in Box. Files posted in Teams, or dropped straight into the job folder, are never filed.
-- **What to do:** check the File Request's intake folder for the Vendor's file. Check the Project ID and Job Number they entered. Move the file into a new Return round by hand, named as on [Box Folders and File Names](/workflows/external-engineering/box-folders.html#round-names), and enter the return date on the station row. Or ask the Vendor to upload again with the right numbers. If it keeps happening, contact Caleb Marhoover.
+- **What to do:** check the File Request's intake folder for the Vendor's file. Check the Project ID and Job Number they entered. Move the file into a new Return round by hand, named as on [Box Folders and File Names](/workflows/external-engineering/box-folders.html#round-names), and enter the return date on the station row. Or ask the Vendor to upload again with the right numbers. If it keeps happening, contact the IT/ERP Administrator or the Director of Technology.
 
 **It was filed, but the comment flags it:**
 
@@ -156,7 +156,7 @@ See [Send to PM on Package Prep](/workflows/external-engineering/package-prep.ht
 | Model files arrived from the vendor with no PDF | The day's batch had no PDF | Ask the Vendor for the PDF |
 | Front matter could not be added automatically | The single PDF is filed as the Vendor sent it, without front matter | Run front matter on the PDF before you mark it up. Send to PM still adds front matter to the set it sends |
 
-**It was filed under a round you did not expect.** An upload is always filed under the newest Sent round. If you rejected a return, and so opened the next round, before the Vendor uploaded a missed file for the earlier round, that file is filed under the new round. The new round then counts as returned. Contact Caleb Marhoover before you tick **Send to Vendor** on that round.
+**It was filed under a round you did not expect.** An upload is always filed under the newest Sent round. If you rejected a return, and so opened the next round, before the Vendor uploaded a missed file for the earlier round, that file is filed under the new round. The new round then counts as returned. Contact the IT/ERP Administrator or the Director of Technology before you tick **Send to Vendor** on that round.
 
 See [What happens when the Vendor uploads](/workflows/external-engineering/initial-vendor-draw.html#vendor-uploads) and [How Vendor uploads are named](/workflows/external-engineering/box-folders.html#upload-names).
 
@@ -288,7 +288,7 @@ The send to the PM goes ahead either way. PA Approved is one of the milestones t
 | *approved* | A plain approval opens no round until you tick **Send to Vendor** | [Release to Post Processing](/workflows/external-engineering/client-submittal.html#release). The 3D model and field dimensions are handled there |
 | *revise and resubmit* | A round opens only when the row reads *revise and resubmit* and **Back from client**. A return recorded before 30 November 2026 did not open one | Check both fields. If the round is still missing, make it by hand in `02_Sent` with the next name (see [Round names](/workflows/external-engineering/box-folders.html#round-names)), copy in the Vendor's latest return and the client's markup, then tick **Send to Vendor** |
 | Any, with a comment that a Sent round is already open | A round is still waiting on the Vendor, so no new round was opened | Mark up that open round and tick **Send to Vendor** |
-| Any, with a comment "There is no returned folder to copy into the next round yet" | The Vendor has never returned anything for this job, so there is nothing to copy | Contact Caleb Marhoover |
+| Any, with a comment "There is no returned folder to copy into the next round yet" | The Vendor has never returned anything for this job, so there is nothing to copy | Contact the IT/ERP Administrator or the Director of Technology |
 
 **The round opened, but without the client's markup.** The comment says "No client PDF was found in the job's 02_Returned folder" or "The client's PDF was found but could not be copied". Add the client's markup to the round by hand, then tick **Send to Vendor**. The PM files markups in `02_Returned` of the job's scope folder. See [The client scope folder](/workflows/external-engineering/box-folders.html#scope-folder).
 
@@ -298,8 +298,8 @@ See [How a client return branches](/workflows/external-engineering/client-submit
 
 ## Getting Help
 
-- **The tracker, the flows, Box filing, and Teams posts:** Caleb Marhoover
-- **Epicor (external drafting mark, PA Approved, job status):** Fernando Saucedo
+- **The tracker, the flows, Box filing, and Teams posts:** Director of Technology or IT/ERP Administrator
+- **Epicor (external drafting mark, PA Approved, job status):** IT/ERP Administrator
 - **A PM's answer or an issue:** the job's PM, in the job's thread in the **EXT Engineering** channel
 - **Process questions:** your Managing FE
 

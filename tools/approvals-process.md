@@ -91,4 +91,4 @@ Stamps are available for marking a drawing package. They are formatted to fit th
 - Comments on a rejection are the instruction the engineer revises from.
 - A CMG project still needs your answer. The General post and the Epicor update are skipped.
 - Avoid moving or renaming the review file in Windows Explorer. The card links to it.
-- Contact Fernando Saucedo or Caleb Marhoover if the card does not arrive, the review link does not open, or an old card is still waiting after a newer request went out.
+- Contact the IT/ERP Administrator or the Director of Technology if the card does not arrive, the review link does not open, or an old card is still waiting after a newer request went out.

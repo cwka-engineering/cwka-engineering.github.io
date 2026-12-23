@@ -76,7 +76,7 @@ Finish, veneer, and general material on the package print from the project's [Ma
 Within a few minutes you get one message.
 
 - **Ready.** The package was built and the PM's card follows. The message names the scope and revision, links the PDF, and lists what the drawing check found. Findings do not stop the request.
-- **Failed.** Nothing went to the PM. The message says why. Check the PDF link or the job, then submit the form again. If it fails twice, ask Fernando Saucedo or Caleb Marhoover.
+- **Failed.** Nothing went to the PM. The message says why. Check the PDF link or the job, then submit the form again. If it fails twice, ask the IT/ERP Administrator or the Director of Technology.
 
 The finished package is a new file, `<scope>_R<revision>_<yyyyMMdd>.pdf`, in `00_Internal_Review`. Your original PDF stays where you attached it from. Submitting the same submittal again files a new package. The scope's earlier review files move to `ARCHIVE` under `00_Internal_Review`; other files there stay. Submitting twice on the same day at the same revision uploads a new version of the same file.
 
@@ -194,7 +194,7 @@ When an architect's markup or other project development reveals work outside the
 
 - **Submit the form.** The package, the card, the `01_Outgoing` copy, and the Epicor status follow from it.
 - **The revision is the client's.** An internal reprint stays at the same revision.
-- **Submit once.** A second form is a second request. If nothing arrives after a few minutes, ask Fernando Saucedo or Caleb Marhoover.
+- **Submit once.** A second form is a second request. If nothing arrives after a few minutes, ask the IT/ERP Administrator or the Director of Technology.
 - **Findings do not block the PM.** They can approve with findings showing.
 - **Pick up every comment** on the way back from a rejection or a client return.
 - **Route RFIs through the PM.**

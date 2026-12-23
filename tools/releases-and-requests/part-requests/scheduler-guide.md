@@ -13,9 +13,9 @@ nav_order: 2
 
 When an engineer declines the existing parts, you get the request in the Parts Requests channel and two Planner tasks. `@parts-bot CREATE` saves the next part in Epicor. If the part is already in Epicor, reply `@parts-bot USE` and that part number.
 
-`CREATE` and `USE` have to come from the Teams account named **Patrick Dobson**, or from Caleb Marhoover, in a reply under that request.
+`CREATE` and `USE` have to come from the Master Scheduler's Teams account, or from the Director of Technology, in a reply under that request.
 
-`@parts-bot CLOSE` is not a scheduler command. Only Caleb Marhoover can send it, under the request, to end it from any open state. Both Planner tasks for that request are closed.
+`@parts-bot CLOSE` is not a scheduler command. Only the Director of Technology can send it, under the request, to end it from any open state. Both Planner tasks for that request are closed.
 
 ## When you are notified
 
@@ -141,11 +141,11 @@ The worksheet is already filled from that product. Length comes from McMaster's 
 
 ## Tips
 
-- **CREATE and USE are yours** (and Caleb Marhoover's). An engineer who sends them is told that only the scheduler can do that.
+- **CREATE and USE are yours** (and the Director of Technology's). An engineer who sends them is told that only the scheduler can do that.
 - **Corrections are lines under CREATE.**
 - **The reminder is the cue to sync the NY site.** Closing the create-part task leaves the reminder open.
 - **New parts are MfgSys.** CWNH stays unused.
 
 ## Questions or issues
 
-Contact Fernando Saucedo or Caleb Marhoover if `CREATE` will not run, `STATUS` stays on Creating, or the number in the thread is already someone else's part.
+Contact the IT/ERP Administrator or the Director of Technology if `CREATE` will not run, `STATUS` stays on Creating, or the number in the thread is already someone else's part.

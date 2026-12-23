@@ -11,8 +11,6 @@ nav_order: 2
 
 > **Related**: [Time Entry](/tools/time-entry.html) | [Toggl Setup & Upload](/tools/time-entry/toggl.html)
 
-*Source: training session with Kevin Atchley, July 13, 2026.*
-
 A step-by-step walkthrough of the weekly time review process for approvers, in the order you'd actually do it. Quirks and gotchas are called out inline, at the step where they matter.
 
 ## 1. Open the global view first

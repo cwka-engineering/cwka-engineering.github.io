@@ -52,7 +52,7 @@ Within a few minutes the **Parts Requests** channel gets a thread and you are @m
 
 Glass, lighting, and stone are not searched, so those posts say no existing part matched.
 
-If nothing arrives, ask Fernando Saucedo or Caleb Marhoover. A missing People email, or the category Unknown, never posts.
+If nothing arrives, ask the IT/ERP Administrator or the Director of Technology. A missing People email, or the category Unknown, never posts.
 
 ### A McMaster-Carr SKU
 
@@ -69,10 +69,10 @@ Mention the bot. `HELP` and `NEXT` work in any message. The other commands are r
 | `@parts-bot DECLINE` | Asks the scheduler to create a part. The thread shows the worksheet. Two Planner tasks open |
 | `@parts-bot STATUS` | Status, matches, the part you accepted, and the new part number once one exists |
 | `@parts-bot NEXT MT` | The next free number in that series. Metal is `MT` (`GM.IM`), fabric is `FA` (`GM.FU`), lighting is `LT` (`GM.LE`). The other classes use their own two letters. Nothing is written |
-| `@parts-bot CLOSE` | Not available on your account. It ends a request from any open state, and only Caleb Marhoover can send it |
+| `@parts-bot CLOSE` | Not available on your account. It ends a request from any open state, and only the Director of Technology can send it |
 | `@parts-bot HELP` | The command list |
 
-Only the person selected as Requester can accept or decline. Ask Fernando Saucedo or Caleb Marhoover to be added or renamed if the bot says the requester has to answer.
+Only the person selected as Requester can accept or decline. Ask the IT/ERP Administrator or the Director of Technology to be added or renamed if the bot says the requester has to answer.
 
 The mention has to be a real one: type `@` and pick **parts-bot** from the list. Typing the words "@parts-bot" does nothing, and the bot answers with a reminder when it sees that. A reply that does not mention `@parts-bot` is conversation. A plain `DECLINE` or `ACCEPT` changes nothing and gets a reminder to use `@parts-bot DECLINE`, or `@parts-bot ACCEPT` and the part number.
 
@@ -108,4 +108,4 @@ The thread shows the new number when the part is created. When that part is acti
 
 ## Questions or issues
 
-Contact Fernando Saucedo or Caleb Marhoover if the post never arrives, the bot will not take your reply, or `STATUS` does not match the thread.
+Contact the IT/ERP Administrator or the Director of Technology if the post never arrives, the bot will not take your reply, or `STATUS` does not match the thread.

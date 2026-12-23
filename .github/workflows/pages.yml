@@ -20,6 +20,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+
+      - name: Check that pages name roles, not people
+        run: python3 scripts/check_names.py
       
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
