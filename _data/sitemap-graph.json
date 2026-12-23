@@ -10,55 +10,61 @@
       "id": "/onboarding/engineer-progression-framework.html",
       "title": "Engineer Progression Framework",
       "section": "Home",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "/onboarding/engineering-roles.html",
       "title": "Engineering Roles & Core Competencies",
       "section": "Home",
-      "degree": 13
+      "degree": 14
+    },
+    {
+      "id": "/onboarding/fe-onboarding-plan.html",
+      "title": "FE Onboarding Plan",
+      "section": "Home",
+      "degree": 37
     },
     {
       "id": "/onboarding/how-we-work.html",
       "title": "How We Work ◈",
       "section": "Home",
-      "degree": 0
+      "degree": 1
     },
     {
       "id": "/onboarding/",
       "title": "Onboarding",
       "section": "Home",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "/onboarding/lead-engineer.html",
       "title": "Lead Engineer Responsibilities",
       "section": "Home",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "/onboarding/manifesto.html",
       "title": "Engineering Manifesto",
       "section": "Home",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "/onboarding/project-delivery.html",
       "title": "Project Delivery Overview",
       "section": "Overview",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "/onboarding/purchasing-signal-chain.html",
       "title": "Purchasing Signal Chain",
       "section": "Overview",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "/onboarding/scheduling-chain.html",
       "title": "Scheduling Chain",
       "section": "Overview",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "/reference/adjacent-roles/",
@@ -88,7 +94,7 @@
       "id": "/reference/common-mistakes.html",
       "title": "Common Mistakes",
       "section": "Home",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "/reference/construction-standards/casework/base-cabinets.html",
@@ -136,7 +142,7 @@
       "id": "/reference/construction-standards/casework/",
       "title": "Casework",
       "section": "Standards",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "/reference/construction-standards/casework/tall-cabinets.html",
@@ -166,13 +172,13 @@
       "id": "/reference/folder-structure.html",
       "title": "Folder Structure & File Management",
       "section": "Home",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "/reference/glossary.html",
       "title": "Glossary",
       "section": "Home",
-      "degree": 31
+      "degree": 32
     },
     {
       "id": "/reference/",
@@ -238,7 +244,7 @@
       "id": "/reference/training-videos.html",
       "title": "Training Videos",
       "section": "Home",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "/standards/layer-organization/codes-and-tags.html",
@@ -250,7 +256,7 @@
       "id": "/standards/layer-organization/",
       "title": "Layer Organization",
       "section": "Standards",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "/standards/layer-organization/manufactured-parts.html",
@@ -262,7 +268,7 @@
       "id": "/standards/layer-organization/material-modeling.html",
       "title": "Material Modeling",
       "section": "Standards",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "/standards/layer-organization/modeling-techniques.html",
@@ -316,7 +322,7 @@
       "id": "/standards/rhino-drafting/",
       "title": "Rhino Drafting",
       "section": "Standards",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "/standards/rhino-drafting/layout-structure.html",
@@ -334,7 +340,7 @@
       "id": "/standards/rhino-drafting/revision-history.html",
       "title": "Revision History",
       "section": "Standards",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "/standards/rhino-drafting/sections-clipping.html",
@@ -358,7 +364,7 @@
       "id": "/tools/diagnostic.html",
       "title": "FE Release Diagnostic Tool",
       "section": "Tools",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "/tools/epicor/dashboards.html",
@@ -370,7 +376,7 @@
       "id": "/tools/epicor/",
       "title": "Epicor Usage",
       "section": "Tools",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "/tools/epicor/inventory-jobs.html",
@@ -388,13 +394,13 @@
       "id": "/tools/epicor/manufactured-parts-jobs.html",
       "title": "Manufactured Metal Parts & M Jobs",
       "section": "Tools",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "/tools/epicor/multi-site-operations.html",
       "title": "Multi-Site Operations",
       "section": "Tools",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "/tools/epicor/part-management.html",
@@ -436,7 +442,7 @@
       "id": "/tools/releases-and-requests/part-requests/engineer-guide.html",
       "title": "Engineer Guide",
       "section": "Home",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "/tools/releases-and-requests/part-requests/scheduler-guide.html",
@@ -466,7 +472,7 @@
       "id": "/tools/time-entry/toggl.html",
       "title": "Toggl Setup & Upload",
       "section": "Tools",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "/tools/time-entry/weekly-approval.html",
@@ -478,7 +484,7 @@
       "id": "/tools/time-entry.html",
       "title": "Time Entry",
       "section": "Tools",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "/tools/",
@@ -556,7 +562,7 @@
       "id": "/workflows/fabrication-engineer/bom-procedures.html",
       "title": "BOM Procedures & Validation",
       "section": "Workflows",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "/workflows/fabrication-engineer/design-engineering.html",
@@ -568,7 +574,7 @@
       "id": "/workflows/fabrication-engineer/drawing-scope.html",
       "title": "Drawing Scope & Cartooning",
       "section": "Workflows",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "/workflows/fabrication-engineer/epicor-interaction.html",
@@ -580,13 +586,13 @@
       "id": "/workflows/fabrication-engineer/getting-started.html",
       "title": "Getting Started",
       "section": "Workflows",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "/workflows/fabrication-engineer/",
       "title": "Fabrication Engineer (FE)",
       "section": "Workflows",
-      "degree": 26
+      "degree": 27
     },
     {
       "id": "/workflows/fabrication-engineer/material-transmittal.html",
@@ -604,31 +610,31 @@
       "id": "/workflows/fabrication-engineer/part-naming.html",
       "title": "Part Naming",
       "section": "Workflows",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "/workflows/fabrication-engineer/shipping-components.html",
       "title": "Shipping Components",
       "section": "Workflows",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "/workflows/fabrication-engineer/solid-wood-components.html",
       "title": "Solid Wood Components (WC)",
       "section": "Workflows",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "/workflows/fabrication-engineer/submittal-review.html",
       "title": "Submittal Review Cycle",
       "section": "Workflows",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "/workflows/fabrication-engineer/takeoffs.html",
       "title": "Takeoffs",
       "section": "Workflows",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "/workflows/fabrication-engineer/toolkit/drafting.html",
@@ -640,13 +646,13 @@
       "id": "/workflows/fabrication-engineer/toolkit/",
       "title": "Engineering Toolkit (Setup)",
       "section": "Workflows",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "/workflows/fabrication-engineer/toolkit/modeling.html",
       "title": "Modeling Toolkit",
       "section": "Home",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "/workflows/fabrication-engineer/troubleshooting.html",
@@ -658,7 +664,7 @@
       "id": "/workflows/fe-to-pe-release.html",
       "title": "FE to PE Release Procedure",
       "section": "Workflows",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "/workflows/production-engineer/deliverables.html",
@@ -776,6 +782,10 @@
     },
     {
       "source": "/onboarding/",
+      "target": "/onboarding/fe-onboarding-plan.html"
+    },
+    {
+      "source": "/onboarding/",
       "target": "/onboarding/manifesto.html"
     },
     {
@@ -812,11 +822,19 @@
     },
     {
       "source": "/onboarding/engineer-progression-framework.html",
+      "target": "/onboarding/fe-onboarding-plan.html"
+    },
+    {
+      "source": "/onboarding/engineer-progression-framework.html",
       "target": "/onboarding/lead-engineer.html"
     },
     {
       "source": "/onboarding/engineer-progression-framework.html",
       "target": "/reference/glossary.html"
+    },
+    {
+      "source": "/onboarding/engineering-roles.html",
+      "target": "/onboarding/fe-onboarding-plan.html"
     },
     {
       "source": "/onboarding/engineering-roles.html",
@@ -857,6 +875,142 @@
     {
       "source": "/onboarding/engineering-roles.html",
       "target": "/workflows/production-engineer/processing.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/onboarding/how-we-work.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/onboarding/lead-engineer.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/onboarding/manifesto.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/onboarding/project-delivery.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/onboarding/purchasing-signal-chain.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/onboarding/scheduling-chain.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/reference/common-mistakes.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/reference/construction-standards/casework/"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/reference/folder-structure.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/reference/glossary.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/reference/training-videos.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/standards/layer-organization/"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/standards/layer-organization/material-modeling.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/standards/rhino-drafting/"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/standards/rhino-drafting/revision-history.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/tools/diagnostic.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/tools/epicor/"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/tools/epicor/manufactured-parts-jobs.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/tools/epicor/multi-site-operations.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/tools/releases-and-requests/part-requests/engineer-guide.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/tools/time-entry.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/tools/time-entry/toggl.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/bom-procedures.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/drawing-scope.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/getting-started.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/part-naming.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/shipping-components.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/solid-wood-components.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/submittal-review.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/takeoffs.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/toolkit/"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fabrication-engineer/toolkit/modeling.html"
+    },
+    {
+      "source": "/onboarding/fe-onboarding-plan.html",
+      "target": "/workflows/fe-to-pe-release.html"
     },
     {
       "source": "/onboarding/lead-engineer.html",
