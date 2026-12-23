@@ -14,6 +14,7 @@ A record of significant additions and updates to the Engineering Wiki, grouped b
 
 ## 2026-12-21 – 2026-12-27
 
+- **[FE Onboarding Plan](/onboarding/fe-onboarding-plan.html)** — New page: a Fabrication Engineer's first 90 days, week by week. The Quick Start reading order now points to it for FEs.
 - **[BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html#how-to-export-bom-for-epicor) / [Takeoffs](/workflows/fabrication-engineer/takeoffs.html)** — The Auto-BOM export is a starting point to check before pasting, not paste-ready.
 - **[FE Getting Started](/workflows/fabrication-engineer/getting-started.html#how-to-set-up-project-folder)** — The project folder is created at kickoff by the IT/ERP Administrator, not by the engineer.
 - **[Epicor Usage](/tools/epicor/#how-to-import-layout)** — Import Layout is on the three-dot menu as well as right-click.

@@ -88,6 +88,8 @@ Download from Box (see link above). Install system-wide (right-click → Install
 
 A structured path through the wiki for new engineers. Adapt timing to your pace and role.
 
+New Fabrication Engineers: use the [FE Onboarding Plan](/onboarding/fe-onboarding-plan.html).
+
 ### Week 1: Orientation & Context
 
 1. [Engineering Manifesto](/onboarding/manifesto.html) — Department values and beliefs
@@ -113,25 +115,10 @@ A structured path through the wiki for new engineers. Adapt timing to your pace 
 14. [Modeling Techniques](/standards/layer-organization/modeling-techniques.html) — Scribes, Named Positions, referencing
 15. [Reference Tables](/reference/reference-tables/) — File naming, cleanup commands, sheet sizes, drill sizes
 
-### Week 4: FE Workflow
+### Week 4 onward: your role
 
-16. [FE Getting Started](/workflows/fabrication-engineer/getting-started.html) — Assignments and project setup
-17. [Design Engineering Phase](/workflows/fabrication-engineer/design-engineering.html) — DE phase workflow
-18. [Engineering Toolkit](/workflows/fabrication-engineer/toolkit/) — Setup, drafting, and modeling tabs
-19. [Part Naming](/workflows/fabrication-engineer/part-naming.html) — Naming conventions and toolkit usage
-20. [Shipping Components](/workflows/fabrication-engineer/shipping-components.html) — SC creation and export
-21. [Takeoffs](/workflows/fabrication-engineer/takeoffs.html) — Auto-BOM and nesting
-
-### Week 5+: Drafting, Release & Advanced
-
-22. [Rhino Drafting Standards](/standards/rhino-drafting/) — Layout structure, sections, hatches, printing
-23. [Submittal Review](/workflows/fabrication-engineer/submittal-review.html) — The PM's review of each drawing package, on the card
-24. [Material Transmittal](/workflows/fabrication-engineer/material-transmittal.html) — TRA log
-25. [BOM Procedures](/workflows/fabrication-engineer/bom-procedures.html) — BOM validation and Epicor upload
-26. [Submittal Approval](/tools/approvals-process.html) — The card the project's PMs answer
-27. [FE to PE Release](/workflows/fe-to-pe-release.html) — Checklist, including the PA's build-strategy sign-off, then the form that files the handoff
-28. [Solid Wood Components](/workflows/fabrication-engineer/solid-wood-components.html) — WC workflow
-29. [Engineer Progression Framework](/onboarding/engineer-progression-framework.html) — How advancement works
+- **Fabrication Engineers**: follow the [FE Onboarding Plan](/onboarding/fe-onboarding-plan.html) instead of this list. It runs from day one through your 90-day review.
+- **Production Engineers**: continue with the [PE Workflow](/workflows/production-engineer/).
 
 ---
 
