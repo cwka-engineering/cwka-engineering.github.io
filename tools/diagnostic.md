@@ -76,7 +76,7 @@ Each rule returns one of four statuses:
 Every **Failed** rule is resolved in one of two ways:
 
 - **Fix it**, then re-run until it passes.
-- **If the rule does not apply to this job**, clear its checkbox, re-run, and say which rule and why in the release **Notes**. The checkbox only affects your own run. The form runs its own check with its own settings, so the finding can still appear there, and your note explains it.
+- **If the rule does not apply to this job**, clear its checkbox, re-run, and say which rule and why in the release **Notes**. The standalone tool, the Toolkit assistant and the form check all run the same checker, but the checkbox applies only to your open session. The form runs with the default rules, so a rule you cleared still runs there, and your note explains the finding.
 
 Turning a rule off because it is inconvenient to fix does not resolve it. If you are not sure whether a rule applies, ask your Managing FE.
 
