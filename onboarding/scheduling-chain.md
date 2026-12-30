@@ -5,6 +5,7 @@ permalink: /onboarding/scheduling-chain.html
 parent: Project Delivery Overview
 grand_parent: Onboarding
 nav_order: 1
+corpus_tags: [general, pm]
 ---
 
 # Scheduling Chain

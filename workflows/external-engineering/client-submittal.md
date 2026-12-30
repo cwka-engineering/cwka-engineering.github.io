@@ -5,7 +5,7 @@ permalink: /workflows/external-engineering/client-submittal.html
 parent: External Engineering
 grand_parent: Workflows
 nav_order: 4
-corpus_tags: [general, fe-submittal]
+corpus_tags: [general, fe-submittal, pm]
 ---
 
 # Client Submittal and Revisions

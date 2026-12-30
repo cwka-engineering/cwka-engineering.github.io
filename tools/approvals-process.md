@@ -4,7 +4,7 @@ title: Submittal Approval
 permalink: /tools/approvals-process.html
 parent: Tools
 nav_order: 2
-corpus_tags: [fe-submittal]
+corpus_tags: [fe-submittal, pm]
 ---
 
 # Submittal Approval

@@ -5,7 +5,7 @@ permalink: /workflows/fabrication-engineer/material-transmittal.html
 parent: Fabrication Engineer (FE)
 grand_parent: Workflows
 nav_order: 13
-corpus_tags: [fe-submittal]
+corpus_tags: [fe-submittal, pm]
 ---
 
 # Material Transmittal Log (TRA)

@@ -5,6 +5,7 @@ permalink: /reference/adjacent-roles/
 parent: Reference
 nav_order: 8
 has_children: true
+corpus_tags: [general, pm]
 ---
 
 # Adjacent Roles & Interfaces

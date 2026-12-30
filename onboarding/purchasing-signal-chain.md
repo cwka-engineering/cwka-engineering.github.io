@@ -5,6 +5,7 @@ permalink: /onboarding/purchasing-signal-chain.html
 parent: Project Delivery Overview
 grand_parent: Onboarding
 nav_order: 2
+corpus_tags: [general, pm]
 ---
 
 # Purchasing Signal Chain

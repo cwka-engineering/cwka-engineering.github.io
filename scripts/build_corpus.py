@@ -8,7 +8,8 @@ audience for the public/FE-facing Wiki Assistant and that assistant should be
 able to answer from the whole wiki. "fe-release" and "fe-submittal" are
 narrower opt-in subsets (via corpus_tags in front matter) that feed the
 internal FE diagnostic/summarize tools, where a smaller, more targeted corpus
-is worth the tradeoff.
+is worth the tradeoff. "pm" is another opt-in subset: what a project manager
+needs, for the chat in the PM project hub (power-automate-flows/worker).
 
 Output is uploaded to Cloudflare KV and injected into the chatbot's system
 prompt so Claude can answer questions grounded in wiki content.
@@ -37,7 +38,7 @@ except ImportError:
 
 # Corpora to build.  Tag name must match the corpus_tags values used in front
 # matter and the KV key suffix used in the Cloudflare worker (wiki-corpus-<tag>).
-DEFINED_TAGS = ["general", "fe-release", "fe-submittal"]
+DEFINED_TAGS = ["general", "fe-release", "fe-submittal", "pm"]
 
 # Directories excluded from the wiki build (mirrors _config.yml exclude list)
 EXCLUDE_DIRS = {
